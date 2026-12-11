@@ -1,0 +1,454 @@
+{
+ "duration": 23.538,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Predawn. Tess walked beside me, carrying the duffel.",
+   "start": 0.45,
+   "end": 3.265
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "tess",
+   "text": "Home is a locked door and a man who yells.",
+   "start": 3.425,
+   "end": 5.861
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "She didn't say more. She didn't have to.",
+   "start": 6.021,
+   "end": 8.047
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "You could stay with Dina. Or...",
+   "start": 8.207,
+   "end": 10.147
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "tess",
+   "text": "Don't. If you tell me to stay, I'll hate you. Rule three, right?",
+   "start": 11.157,
+   "end": 14.364
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "She knew the rules. Not from Walt. From watching.",
+   "start": 14.524,
+   "end": 16.958
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Two hours. I'd never wanted to break a rule so badly.",
+   "start": 17.118,
+   "end": 20.178
+  }
+ ],
+ "words": [
+  {
+   "w": "Predawn.",
+   "start": 0.45,
+   "end": 0.993,
+   "line": 0
+  },
+  {
+   "w": "Tess",
+   "start": 0.993,
+   "end": 1.162,
+   "line": 0
+  },
+  {
+   "w": "walked",
+   "start": 1.162,
+   "end": 1.501,
+   "line": 0
+  },
+  {
+   "w": "beside",
+   "start": 1.501,
+   "end": 1.841,
+   "line": 0
+  },
+  {
+   "w": "me,",
+   "start": 1.841,
+   "end": 2.214,
+   "line": 0
+  },
+  {
+   "w": "carrying",
+   "start": 2.214,
+   "end": 2.553,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.553,
+   "end": 2.722,
+   "line": 0
+  },
+  {
+   "w": "duffel.",
+   "start": 2.722,
+   "end": 3.265,
+   "line": 0
+  },
+  {
+   "w": "Home",
+   "start": 3.425,
+   "end": 3.625,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "start": 3.625,
+   "end": 3.824,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 3.824,
+   "end": 4.024,
+   "line": 1
+  },
+  {
+   "w": "locked",
+   "start": 4.024,
+   "end": 4.423,
+   "line": 1
+  },
+  {
+   "w": "door",
+   "start": 4.423,
+   "end": 4.623,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 4.623,
+   "end": 4.823,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 4.823,
+   "end": 5.022,
+   "line": 1
+  },
+  {
+   "w": "man",
+   "start": 5.022,
+   "end": 5.222,
+   "line": 1
+  },
+  {
+   "w": "who",
+   "start": 5.222,
+   "end": 5.422,
+   "line": 1
+  },
+  {
+   "w": "yells.",
+   "start": 5.422,
+   "end": 5.861,
+   "line": 1
+  },
+  {
+   "w": "She",
+   "start": 6.021,
+   "end": 6.216,
+   "line": 2
+  },
+  {
+   "w": "didn't",
+   "start": 6.216,
+   "end": 6.41,
+   "line": 2
+  },
+  {
+   "w": "say",
+   "start": 6.41,
+   "end": 6.605,
+   "line": 2
+  },
+  {
+   "w": "more.",
+   "start": 6.605,
+   "end": 7.034,
+   "line": 2
+  },
+  {
+   "w": "She",
+   "start": 7.034,
+   "end": 7.229,
+   "line": 2
+  },
+  {
+   "w": "didn't",
+   "start": 7.229,
+   "end": 7.423,
+   "line": 2
+  },
+  {
+   "w": "have",
+   "start": 7.423,
+   "end": 7.618,
+   "line": 2
+  },
+  {
+   "w": "to.",
+   "start": 7.618,
+   "end": 8.047,
+   "line": 2
+  },
+  {
+   "w": "You",
+   "start": 8.207,
+   "end": 8.413,
+   "line": 3
+  },
+  {
+   "w": "could",
+   "start": 8.413,
+   "end": 8.62,
+   "line": 3
+  },
+  {
+   "w": "stay",
+   "start": 8.62,
+   "end": 8.826,
+   "line": 3
+  },
+  {
+   "w": "with",
+   "start": 8.826,
+   "end": 9.033,
+   "line": 3
+  },
+  {
+   "w": "Dina.",
+   "start": 9.033,
+   "end": 9.693,
+   "line": 3
+  },
+  {
+   "w": "Or...",
+   "start": 9.693,
+   "end": 10.147,
+   "line": 3
+  },
+  {
+   "w": "Don't.",
+   "start": 11.157,
+   "end": 11.529,
+   "line": 4
+  },
+  {
+   "w": "If",
+   "start": 11.529,
+   "end": 11.697,
+   "line": 4
+  },
+  {
+   "w": "you",
+   "start": 11.697,
+   "end": 11.866,
+   "line": 4
+  },
+  {
+   "w": "tell",
+   "start": 11.866,
+   "end": 12.035,
+   "line": 4
+  },
+  {
+   "w": "me",
+   "start": 12.035,
+   "end": 12.204,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 12.204,
+   "end": 12.372,
+   "line": 4
+  },
+  {
+   "w": "stay,",
+   "start": 12.372,
+   "end": 12.744,
+   "line": 4
+  },
+  {
+   "w": "I'll",
+   "start": 12.744,
+   "end": 12.912,
+   "line": 4
+  },
+  {
+   "w": "hate",
+   "start": 12.912,
+   "end": 13.081,
+   "line": 4
+  },
+  {
+   "w": "you.",
+   "start": 13.081,
+   "end": 13.452,
+   "line": 4
+  },
+  {
+   "w": "Rule",
+   "start": 13.452,
+   "end": 13.621,
+   "line": 4
+  },
+  {
+   "w": "three,",
+   "start": 13.621,
+   "end": 13.993,
+   "line": 4
+  },
+  {
+   "w": "right?",
+   "start": 13.993,
+   "end": 14.364,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 14.524,
+   "end": 14.691,
+   "line": 5
+  },
+  {
+   "w": "knew",
+   "start": 14.691,
+   "end": 14.857,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 14.857,
+   "end": 15.024,
+   "line": 5
+  },
+  {
+   "w": "rules.",
+   "start": 15.024,
+   "end": 15.558,
+   "line": 5
+  },
+  {
+   "w": "Not",
+   "start": 15.558,
+   "end": 15.724,
+   "line": 5
+  },
+  {
+   "w": "from",
+   "start": 15.724,
+   "end": 15.891,
+   "line": 5
+  },
+  {
+   "w": "Walt.",
+   "start": 15.891,
+   "end": 16.258,
+   "line": 5
+  },
+  {
+   "w": "From",
+   "start": 16.258,
+   "end": 16.425,
+   "line": 5
+  },
+  {
+   "w": "watching.",
+   "start": 16.425,
+   "end": 16.958,
+   "line": 5
+  },
+  {
+   "w": "Two",
+   "start": 17.118,
+   "end": 17.305,
+   "line": 6
+  },
+  {
+   "w": "hours.",
+   "start": 17.305,
+   "end": 17.715,
+   "line": 6
+  },
+  {
+   "w": "I'd",
+   "start": 17.715,
+   "end": 17.902,
+   "line": 6
+  },
+  {
+   "w": "never",
+   "start": 17.902,
+   "end": 18.275,
+   "line": 6
+  },
+  {
+   "w": "wanted",
+   "start": 18.275,
+   "end": 18.648,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 18.648,
+   "end": 18.835,
+   "line": 6
+  },
+  {
+   "w": "break",
+   "start": 18.835,
+   "end": 19.021,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "start": 19.021,
+   "end": 19.208,
+   "line": 6
+  },
+  {
+   "w": "rule",
+   "start": 19.208,
+   "end": 19.394,
+   "line": 6
+  },
+  {
+   "w": "so",
+   "start": 19.394,
+   "end": 19.581,
+   "line": 6
+  },
+  {
+   "w": "badly.",
+   "start": 19.581,
+   "end": 20.178,
+   "line": 6
+  }
+ ],
+ "title": "She Told Me the Real Reason She Won't Go Home"
+}

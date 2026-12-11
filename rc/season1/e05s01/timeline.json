@@ -1,0 +1,418 @@
+{
+ "duration": 25.797,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Tonight, the machine returned a phone. Cracked screen. One voicemail.",
+   "start": 0.45,
+   "end": 4.074
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The tag said Dina. Ten hours.",
+   "start": 4.234,
+   "end": 6.323
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "Walt, Dina's my friend.",
+   "start": 6.483,
+   "end": 8.201
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "walt",
+   "text": "Then be careful with her.",
+   "start": 8.361,
+   "end": 9.627
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "Dina Vasquez works nights at the ER. She comes in at three a.m. for coffee and bad TV.",
+   "start": 10.637,
+   "end": 16.262
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "Fourteen months ago, her husband Rafael died. A car. A wet road.",
+   "start": 16.422,
+   "end": 20.798
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "This was his phone.",
+   "start": 20.958,
+   "end": 22.437
+  }
+ ],
+ "words": [
+  {
+   "w": "Tonight,",
+   "start": 0.45,
+   "end": 0.959,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 0.959,
+   "end": 1.118,
+   "line": 0
+  },
+  {
+   "w": "machine",
+   "start": 1.118,
+   "end": 1.435,
+   "line": 0
+  },
+  {
+   "w": "returned",
+   "start": 1.435,
+   "end": 1.912,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.912,
+   "end": 2.071,
+   "line": 0
+  },
+  {
+   "w": "phone.",
+   "start": 2.071,
+   "end": 2.421,
+   "line": 0
+  },
+  {
+   "w": "Cracked",
+   "start": 2.421,
+   "end": 2.739,
+   "line": 0
+  },
+  {
+   "w": "screen.",
+   "start": 2.739,
+   "end": 3.088,
+   "line": 0
+  },
+  {
+   "w": "One",
+   "start": 3.088,
+   "end": 3.406,
+   "line": 0
+  },
+  {
+   "w": "voicemail.",
+   "start": 3.406,
+   "end": 4.074,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 4.234,
+   "end": 4.456,
+   "line": 1
+  },
+  {
+   "w": "tag",
+   "start": 4.456,
+   "end": 4.678,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 4.678,
+   "end": 4.9,
+   "line": 1
+  },
+  {
+   "w": "Dina.",
+   "start": 4.9,
+   "end": 5.611,
+   "line": 1
+  },
+  {
+   "w": "Ten",
+   "start": 5.611,
+   "end": 5.834,
+   "line": 1
+  },
+  {
+   "w": "hours.",
+   "start": 5.834,
+   "end": 6.323,
+   "line": 1
+  },
+  {
+   "w": "Walt,",
+   "start": 6.483,
+   "end": 6.993,
+   "line": 2
+  },
+  {
+   "w": "Dina's",
+   "start": 6.993,
+   "end": 7.458,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "start": 7.458,
+   "end": 7.69,
+   "line": 2
+  },
+  {
+   "w": "friend.",
+   "start": 7.69,
+   "end": 8.201,
+   "line": 2
+  },
+  {
+   "w": "Then",
+   "start": 8.361,
+   "end": 8.515,
+   "line": 3
+  },
+  {
+   "w": "be",
+   "start": 8.515,
+   "end": 8.67,
+   "line": 3
+  },
+  {
+   "w": "careful",
+   "start": 8.67,
+   "end": 9.133,
+   "line": 3
+  },
+  {
+   "w": "with",
+   "start": 9.133,
+   "end": 9.287,
+   "line": 3
+  },
+  {
+   "w": "her.",
+   "start": 9.287,
+   "end": 9.627,
+   "line": 3
+  },
+  {
+   "w": "Dina",
+   "start": 10.637,
+   "end": 11.095,
+   "line": 4
+  },
+  {
+   "w": "Vasquez",
+   "start": 11.095,
+   "end": 11.552,
+   "line": 4
+  },
+  {
+   "w": "works",
+   "start": 11.552,
+   "end": 11.781,
+   "line": 4
+  },
+  {
+   "w": "nights",
+   "start": 11.781,
+   "end": 12.009,
+   "line": 4
+  },
+  {
+   "w": "at",
+   "start": 12.009,
+   "end": 12.238,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 12.238,
+   "end": 12.467,
+   "line": 4
+  },
+  {
+   "w": "ER.",
+   "start": 12.467,
+   "end": 12.97,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 12.97,
+   "end": 13.198,
+   "line": 4
+  },
+  {
+   "w": "comes",
+   "start": 13.198,
+   "end": 13.656,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "start": 13.656,
+   "end": 13.884,
+   "line": 4
+  },
+  {
+   "w": "at",
+   "start": 13.884,
+   "end": 14.113,
+   "line": 4
+  },
+  {
+   "w": "three",
+   "start": 14.113,
+   "end": 14.342,
+   "line": 4
+  },
+  {
+   "w": "a.m.",
+   "start": 14.342,
+   "end": 14.845,
+   "line": 4
+  },
+  {
+   "w": "for",
+   "start": 14.845,
+   "end": 15.073,
+   "line": 4
+  },
+  {
+   "w": "coffee",
+   "start": 15.073,
+   "end": 15.302,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 15.302,
+   "end": 15.531,
+   "line": 4
+  },
+  {
+   "w": "bad",
+   "start": 15.531,
+   "end": 15.759,
+   "line": 4
+  },
+  {
+   "w": "TV.",
+   "start": 15.759,
+   "end": 16.262,
+   "line": 4
+  },
+  {
+   "w": "Fourteen",
+   "start": 16.422,
+   "end": 16.843,
+   "line": 5
+  },
+  {
+   "w": "months",
+   "start": 16.843,
+   "end": 17.053,
+   "line": 5
+  },
+  {
+   "w": "ago,",
+   "start": 17.053,
+   "end": 17.727,
+   "line": 5
+  },
+  {
+   "w": "her",
+   "start": 17.727,
+   "end": 17.937,
+   "line": 5
+  },
+  {
+   "w": "husband",
+   "start": 17.937,
+   "end": 18.358,
+   "line": 5
+  },
+  {
+   "w": "Rafael",
+   "start": 18.358,
+   "end": 18.778,
+   "line": 5
+  },
+  {
+   "w": "died.",
+   "start": 18.778,
+   "end": 19.241,
+   "line": 5
+  },
+  {
+   "w": "A",
+   "start": 19.241,
+   "end": 19.452,
+   "line": 5
+  },
+  {
+   "w": "car.",
+   "start": 19.452,
+   "end": 19.914,
+   "line": 5
+  },
+  {
+   "w": "A",
+   "start": 19.914,
+   "end": 20.125,
+   "line": 5
+  },
+  {
+   "w": "wet",
+   "start": 20.125,
+   "end": 20.335,
+   "line": 5
+  },
+  {
+   "w": "road.",
+   "start": 20.335,
+   "end": 20.798,
+   "line": 5
+  },
+  {
+   "w": "This",
+   "start": 20.958,
+   "end": 21.242,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 21.242,
+   "end": 21.527,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 21.527,
+   "end": 21.811,
+   "line": 6
+  },
+  {
+   "w": "phone.",
+   "start": 21.811,
+   "end": 22.437,
+   "line": 6
+  }
+ ],
+ "title": "A Dead Man's Phone Came Out of the Washing Machine"
+}

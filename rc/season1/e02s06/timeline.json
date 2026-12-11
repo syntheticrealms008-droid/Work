@@ -1,0 +1,590 @@
+{
+ "duration": 28.916,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The next night, I couldn't remember the name of my favorite song.",
+   "start": 0.45,
+   "end": 3.705
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "I knew the tune. I knew every note. I knew it was mine. But the name was gone.",
+   "start": 3.865,
+   "end": 7.824
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "Walt, what did it take?",
+   "start": 7.984,
+   "end": 9.433
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "walt",
+   "text": "A song. The first time, it's always something small.",
+   "start": 9.593,
+   "end": 12.518
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "noah",
+   "text": "The first time?",
+   "start": 13.528,
+   "end": 14.723
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "walt",
+   "text": "Every time you steer, kid, you lose a little more.",
+   "start": 14.883,
+   "end": 17.638
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "I started humming. I didn't know why my chest hurt.",
+   "start": 17.798,
+   "end": 20.425
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "Walt went white. He walked out of the room without a word.",
+   "start": 20.585,
+   "end": 23.459
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "n",
+   "text": "Because he knew the tune too.",
+   "start": 23.619,
+   "end": 25.556
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.627,
+   "line": 0
+  },
+  {
+   "w": "next",
+   "start": 0.627,
+   "end": 0.804,
+   "line": 0
+  },
+  {
+   "w": "night,",
+   "start": 0.804,
+   "end": 1.193,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 1.193,
+   "end": 1.37,
+   "line": 0
+  },
+  {
+   "w": "couldn't",
+   "start": 1.37,
+   "end": 1.547,
+   "line": 0
+  },
+  {
+   "w": "remember",
+   "start": 1.547,
+   "end": 2.078,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.078,
+   "end": 2.254,
+   "line": 0
+  },
+  {
+   "w": "name",
+   "start": 2.254,
+   "end": 2.431,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 2.431,
+   "end": 2.608,
+   "line": 0
+  },
+  {
+   "w": "my",
+   "start": 2.608,
+   "end": 2.785,
+   "line": 0
+  },
+  {
+   "w": "favorite",
+   "start": 2.785,
+   "end": 3.316,
+   "line": 0
+  },
+  {
+   "w": "song.",
+   "start": 3.316,
+   "end": 3.705,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 3.865,
+   "end": 4.025,
+   "line": 1
+  },
+  {
+   "w": "knew",
+   "start": 4.025,
+   "end": 4.184,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 4.184,
+   "end": 4.344,
+   "line": 1
+  },
+  {
+   "w": "tune.",
+   "start": 4.344,
+   "end": 4.695,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 4.695,
+   "end": 4.855,
+   "line": 1
+  },
+  {
+   "w": "knew",
+   "start": 4.855,
+   "end": 5.014,
+   "line": 1
+  },
+  {
+   "w": "every",
+   "start": 5.014,
+   "end": 5.493,
+   "line": 1
+  },
+  {
+   "w": "note.",
+   "start": 5.493,
+   "end": 5.844,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 5.844,
+   "end": 6.004,
+   "line": 1
+  },
+  {
+   "w": "knew",
+   "start": 6.004,
+   "end": 6.164,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "start": 6.164,
+   "end": 6.323,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 6.323,
+   "end": 6.483,
+   "line": 1
+  },
+  {
+   "w": "mine.",
+   "start": 6.483,
+   "end": 6.834,
+   "line": 1
+  },
+  {
+   "w": "But",
+   "start": 6.834,
+   "end": 6.994,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 6.994,
+   "end": 7.153,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "start": 7.153,
+   "end": 7.313,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 7.313,
+   "end": 7.473,
+   "line": 1
+  },
+  {
+   "w": "gone.",
+   "start": 7.473,
+   "end": 7.824,
+   "line": 1
+  },
+  {
+   "w": "Walt,",
+   "start": 7.984,
+   "end": 8.415,
+   "line": 2
+  },
+  {
+   "w": "what",
+   "start": 8.415,
+   "end": 8.61,
+   "line": 2
+  },
+  {
+   "w": "did",
+   "start": 8.61,
+   "end": 8.806,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "start": 8.806,
+   "end": 9.002,
+   "line": 2
+  },
+  {
+   "w": "take?",
+   "start": 9.002,
+   "end": 9.433,
+   "line": 2
+  },
+  {
+   "w": "A",
+   "start": 9.593,
+   "end": 9.78,
+   "line": 3
+  },
+  {
+   "w": "song.",
+   "start": 9.78,
+   "end": 10.193,
+   "line": 3
+  },
+  {
+   "w": "The",
+   "start": 10.193,
+   "end": 10.38,
+   "line": 3
+  },
+  {
+   "w": "first",
+   "start": 10.38,
+   "end": 10.568,
+   "line": 3
+  },
+  {
+   "w": "time,",
+   "start": 10.568,
+   "end": 10.98,
+   "line": 3
+  },
+  {
+   "w": "it's",
+   "start": 10.98,
+   "end": 11.168,
+   "line": 3
+  },
+  {
+   "w": "always",
+   "start": 11.168,
+   "end": 11.543,
+   "line": 3
+  },
+  {
+   "w": "something",
+   "start": 11.543,
+   "end": 12.105,
+   "line": 3
+  },
+  {
+   "w": "small.",
+   "start": 12.105,
+   "end": 12.518,
+   "line": 3
+  },
+  {
+   "w": "The",
+   "start": 13.528,
+   "end": 13.812,
+   "line": 4
+  },
+  {
+   "w": "first",
+   "start": 13.812,
+   "end": 14.097,
+   "line": 4
+  },
+  {
+   "w": "time?",
+   "start": 14.097,
+   "end": 14.723,
+   "line": 4
+  },
+  {
+   "w": "Every",
+   "start": 14.883,
+   "end": 15.413,
+   "line": 5
+  },
+  {
+   "w": "time",
+   "start": 15.413,
+   "end": 15.589,
+   "line": 5
+  },
+  {
+   "w": "you",
+   "start": 15.589,
+   "end": 15.766,
+   "line": 5
+  },
+  {
+   "w": "steer,",
+   "start": 15.766,
+   "end": 16.154,
+   "line": 5
+  },
+  {
+   "w": "kid,",
+   "start": 16.154,
+   "end": 16.543,
+   "line": 5
+  },
+  {
+   "w": "you",
+   "start": 16.543,
+   "end": 16.72,
+   "line": 5
+  },
+  {
+   "w": "lose",
+   "start": 16.72,
+   "end": 16.896,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 16.896,
+   "end": 17.073,
+   "line": 5
+  },
+  {
+   "w": "little",
+   "start": 17.073,
+   "end": 17.249,
+   "line": 5
+  },
+  {
+   "w": "more.",
+   "start": 17.249,
+   "end": 17.638,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 17.798,
+   "end": 17.98,
+   "line": 6
+  },
+  {
+   "w": "started",
+   "start": 17.98,
+   "end": 18.345,
+   "line": 6
+  },
+  {
+   "w": "humming.",
+   "start": 18.345,
+   "end": 18.929,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 18.929,
+   "end": 19.112,
+   "line": 6
+  },
+  {
+   "w": "didn't",
+   "start": 19.112,
+   "end": 19.294,
+   "line": 6
+  },
+  {
+   "w": "know",
+   "start": 19.294,
+   "end": 19.477,
+   "line": 6
+  },
+  {
+   "w": "why",
+   "start": 19.477,
+   "end": 19.659,
+   "line": 6
+  },
+  {
+   "w": "my",
+   "start": 19.659,
+   "end": 19.841,
+   "line": 6
+  },
+  {
+   "w": "chest",
+   "start": 19.841,
+   "end": 20.024,
+   "line": 6
+  },
+  {
+   "w": "hurt.",
+   "start": 20.024,
+   "end": 20.425,
+   "line": 6
+  },
+  {
+   "w": "Walt",
+   "start": 20.585,
+   "end": 20.761,
+   "line": 7
+  },
+  {
+   "w": "went",
+   "start": 20.761,
+   "end": 20.936,
+   "line": 7
+  },
+  {
+   "w": "white.",
+   "start": 20.936,
+   "end": 21.321,
+   "line": 7
+  },
+  {
+   "w": "He",
+   "start": 21.321,
+   "end": 21.496,
+   "line": 7
+  },
+  {
+   "w": "walked",
+   "start": 21.496,
+   "end": 21.847,
+   "line": 7
+  },
+  {
+   "w": "out",
+   "start": 21.847,
+   "end": 22.022,
+   "line": 7
+  },
+  {
+   "w": "of",
+   "start": 22.022,
+   "end": 22.197,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 22.197,
+   "end": 22.373,
+   "line": 7
+  },
+  {
+   "w": "room",
+   "start": 22.373,
+   "end": 22.548,
+   "line": 7
+  },
+  {
+   "w": "without",
+   "start": 22.548,
+   "end": 22.898,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "start": 22.898,
+   "end": 23.073,
+   "line": 7
+  },
+  {
+   "w": "word.",
+   "start": 23.073,
+   "end": 23.459,
+   "line": 7
+  },
+  {
+   "w": "Because",
+   "start": 23.619,
+   "end": 24.091,
+   "line": 8
+  },
+  {
+   "w": "he",
+   "start": 24.091,
+   "end": 24.328,
+   "line": 8
+  },
+  {
+   "w": "knew",
+   "start": 24.328,
+   "end": 24.564,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 24.564,
+   "end": 24.8,
+   "line": 8
+  },
+  {
+   "w": "tune",
+   "start": 24.8,
+   "end": 25.036,
+   "line": 8
+  },
+  {
+   "w": "too.",
+   "start": 25.036,
+   "end": 25.556,
+   "line": 8
+  }
+ ],
+ "title": "The Machine Took the Name of My Favorite Song"
+}

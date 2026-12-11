@@ -1,0 +1,54 @@
+{
+ "title": "She Was Standing in the Light",
+ "ep": 12,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 121,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "drum:bright!",
+   "text": "The drum glowed brighter than ever. A shape moved inside."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:mari:smile@warm",
+   "text": "A woman stepped out of the light."
+  },
+  {
+   "id": "L3",
+   "who": "mari",
+   "shot": "same",
+   "text": "Hi, baby."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "I didn't recognize her face. I recognized her voice."
+  },
+  {
+   "id": "L5",
+   "who": "mari",
+   "shot": "face:mari:smile@warm",
+   "text": "Look at you. You're so tall."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:sad",
+   "text": "Mom?"
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:mari:sad@warm",
+   "text": "She was crying. And I understood: the machine had given her back for exactly one hour."
+  }
+ ]
+}

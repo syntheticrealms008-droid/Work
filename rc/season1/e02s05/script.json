@@ -1,0 +1,60 @@
+{
+ "title": "I Broke the Rule. The Machine Noticed.",
+ "ep": 2,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 25,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:church",
+   "text": "Saint Anne's. Eleven fifty. She stood outside in her black dress with the letter, unopened."
+  },
+  {
+   "id": "L2",
+   "who": "lena",
+   "shot": "face:lena:worried",
+   "text": "I wasn't going to come. Why would he write to me now?"
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "Everything in me said it. Tell her. Tell her."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "two:noah:lena:worried:sad",
+   "text": "He wrote it the night before he died. He wanted you to come."
+  },
+  {
+   "id": "L5",
+   "who": "lena",
+   "shot": "face:lena:hope",
+   "text": "You knew him?"
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:lena:smile",
+   "text": "She walked inside. She sat in the back row."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:shock!",
+   "text": "I broke the rule. I knew it the second the words left my mouth."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "place:street",
+   "text": "Behind me, a streetlight went out. Then the next. Then the next."
+  }
+ ]
+}

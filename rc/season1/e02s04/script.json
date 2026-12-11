@@ -1,0 +1,66 @@
+{
+ "title": "I Handed Her Her Father's Letter. Then She Shut the Door.",
+ "ep": 2,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 24,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:door",
+   "text": "Above the bakery on Elm. Six a.m. A light under the door."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:lena:tired",
+   "text": "Lena Moretti opened it in a black dress and bare feet."
+  },
+  {
+   "id": "L3",
+   "who": "lena",
+   "shot": "same",
+   "text": "Do I know you?"
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:neutral",
+   "text": "This came for you. It's from your father."
+  },
+  {
+   "id": "L5",
+   "who": "lena",
+   "shot": "face:lena:shock!",
+   "text": "My father doesn't write."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:letter:To Lena:read after I'm gone",
+   "text": "She knew his handwriting before she touched it."
+  },
+  {
+   "id": "L7",
+   "who": "lena",
+   "shot": "face:lena:sad",
+   "text": "He wrote this when he was sick. Didn't he?"
+  },
+  {
+   "id": "L8",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "I didn't open it."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "obj:tag:Lena:5 HOURS",
+   "text": "Five hours to noon. She closed the door."
+  }
+ ]
+}

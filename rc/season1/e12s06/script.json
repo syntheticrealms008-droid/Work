@@ -1,0 +1,54 @@
+{
+ "title": "Every Night at 2:17, the Door Opens",
+ "ep": 12,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": true,
+ "next": "Season 2 is coming",
+ "seed": 126,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "Time passed. Seasons. Names in the ledger. Rings and letters and keys."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "clock:2:17",
+   "text": "Every night at 2:17, the machine hummed. And I said hello."
+  },
+  {
+   "id": "L3",
+   "who": "mari",
+   "shot": "face:mari:smile@warm",
+   "text": "Hi, baby."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "drum:hum",
+   "text": "Washer Seven lit up. One object tumbled out."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "obj:tag:Noah:0 HOURS",
+   "text": "A tag, warm and dry. With one name on it."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "Mine."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "title:RETURN/CYCLE",
+   "text": "Every night, something comes back."
+  }
+ ]
+}

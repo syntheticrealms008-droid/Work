@@ -1,0 +1,420 @@
+{
+ "duration": 24.368,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "walt",
+   "text": "Marianne was the keeper, Noah.",
+   "start": 0.45,
+   "end": 1.977
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The floor tilted.",
+   "start": 2.137,
+   "end": 3.541
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "walt",
+   "text": "She worked my nights. She found the machine's secret before I did.",
+   "start": 3.701,
+   "end": 7.707
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "Fifteen years ago, a stranger was about to do something terrible.",
+   "start": 7.867,
+   "end": 11.551
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "walt",
+   "text": "She broke the rule. She steered him. She saved him.",
+   "start": 12.561,
+   "end": 15.444
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "noah",
+   "text": "And the machine?",
+   "start": 15.604,
+   "end": 16.758
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "walt",
+   "text": "It took her. In exchange.",
+   "start": 16.918,
+   "end": 18.462
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "My mother hadn't left me. She had been taken.",
+   "start": 18.622,
+   "end": 21.008
+  }
+ ],
+ "words": [
+  {
+   "w": "Marianne",
+   "start": 0.45,
+   "end": 0.775,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 0.775,
+   "end": 0.937,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 0.937,
+   "end": 1.1,
+   "line": 0
+  },
+  {
+   "w": "keeper,",
+   "start": 1.1,
+   "end": 1.62,
+   "line": 0
+  },
+  {
+   "w": "Noah.",
+   "start": 1.62,
+   "end": 1.977,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 2.137,
+   "end": 2.407,
+   "line": 1
+  },
+  {
+   "w": "floor",
+   "start": 2.407,
+   "end": 2.677,
+   "line": 1
+  },
+  {
+   "w": "tilted.",
+   "start": 2.677,
+   "end": 3.541,
+   "line": 1
+  },
+  {
+   "w": "She",
+   "start": 3.701,
+   "end": 3.908,
+   "line": 2
+  },
+  {
+   "w": "worked",
+   "start": 3.908,
+   "end": 4.321,
+   "line": 2
+  },
+  {
+   "w": "my",
+   "start": 4.321,
+   "end": 4.527,
+   "line": 2
+  },
+  {
+   "w": "nights.",
+   "start": 4.527,
+   "end": 4.981,
+   "line": 2
+  },
+  {
+   "w": "She",
+   "start": 4.981,
+   "end": 5.188,
+   "line": 2
+  },
+  {
+   "w": "found",
+   "start": 5.188,
+   "end": 5.394,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 5.394,
+   "end": 5.601,
+   "line": 2
+  },
+  {
+   "w": "machine's",
+   "start": 5.601,
+   "end": 6.22,
+   "line": 2
+  },
+  {
+   "w": "secret",
+   "start": 6.22,
+   "end": 6.633,
+   "line": 2
+  },
+  {
+   "w": "before",
+   "start": 6.633,
+   "end": 7.046,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 7.046,
+   "end": 7.253,
+   "line": 2
+  },
+  {
+   "w": "did.",
+   "start": 7.253,
+   "end": 7.707,
+   "line": 2
+  },
+  {
+   "w": "Fifteen",
+   "start": 7.867,
+   "end": 8.228,
+   "line": 3
+  },
+  {
+   "w": "years",
+   "start": 8.228,
+   "end": 8.409,
+   "line": 3
+  },
+  {
+   "w": "ago,",
+   "start": 8.409,
+   "end": 8.987,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 8.987,
+   "end": 9.167,
+   "line": 3
+  },
+  {
+   "w": "stranger",
+   "start": 9.167,
+   "end": 9.529,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 9.529,
+   "end": 9.709,
+   "line": 3
+  },
+  {
+   "w": "about",
+   "start": 9.709,
+   "end": 10.07,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 10.07,
+   "end": 10.251,
+   "line": 3
+  },
+  {
+   "w": "do",
+   "start": 10.251,
+   "end": 10.432,
+   "line": 3
+  },
+  {
+   "w": "something",
+   "start": 10.432,
+   "end": 10.973,
+   "line": 3
+  },
+  {
+   "w": "terrible.",
+   "start": 10.973,
+   "end": 11.551,
+   "line": 3
+  },
+  {
+   "w": "She",
+   "start": 12.561,
+   "end": 12.746,
+   "line": 4
+  },
+  {
+   "w": "broke",
+   "start": 12.746,
+   "end": 12.931,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 12.931,
+   "end": 13.116,
+   "line": 4
+  },
+  {
+   "w": "rule.",
+   "start": 13.116,
+   "end": 13.522,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 13.522,
+   "end": 13.707,
+   "line": 4
+  },
+  {
+   "w": "steered",
+   "start": 13.707,
+   "end": 14.076,
+   "line": 4
+  },
+  {
+   "w": "him.",
+   "start": 14.076,
+   "end": 14.483,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 14.483,
+   "end": 14.668,
+   "line": 4
+  },
+  {
+   "w": "saved",
+   "start": 14.668,
+   "end": 15.037,
+   "line": 4
+  },
+  {
+   "w": "him.",
+   "start": 15.037,
+   "end": 15.444,
+   "line": 4
+  },
+  {
+   "w": "And",
+   "start": 15.604,
+   "end": 15.826,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 15.826,
+   "end": 16.048,
+   "line": 5
+  },
+  {
+   "w": "machine?",
+   "start": 16.048,
+   "end": 16.758,
+   "line": 5
+  },
+  {
+   "w": "It",
+   "start": 16.918,
+   "end": 17.102,
+   "line": 6
+  },
+  {
+   "w": "took",
+   "start": 17.102,
+   "end": 17.286,
+   "line": 6
+  },
+  {
+   "w": "her.",
+   "start": 17.286,
+   "end": 17.69,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "start": 17.69,
+   "end": 17.874,
+   "line": 6
+  },
+  {
+   "w": "exchange.",
+   "start": 17.874,
+   "end": 18.462,
+   "line": 6
+  },
+  {
+   "w": "My",
+   "start": 18.622,
+   "end": 18.8,
+   "line": 7
+  },
+  {
+   "w": "mother",
+   "start": 18.8,
+   "end": 19.156,
+   "line": 7
+  },
+  {
+   "w": "hadn't",
+   "start": 19.156,
+   "end": 19.334,
+   "line": 7
+  },
+  {
+   "w": "left",
+   "start": 19.334,
+   "end": 19.512,
+   "line": 7
+  },
+  {
+   "w": "me.",
+   "start": 19.512,
+   "end": 19.904,
+   "line": 7
+  },
+  {
+   "w": "She",
+   "start": 19.904,
+   "end": 20.082,
+   "line": 7
+  },
+  {
+   "w": "had",
+   "start": 20.082,
+   "end": 20.26,
+   "line": 7
+  },
+  {
+   "w": "been",
+   "start": 20.26,
+   "end": 20.438,
+   "line": 7
+  },
+  {
+   "w": "taken.",
+   "start": 20.438,
+   "end": 21.008,
+   "line": 7
+  }
+ ],
+ "title": "Walt Said the Keeper Before Me Was My Mother"
+}

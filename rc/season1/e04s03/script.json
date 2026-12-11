@@ -1,0 +1,54 @@
+{
+ "title": "The Washing Machine Gave Me a Countdown. Seven Days.",
+ "ep": 4,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 43,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:tag:Noah:7 DAYS",
+   "text": "Every tag I'd ever seen counted in hours. This one counted in days."
+  },
+  {
+   "id": "L2",
+   "who": "noah",
+   "shot": "two:noah:walt:afraid:stern",
+   "text": "Walt. What happens in seven days?"
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "same",
+   "text": "I don't know."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:walt:suspicious",
+   "text": "He said it too fast."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "Something big was coming. Something with a deadline, and the deadline was me."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:papers:OFFER TO PURCHASE",
+   "text": "Then I saw the letter on Walt's desk. An offer to buy the laundromat. Closing in seven days."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "title:SEVEN/DAYS",
+   "text": "That was no coincidence."
+  }
+ ]
+}

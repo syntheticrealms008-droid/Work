@@ -1,0 +1,54 @@
+{
+ "title": "There's One More Thing About Your Mother",
+ "ep": 8,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 9: Reply",
+ "seed": 86,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:papers:OFFER TO PURCHASE",
+   "text": "Walt put the pen down. He hadn't signed."
+  },
+  {
+   "id": "L2",
+   "who": "walt",
+   "shot": "face:walt:tired",
+   "text": "I'll tell them noon. But I'm not selling today."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:noah:hope",
+   "text": "The relief was so strong my knees shook."
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "face:walt:afraid",
+   "text": "Noah. There's one more thing about your mother."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:walt:afraid",
+   "text": "Walt had never looked so old."
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "same",
+   "text": "The reason she can't come home."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "title:THE REASON/SHE CAN'T/COME HOME",
+   "text": "He wouldn't say another word."
+  }
+ ]
+}

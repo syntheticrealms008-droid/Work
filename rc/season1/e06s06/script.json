@@ -1,0 +1,54 @@
+{
+ "title": "A Stranger Knew My Name. I'd Never Told Him.",
+ "ep": 6,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 7: The Tape",
+ "seed": 66,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "Back at Lucky Duds. Dina's soup on the counter. Tess asleep in the booth. For once, it felt like a home."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "sil:sloane",
+   "text": "The bell over the door rang. A man in a gray suit stood in the doorway."
+  },
+  {
+   "id": "L3",
+   "who": "sloane",
+   "shot": "face:sloane:smile",
+   "text": "Good evening. Washer Seven. Still running, I see."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "Who are you?"
+  },
+  {
+   "id": "L5",
+   "who": "sloane",
+   "shot": "same",
+   "text": "Someone who has been waiting for you to be ready."
+  },
+  {
+   "id": "L6",
+   "who": "sloane",
+   "shot": "two:sloane:noah:smirk:afraid",
+   "text": "You have six days, Mr. Calder."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:shock!",
+   "text": "I had never told him my name."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "title": "He Knew the Machine's Name. His Daughter Was Inside It.",
+ "ep": 10,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 101,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "sil:sloane",
+   "text": "Alistair Sloane arrived at 2:10, a few minutes before the clock."
+  },
+  {
+   "id": "L2",
+   "who": "sloane",
+   "shot": "face:sloane:smile",
+   "text": "Mr. Calder. May I sit?"
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "Walt wasn't there. Tess wasn't there. It was just me and the man in the gray suit."
+  },
+  {
+   "id": "L4",
+   "who": "sloane",
+   "shot": "same",
+   "text": "I'm not here to buy your building. I'm here to buy your machine."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "two:noah:sloane:afraid:smirk",
+   "text": "It's not for sale."
+  },
+  {
+   "id": "L6",
+   "who": "sloane",
+   "shot": "same",
+   "text": "Everything is, eventually."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "clock:2:12",
+   "text": "2:12 a.m. The clock ticked."
+  }
+ ]
+}

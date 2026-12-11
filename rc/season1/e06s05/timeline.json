@@ -1,0 +1,534 @@
+{
+ "duration": 26.071,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The bus stop on Main. A bench. A single light.",
+   "start": 0.45,
+   "end": 3.257
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "tess",
+   "text": "If I get on that bus, I'm gone. Like your mom.",
+   "start": 3.417,
+   "end": 5.829
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "It was the first time anyone had said it out loud.",
+   "start": 5.989,
+   "end": 8.603
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "tess",
+   "text": "She didn't tell you she was leaving either, did she?",
+   "start": 8.763,
+   "end": 11.169
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "noah",
+   "text": "No.",
+   "start": 11.329,
+   "end": 11.936
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "She turned the key over in her hand.",
+   "start": 12.946,
+   "end": 14.815
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "tess",
+   "text": "I'm going to call my aunt in Columbus. Before I run, I'm going to ask.",
+   "start": 14.975,
+   "end": 19.021
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "The tag went blank. Nobody had steered. Nobody had needed to.",
+   "start": 19.181,
+   "end": 22.711
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.656,
+   "line": 0
+  },
+  {
+   "w": "bus",
+   "start": 0.656,
+   "end": 0.863,
+   "line": 0
+  },
+  {
+   "w": "stop",
+   "start": 0.863,
+   "end": 1.069,
+   "line": 0
+  },
+  {
+   "w": "on",
+   "start": 1.069,
+   "end": 1.276,
+   "line": 0
+  },
+  {
+   "w": "Main.",
+   "start": 1.276,
+   "end": 1.73,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 1.73,
+   "end": 1.936,
+   "line": 0
+  },
+  {
+   "w": "bench.",
+   "start": 1.936,
+   "end": 2.39,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 2.39,
+   "end": 2.597,
+   "line": 0
+  },
+  {
+   "w": "single",
+   "start": 2.597,
+   "end": 2.803,
+   "line": 0
+  },
+  {
+   "w": "light.",
+   "start": 2.803,
+   "end": 3.257,
+   "line": 0
+  },
+  {
+   "w": "If",
+   "start": 3.417,
+   "end": 3.582,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 3.582,
+   "end": 3.748,
+   "line": 1
+  },
+  {
+   "w": "get",
+   "start": 3.748,
+   "end": 3.913,
+   "line": 1
+  },
+  {
+   "w": "on",
+   "start": 3.913,
+   "end": 4.078,
+   "line": 1
+  },
+  {
+   "w": "that",
+   "start": 4.078,
+   "end": 4.243,
+   "line": 1
+  },
+  {
+   "w": "bus,",
+   "start": 4.243,
+   "end": 4.607,
+   "line": 1
+  },
+  {
+   "w": "I'm",
+   "start": 4.607,
+   "end": 4.772,
+   "line": 1
+  },
+  {
+   "w": "gone.",
+   "start": 4.772,
+   "end": 5.135,
+   "line": 1
+  },
+  {
+   "w": "Like",
+   "start": 5.135,
+   "end": 5.301,
+   "line": 1
+  },
+  {
+   "w": "your",
+   "start": 5.301,
+   "end": 5.466,
+   "line": 1
+  },
+  {
+   "w": "mom.",
+   "start": 5.466,
+   "end": 5.829,
+   "line": 1
+  },
+  {
+   "w": "It",
+   "start": 5.989,
+   "end": 6.187,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "start": 6.187,
+   "end": 6.385,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 6.385,
+   "end": 6.583,
+   "line": 2
+  },
+  {
+   "w": "first",
+   "start": 6.583,
+   "end": 6.781,
+   "line": 2
+  },
+  {
+   "w": "time",
+   "start": 6.781,
+   "end": 6.979,
+   "line": 2
+  },
+  {
+   "w": "anyone",
+   "start": 6.979,
+   "end": 7.375,
+   "line": 2
+  },
+  {
+   "w": "had",
+   "start": 7.375,
+   "end": 7.573,
+   "line": 2
+  },
+  {
+   "w": "said",
+   "start": 7.573,
+   "end": 7.771,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "start": 7.771,
+   "end": 7.969,
+   "line": 2
+  },
+  {
+   "w": "out",
+   "start": 7.969,
+   "end": 8.167,
+   "line": 2
+  },
+  {
+   "w": "loud.",
+   "start": 8.167,
+   "end": 8.603,
+   "line": 2
+  },
+  {
+   "w": "She",
+   "start": 8.763,
+   "end": 8.93,
+   "line": 3
+  },
+  {
+   "w": "didn't",
+   "start": 8.93,
+   "end": 9.097,
+   "line": 3
+  },
+  {
+   "w": "tell",
+   "start": 9.097,
+   "end": 9.264,
+   "line": 3
+  },
+  {
+   "w": "you",
+   "start": 9.264,
+   "end": 9.431,
+   "line": 3
+  },
+  {
+   "w": "she",
+   "start": 9.431,
+   "end": 9.598,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 9.598,
+   "end": 9.765,
+   "line": 3
+  },
+  {
+   "w": "leaving",
+   "start": 9.765,
+   "end": 10.1,
+   "line": 3
+  },
+  {
+   "w": "either,",
+   "start": 10.1,
+   "end": 10.635,
+   "line": 3
+  },
+  {
+   "w": "did",
+   "start": 10.635,
+   "end": 10.802,
+   "line": 3
+  },
+  {
+   "w": "she?",
+   "start": 10.802,
+   "end": 11.169,
+   "line": 3
+  },
+  {
+   "w": "No.",
+   "start": 11.329,
+   "end": 11.936,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 12.946,
+   "end": 13.113,
+   "line": 5
+  },
+  {
+   "w": "turned",
+   "start": 13.113,
+   "end": 13.446,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 13.446,
+   "end": 13.613,
+   "line": 5
+  },
+  {
+   "w": "key",
+   "start": 13.613,
+   "end": 13.78,
+   "line": 5
+  },
+  {
+   "w": "over",
+   "start": 13.78,
+   "end": 14.114,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 14.114,
+   "end": 14.281,
+   "line": 5
+  },
+  {
+   "w": "her",
+   "start": 14.281,
+   "end": 14.448,
+   "line": 5
+  },
+  {
+   "w": "hand.",
+   "start": 14.448,
+   "end": 14.815,
+   "line": 5
+  },
+  {
+   "w": "I'm",
+   "start": 14.975,
+   "end": 15.163,
+   "line": 6
+  },
+  {
+   "w": "going",
+   "start": 15.163,
+   "end": 15.35,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 15.35,
+   "end": 15.537,
+   "line": 6
+  },
+  {
+   "w": "call",
+   "start": 15.537,
+   "end": 15.724,
+   "line": 6
+  },
+  {
+   "w": "my",
+   "start": 15.724,
+   "end": 15.912,
+   "line": 6
+  },
+  {
+   "w": "aunt",
+   "start": 15.912,
+   "end": 16.099,
+   "line": 6
+  },
+  {
+   "w": "in",
+   "start": 16.099,
+   "end": 16.286,
+   "line": 6
+  },
+  {
+   "w": "Columbus.",
+   "start": 16.286,
+   "end": 17.073,
+   "line": 6
+  },
+  {
+   "w": "Before",
+   "start": 17.073,
+   "end": 17.448,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 17.448,
+   "end": 17.635,
+   "line": 6
+  },
+  {
+   "w": "run,",
+   "start": 17.635,
+   "end": 18.047,
+   "line": 6
+  },
+  {
+   "w": "I'm",
+   "start": 18.047,
+   "end": 18.234,
+   "line": 6
+  },
+  {
+   "w": "going",
+   "start": 18.234,
+   "end": 18.421,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 18.421,
+   "end": 18.609,
+   "line": 6
+  },
+  {
+   "w": "ask.",
+   "start": 18.609,
+   "end": 19.021,
+   "line": 6
+  },
+  {
+   "w": "The",
+   "start": 19.181,
+   "end": 19.352,
+   "line": 7
+  },
+  {
+   "w": "tag",
+   "start": 19.352,
+   "end": 19.523,
+   "line": 7
+  },
+  {
+   "w": "went",
+   "start": 19.523,
+   "end": 19.695,
+   "line": 7
+  },
+  {
+   "w": "blank.",
+   "start": 19.695,
+   "end": 20.072,
+   "line": 7
+  },
+  {
+   "w": "Nobody",
+   "start": 20.072,
+   "end": 20.586,
+   "line": 7
+  },
+  {
+   "w": "had",
+   "start": 20.586,
+   "end": 20.757,
+   "line": 7
+  },
+  {
+   "w": "steered.",
+   "start": 20.757,
+   "end": 21.306,
+   "line": 7
+  },
+  {
+   "w": "Nobody",
+   "start": 21.306,
+   "end": 21.82,
+   "line": 7
+  },
+  {
+   "w": "had",
+   "start": 21.82,
+   "end": 21.991,
+   "line": 7
+  },
+  {
+   "w": "needed",
+   "start": 21.991,
+   "end": 22.334,
+   "line": 7
+  },
+  {
+   "w": "to.",
+   "start": 22.334,
+   "end": 22.711,
+   "line": 7
+  }
+ ],
+ "title": "At the Bus Stop, She Told Me She Might Disappear Like My Mom"
+}

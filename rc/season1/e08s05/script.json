@@ -1,0 +1,54 @@
+{
+ "title": "The Offer to Buy the Laundromat Closes at Noon",
+ "ep": 8,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 85,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:papers:OFFER TO PURCHASE",
+   "text": "Sloane's offer sat on the counter. A fair price. A short fuse."
+  },
+  {
+   "id": "L2",
+   "who": "walt",
+   "shot": "face:walt:tired",
+   "text": "If I sell, this building comes down. The door closes. For good."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "two:noah:walt:worried:tired",
+   "text": "And if the door closes?"
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "same",
+   "text": "Then nobody goes in. Nobody comes back. Nobody's lost or found."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "And my mother stays wherever she is."
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "I have until noon to decide. And I'm tired, kid."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Walt:1 HOUR",
+   "text": "One hour. He picked up the pen."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "title": "My Boss Has Been Lying to Me for Fifteen Years",
+ "ep": 4,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 44,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "face:walt:neutral",
+   "text": "I asked Walt again. Straight."
+  },
+  {
+   "id": "L2",
+   "who": "noah",
+   "shot": "two:noah:walt:angry:stern",
+   "text": "You know what this is."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "same",
+   "text": "I know nothing about that photograph."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:noah:angry",
+   "text": "Walt polished the same spot on the counter for ten minutes."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "sil:walt",
+   "text": "He only does that when he's lying."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:angry",
+   "text": "She disappeared on your shift."
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "face:walt:afraid",
+   "text": "Go home, Noah."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "He called me Noah. Not kid. He'd never done that before."
+  }
+ ]
+}

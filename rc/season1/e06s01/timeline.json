@@ -1,0 +1,412 @@
+{
+ "duration": 24.708,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "A key. An orange tag. Unit 217.",
+   "start": 0.45,
+   "end": 3.604
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The tag said Tess.",
+   "start": 3.764,
+   "end": 5.272
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "Tess? The girl in the back booth?",
+   "start": 5.432,
+   "end": 7.289
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "walt",
+   "text": "She's seventeen. She's been sleeping in that booth more nights than she tells people.",
+   "start": 7.449,
+   "end": 12.305
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "She was there right now. Backpack on the seat. Headphones in. Pretending to read.",
+   "start": 13.315,
+   "end": 17.473
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "She looked up. She saw the key. She stopped pretending.",
+   "start": 17.633,
+   "end": 20.291
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "tess",
+   "text": "That's mine.",
+   "start": 20.451,
+   "end": 21.348
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "start": 0.45,
+   "end": 0.666,
+   "line": 0
+  },
+  {
+   "w": "key.",
+   "start": 0.666,
+   "end": 1.141,
+   "line": 0
+  },
+  {
+   "w": "An",
+   "start": 1.141,
+   "end": 1.357,
+   "line": 0
+  },
+  {
+   "w": "orange",
+   "start": 1.357,
+   "end": 1.789,
+   "line": 0
+  },
+  {
+   "w": "tag.",
+   "start": 1.789,
+   "end": 2.265,
+   "line": 0
+  },
+  {
+   "w": "Unit",
+   "start": 2.265,
+   "end": 2.697,
+   "line": 0
+  },
+  {
+   "w": "217.",
+   "start": 2.697,
+   "end": 3.604,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 3.764,
+   "end": 4.054,
+   "line": 1
+  },
+  {
+   "w": "tag",
+   "start": 4.054,
+   "end": 4.344,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 4.344,
+   "end": 4.634,
+   "line": 1
+  },
+  {
+   "w": "Tess.",
+   "start": 4.634,
+   "end": 5.272,
+   "line": 1
+  },
+  {
+   "w": "Tess?",
+   "start": 5.432,
+   "end": 5.867,
+   "line": 2
+  },
+  {
+   "w": "The",
+   "start": 5.867,
+   "end": 6.064,
+   "line": 2
+  },
+  {
+   "w": "girl",
+   "start": 6.064,
+   "end": 6.262,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 6.262,
+   "end": 6.459,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 6.459,
+   "end": 6.657,
+   "line": 2
+  },
+  {
+   "w": "back",
+   "start": 6.657,
+   "end": 6.854,
+   "line": 2
+  },
+  {
+   "w": "booth?",
+   "start": 6.854,
+   "end": 7.289,
+   "line": 2
+  },
+  {
+   "w": "She's",
+   "start": 7.449,
+   "end": 7.699,
+   "line": 3
+  },
+  {
+   "w": "seventeen.",
+   "start": 7.699,
+   "end": 8.75,
+   "line": 3
+  },
+  {
+   "w": "She's",
+   "start": 8.75,
+   "end": 9.001,
+   "line": 3
+  },
+  {
+   "w": "been",
+   "start": 9.001,
+   "end": 9.251,
+   "line": 3
+  },
+  {
+   "w": "sleeping",
+   "start": 9.251,
+   "end": 9.751,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "start": 9.751,
+   "end": 10.002,
+   "line": 3
+  },
+  {
+   "w": "that",
+   "start": 10.002,
+   "end": 10.252,
+   "line": 3
+  },
+  {
+   "w": "booth",
+   "start": 10.252,
+   "end": 10.502,
+   "line": 3
+  },
+  {
+   "w": "more",
+   "start": 10.502,
+   "end": 10.753,
+   "line": 3
+  },
+  {
+   "w": "nights",
+   "start": 10.753,
+   "end": 11.003,
+   "line": 3
+  },
+  {
+   "w": "than",
+   "start": 11.003,
+   "end": 11.253,
+   "line": 3
+  },
+  {
+   "w": "she",
+   "start": 11.253,
+   "end": 11.504,
+   "line": 3
+  },
+  {
+   "w": "tells",
+   "start": 11.504,
+   "end": 11.754,
+   "line": 3
+  },
+  {
+   "w": "people.",
+   "start": 11.754,
+   "end": 12.305,
+   "line": 3
+  },
+  {
+   "w": "She",
+   "start": 13.315,
+   "end": 13.489,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 13.489,
+   "end": 13.664,
+   "line": 4
+  },
+  {
+   "w": "there",
+   "start": 13.664,
+   "end": 13.839,
+   "line": 4
+  },
+  {
+   "w": "right",
+   "start": 13.839,
+   "end": 14.014,
+   "line": 4
+  },
+  {
+   "w": "now.",
+   "start": 14.014,
+   "end": 14.398,
+   "line": 4
+  },
+  {
+   "w": "Backpack",
+   "start": 14.398,
+   "end": 14.747,
+   "line": 4
+  },
+  {
+   "w": "on",
+   "start": 14.747,
+   "end": 14.922,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 14.922,
+   "end": 15.097,
+   "line": 4
+  },
+  {
+   "w": "seat.",
+   "start": 15.097,
+   "end": 15.481,
+   "line": 4
+  },
+  {
+   "w": "Headphones",
+   "start": 15.481,
+   "end": 16.005,
+   "line": 4
+  },
+  {
+   "w": "in.",
+   "start": 16.005,
+   "end": 16.39,
+   "line": 4
+  },
+  {
+   "w": "Pretending",
+   "start": 16.39,
+   "end": 16.914,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 16.914,
+   "end": 17.089,
+   "line": 4
+  },
+  {
+   "w": "read.",
+   "start": 17.089,
+   "end": 17.473,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 17.633,
+   "end": 17.784,
+   "line": 5
+  },
+  {
+   "w": "looked",
+   "start": 17.784,
+   "end": 18.086,
+   "line": 5
+  },
+  {
+   "w": "up.",
+   "start": 18.086,
+   "end": 18.419,
+   "line": 5
+  },
+  {
+   "w": "She",
+   "start": 18.419,
+   "end": 18.57,
+   "line": 5
+  },
+  {
+   "w": "saw",
+   "start": 18.57,
+   "end": 18.721,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 18.721,
+   "end": 18.872,
+   "line": 5
+  },
+  {
+   "w": "key.",
+   "start": 18.872,
+   "end": 19.204,
+   "line": 5
+  },
+  {
+   "w": "She",
+   "start": 19.204,
+   "end": 19.355,
+   "line": 5
+  },
+  {
+   "w": "stopped",
+   "start": 19.355,
+   "end": 19.657,
+   "line": 5
+  },
+  {
+   "w": "pretending.",
+   "start": 19.657,
+   "end": 20.291,
+   "line": 5
+  },
+  {
+   "w": "That's",
+   "start": 20.451,
+   "end": 20.732,
+   "line": 6
+  },
+  {
+   "w": "mine.",
+   "start": 20.732,
+   "end": 21.348,
+   "line": 6
+  }
+ ],
+ "title": "The Key the Washing Machine Returned Opened Something Unexpected"
+}

@@ -1,0 +1,452 @@
+{
+ "duration": 25.549,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Entry one. A wedding ring. The owner: June.",
+   "start": 0.45,
+   "end": 2.943
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "June was Walt's wife.",
+   "start": 3.103,
+   "end": 4.643
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Under her name, three words in Walt's handwriting. Returned too late.",
+   "start": 4.803,
+   "end": 8.678
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "walt",
+   "text": "Close it.",
+   "start": 8.838,
+   "end": 9.572
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "He stood in the doorway, a shadow with tired eyes.",
+   "start": 10.582,
+   "end": 13.407
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "walt",
+   "text": "The first return was the one I didn't make in time.",
+   "start": 13.567,
+   "end": 16.585
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "noah",
+   "text": "Walt, what happened to June?",
+   "start": 16.745,
+   "end": 18.426
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "walt",
+   "text": "Ask me something else.",
+   "start": 18.586,
+   "end": 19.818
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "n",
+   "text": "I wasn't ready for the answer anyway.",
+   "start": 19.978,
+   "end": 22.189
+  }
+ ],
+ "words": [
+  {
+   "w": "Entry",
+   "start": 0.45,
+   "end": 0.77,
+   "line": 0
+  },
+  {
+   "w": "one.",
+   "start": 0.77,
+   "end": 1.281,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 1.281,
+   "end": 1.441,
+   "line": 0
+  },
+  {
+   "w": "wedding",
+   "start": 1.441,
+   "end": 1.761,
+   "line": 0
+  },
+  {
+   "w": "ring.",
+   "start": 1.761,
+   "end": 2.112,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 2.112,
+   "end": 2.272,
+   "line": 0
+  },
+  {
+   "w": "owner:",
+   "start": 2.272,
+   "end": 2.592,
+   "line": 0
+  },
+  {
+   "w": "June.",
+   "start": 2.592,
+   "end": 2.943,
+   "line": 0
+  },
+  {
+   "w": "June",
+   "start": 3.103,
+   "end": 3.399,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 3.399,
+   "end": 3.695,
+   "line": 1
+  },
+  {
+   "w": "Walt's",
+   "start": 3.695,
+   "end": 3.991,
+   "line": 1
+  },
+  {
+   "w": "wife.",
+   "start": 3.991,
+   "end": 4.643,
+   "line": 1
+  },
+  {
+   "w": "Under",
+   "start": 4.803,
+   "end": 5.198,
+   "line": 2
+  },
+  {
+   "w": "her",
+   "start": 5.198,
+   "end": 5.396,
+   "line": 2
+  },
+  {
+   "w": "name,",
+   "start": 5.396,
+   "end": 5.831,
+   "line": 2
+  },
+  {
+   "w": "three",
+   "start": 5.831,
+   "end": 6.028,
+   "line": 2
+  },
+  {
+   "w": "words",
+   "start": 6.028,
+   "end": 6.226,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 6.226,
+   "end": 6.424,
+   "line": 2
+  },
+  {
+   "w": "Walt's",
+   "start": 6.424,
+   "end": 6.622,
+   "line": 2
+  },
+  {
+   "w": "handwriting.",
+   "start": 6.622,
+   "end": 7.452,
+   "line": 2
+  },
+  {
+   "w": "Returned",
+   "start": 7.452,
+   "end": 8.045,
+   "line": 2
+  },
+  {
+   "w": "too",
+   "start": 8.045,
+   "end": 8.243,
+   "line": 2
+  },
+  {
+   "w": "late.",
+   "start": 8.243,
+   "end": 8.678,
+   "line": 2
+  },
+  {
+   "w": "Close",
+   "start": 8.838,
+   "end": 9.067,
+   "line": 3
+  },
+  {
+   "w": "it.",
+   "start": 9.067,
+   "end": 9.572,
+   "line": 3
+  },
+  {
+   "w": "He",
+   "start": 10.582,
+   "end": 10.766,
+   "line": 4
+  },
+  {
+   "w": "stood",
+   "start": 10.766,
+   "end": 10.949,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "start": 10.949,
+   "end": 11.133,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 11.133,
+   "end": 11.316,
+   "line": 4
+  },
+  {
+   "w": "doorway,",
+   "start": 11.316,
+   "end": 11.903,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 11.903,
+   "end": 12.086,
+   "line": 4
+  },
+  {
+   "w": "shadow",
+   "start": 12.086,
+   "end": 12.453,
+   "line": 4
+  },
+  {
+   "w": "with",
+   "start": 12.453,
+   "end": 12.637,
+   "line": 4
+  },
+  {
+   "w": "tired",
+   "start": 12.637,
+   "end": 13.004,
+   "line": 4
+  },
+  {
+   "w": "eyes.",
+   "start": 13.004,
+   "end": 13.407,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "start": 13.567,
+   "end": 13.78,
+   "line": 5
+  },
+  {
+   "w": "first",
+   "start": 13.78,
+   "end": 13.992,
+   "line": 5
+  },
+  {
+   "w": "return",
+   "start": 13.992,
+   "end": 14.417,
+   "line": 5
+  },
+  {
+   "w": "was",
+   "start": 14.417,
+   "end": 14.63,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 14.63,
+   "end": 14.842,
+   "line": 5
+  },
+  {
+   "w": "one",
+   "start": 14.842,
+   "end": 15.268,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 15.268,
+   "end": 15.48,
+   "line": 5
+  },
+  {
+   "w": "didn't",
+   "start": 15.48,
+   "end": 15.693,
+   "line": 5
+  },
+  {
+   "w": "make",
+   "start": 15.693,
+   "end": 15.905,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 15.905,
+   "end": 16.118,
+   "line": 5
+  },
+  {
+   "w": "time.",
+   "start": 16.118,
+   "end": 16.585,
+   "line": 5
+  },
+  {
+   "w": "Walt,",
+   "start": 16.745,
+   "end": 17.139,
+   "line": 6
+  },
+  {
+   "w": "what",
+   "start": 17.139,
+   "end": 17.317,
+   "line": 6
+  },
+  {
+   "w": "happened",
+   "start": 17.317,
+   "end": 17.854,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 17.854,
+   "end": 18.033,
+   "line": 6
+  },
+  {
+   "w": "June?",
+   "start": 18.033,
+   "end": 18.426,
+   "line": 6
+  },
+  {
+   "w": "Ask",
+   "start": 18.586,
+   "end": 18.757,
+   "line": 7
+  },
+  {
+   "w": "me",
+   "start": 18.757,
+   "end": 18.928,
+   "line": 7
+  },
+  {
+   "w": "something",
+   "start": 18.928,
+   "end": 19.441,
+   "line": 7
+  },
+  {
+   "w": "else.",
+   "start": 19.441,
+   "end": 19.818,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "start": 19.978,
+   "end": 20.159,
+   "line": 8
+  },
+  {
+   "w": "wasn't",
+   "start": 20.159,
+   "end": 20.34,
+   "line": 8
+  },
+  {
+   "w": "ready",
+   "start": 20.34,
+   "end": 20.703,
+   "line": 8
+  },
+  {
+   "w": "for",
+   "start": 20.703,
+   "end": 20.884,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 20.884,
+   "end": 21.065,
+   "line": 8
+  },
+  {
+   "w": "answer",
+   "start": 21.065,
+   "end": 21.428,
+   "line": 8
+  },
+  {
+   "w": "anyway.",
+   "start": 21.428,
+   "end": 22.189,
+   "line": 8
+  }
+ ],
+ "title": "The First Thing the Machine Ever Returned"
+}

@@ -1,0 +1,54 @@
+{
+ "title": "2:16",
+ "ep": 11,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 12: 2:17",
+ "seed": 116,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "2:15 a.m. Everyone was there. Walt. Dina. Tess. Briggs."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "clock:2:16",
+   "text": "The clock said 2:16."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "drum:dim",
+   "text": "The drum was dark. Silent. Waiting."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:neutral",
+   "text": "I know what I'm going to do."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:walt:afraid",
+   "text": "Nobody breathed."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "drum:hum",
+   "text": "Then, a minute early, Washer Seven lit up."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "title:2:16",
+   "text": "I wasn't ready. But I was there."
+  }
+ ]
+}

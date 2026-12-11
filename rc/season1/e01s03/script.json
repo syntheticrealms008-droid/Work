@@ -1,0 +1,66 @@
+{
+ "title": "He Was About to Sign the Papers. Then the Ring Came Back.",
+ "ep": 1,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 13,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:papers",
+   "text": "Daniel Reyes had a pen in one hand and divorce papers in the other."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "place:diner",
+   "text": "Three a.m. at Rosie's Diner. The only light left in Wren Falls."
+  },
+  {
+   "id": "L3",
+   "who": "waitress",
+   "shot": "face:waitress:worried",
+   "text": "Honey, he's been staring at those papers for an hour."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "two:noah:daniel:neutral:tired",
+   "text": "I sat across from him and slid the ring over the table."
+  },
+  {
+   "id": "L5",
+   "who": "daniel",
+   "shot": "same",
+   "text": "Where did you get this?"
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "same",
+   "text": "It was returned."
+  },
+  {
+   "id": "L7",
+   "who": "daniel",
+   "shot": "face:daniel:shock!",
+   "text": "I threw this ring into the river three years ago."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:ring",
+   "text": "And it came out of a washing machine. Warm. Dry."
+  },
+  {
+   "id": "L9",
+   "who": "daniel",
+   "shot": "face:daniel:suspicious",
+   "text": "Who sent you?"
+  }
+ ]
+}

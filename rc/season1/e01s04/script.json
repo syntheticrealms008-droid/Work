@@ -1,0 +1,66 @@
+{
+ "title": "Why He Threw His Wedding Ring Into a River",
+ "ep": 1,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 14,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "mem:bridge",
+   "text": "Three years ago, Daniel Reyes stood on a bridge and threw his wedding ring into the river."
+  },
+  {
+   "id": "L2",
+   "who": "daniel",
+   "shot": "face:daniel:sad",
+   "text": "Elena asked me for two words. Just two. I'm sorry."
+  },
+  {
+   "id": "L3",
+   "who": "daniel",
+   "shot": "same",
+   "text": "I was too proud. So I threw the ring instead."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "place:diner",
+   "text": "He told me all of it, right there between the ketchup and the sugar."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "Every part of me wanted to scream it. Don't sign. Go home."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "sil:walt",
+   "text": "But Walt's rule was in my head. You never steer."
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "two:noah:daniel:worried:sad",
+   "text": "I can't tell you what to do."
+  },
+  {
+   "id": "L8",
+   "who": "daniel",
+   "shot": "same",
+   "text": "Then why are you here?"
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "obj:tag:Daniel:2 HOURS",
+   "text": "The tag said two hours. Daniel stood up and walked out into the rain."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "title": "A Child's Drawing Came Out of the Washing Machine",
+ "ep": 3,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 31,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:drawing:Daddy and Me",
+   "text": "The machine returned a child's drawing. Crayon. Dry. Warm."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "obj:tag:Marcus:6 HOURS",
+   "text": "The tag said six hours."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "face:walt:stern",
+   "text": "Marcus Bell. Trucker. He leaves for Arizona at eight. Three months on the road."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "And the drawing?"
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "same",
+   "text": "His daughter made it. He's never seen it."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:drawing:Daddy and Me",
+   "text": "Two stick figures holding hands next to a very red truck."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "My mother used to draw me pictures like that."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "title:6 HOURS",
+   "text": "I grabbed my jacket. The clock was already running."
+  }
+ ]
+}

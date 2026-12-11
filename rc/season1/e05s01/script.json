@@ -1,0 +1,54 @@
+{
+ "title": "A Dead Man's Phone Came Out of the Washing Machine",
+ "ep": 5,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 51,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:phone:1 NEW VOICEMAIL",
+   "text": "Tonight, the machine returned a phone. Cracked screen. One voicemail."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "obj:tag:Dina:10 HOURS",
+   "text": "The tag said Dina. Ten hours."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "Walt, Dina's my friend."
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "face:walt:stern",
+   "text": "Then be careful with her."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:dina:tired",
+   "text": "Dina Vasquez works nights at the ER. She comes in at three a.m. for coffee and bad TV."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:dina:sad",
+   "text": "Fourteen months ago, her husband Rafael died. A car. A wet road."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:phone:1 NEW VOICEMAIL",
+   "text": "This was his phone."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "title": "He's Been Haunted by This Case for Fifteen Years",
+ "ep": 7,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 72,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:station",
+   "text": "The sheriff's station. Five a.m. Briggs at his desk with cold coffee and a thin file."
+  },
+  {
+   "id": "L2",
+   "who": "briggs",
+   "shot": "face:briggs:tired",
+   "text": "You shouldn't be here, Noah."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:neutral",
+   "text": "I brought something. A cassette. Fifteen years old."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:cassette:INTERVIEW:Calder, N.",
+   "text": "His hands shook when he saw the label."
+  },
+  {
+   "id": "L5",
+   "who": "briggs",
+   "shot": "face:briggs:shock",
+   "text": "I lost that tape the night she disappeared. I looked everywhere."
+  },
+  {
+   "id": "L6",
+   "who": "briggs",
+   "shot": "face:briggs:sad",
+   "text": "There's a page missing from the file too. I never knew where it went."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Briggs:7 HOURS",
+   "text": "Seven hours. I didn't yet know why."
+  }
+ ]
+}

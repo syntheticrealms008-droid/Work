@@ -1,0 +1,66 @@
+{
+ "title": "The Machine Took the Name of My Favorite Song",
+ "ep": 2,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 3: The Drawing",
+ "seed": 26,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "The next night, I couldn't remember the name of my favorite song."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "I knew the tune. I knew every note. I knew it was mine. But the name was gone."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "Walt, what did it take?"
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "A song. The first time, it's always something small."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "two:noah:walt:afraid:stern",
+   "text": "The first time?"
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "same",
+   "text": "Every time you steer, kid, you lose a little more."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "I started humming. I didn't know why my chest hurt."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "face:walt:afraid!",
+   "text": "Walt went white. He walked out of the room without a word."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "title:HE KNEW/THE SONG",
+   "text": "Because he knew the tune too."
+  }
+ ]
+}

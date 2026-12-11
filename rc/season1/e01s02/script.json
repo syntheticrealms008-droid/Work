@@ -1,0 +1,60 @@
+{
+ "title": "The One Rule You Can't Break (Rule 3 Costs You)",
+ "ep": 1,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 12,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:tagback:Hurry,:Noah.",
+   "text": "I didn't tell Walt about the back of the tag."
+  },
+  {
+   "id": "L2",
+   "who": "walt",
+   "shot": "face:walt:stern",
+   "text": "Three rules, kid. One thing a night. The tag is the clock."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "same",
+   "text": "And rule three: you return it. You never steer."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "And if I do?"
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "face:walt:stern:d",
+   "text": "Then it takes something from you."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "two:noah:walt:worried:stern",
+   "text": "Takes what?"
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "same",
+   "text": "Go find Daniel. Four hours and forty minutes."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:tagback:Hurry,:Noah.",
+   "text": "I looked at the ink again. It was still wet."
+  }
+ ]
+}

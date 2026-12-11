@@ -1,0 +1,66 @@
+{
+ "title": "The One Thing the Washing Machine Won't Let Me Do",
+ "ep": 2,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 23,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:letter:To Lena:read after I'm gone",
+   "text": "The envelope was thin. I could see the shadow of the words."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "Walt said never steer. He never said never read."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "obj:note:I was wrong about you.:70",
+   "text": "I held it to the light. One line showed through."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "I was wrong about you."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "She needed to know that. She needed it more than anything."
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "sil:walt",
+   "text": "Whatever you're thinking. Don't."
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "two:noah:walt:worried:stern",
+   "text": "She's not even going to the funeral."
+  },
+  {
+   "id": "L8",
+   "who": "walt",
+   "shot": "same",
+   "text": "That's her choice, not yours. Yours is the doorbell."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "obj:tag:Lena:6 HOURS",
+   "text": "Six hours. I picked up the letter and left."
+  }
+ ]
+}

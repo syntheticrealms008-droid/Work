@@ -1,0 +1,54 @@
+{
+ "title": "One Hour Before 2:17",
+ "ep": 11,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 115,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:street",
+   "text": "1:17 a.m. I walked alone around Wren Falls."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "I passed Rosie's Diner. The bridge. The church. The bakery on Elm."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "Every place held someone I'd returned something to."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:key:217",
+   "text": "The keys. The rings. The letters. The drawings."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:hope",
+   "text": "The little things people lose. The big things they get back."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "clock:1:51",
+   "text": "I looked at the clock."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Noah:26 MINUTES",
+   "text": "The tag said twenty-six minutes."
+  }
+ ]
+}

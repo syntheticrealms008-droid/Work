@@ -1,0 +1,424 @@
+{
+ "duration": 24.365,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Dina played the voicemail one last time.",
+   "start": 0.45,
+   "end": 2.882
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "rafael",
+   "text": "I love you, Dina. Always did.",
+   "start": 3.042,
+   "end": 5.279
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Rafael hummed the last note, and the message ended.",
+   "start": 5.439,
+   "end": 8.117
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "Silence. One second. Two. Three.",
+   "start": 8.277,
+   "end": 10.321
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "mari",
+   "text": "Round and round, the water's warm. Come back home before the morn.",
+   "start": 11.331,
+   "end": 15.478
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "I knew that voice. I knew it the way you know your own name.",
+   "start": 15.638,
+   "end": 18.657
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Dina dropped the phone. I couldn't breathe.",
+   "start": 18.817,
+   "end": 21.005
+  }
+ ],
+ "words": [
+  {
+   "w": "Dina",
+   "start": 0.45,
+   "end": 0.849,
+   "line": 0
+  },
+  {
+   "w": "played",
+   "start": 0.849,
+   "end": 1.048,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.048,
+   "end": 1.247,
+   "line": 0
+  },
+  {
+   "w": "voicemail",
+   "start": 1.247,
+   "end": 1.846,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "start": 1.846,
+   "end": 2.244,
+   "line": 0
+  },
+  {
+   "w": "last",
+   "start": 2.244,
+   "end": 2.444,
+   "line": 0
+  },
+  {
+   "w": "time.",
+   "start": 2.444,
+   "end": 2.882,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 3.042,
+   "end": 3.235,
+   "line": 1
+  },
+  {
+   "w": "love",
+   "start": 3.235,
+   "end": 3.428,
+   "line": 1
+  },
+  {
+   "w": "you,",
+   "start": 3.428,
+   "end": 3.852,
+   "line": 1
+  },
+  {
+   "w": "Dina.",
+   "start": 3.852,
+   "end": 4.469,
+   "line": 1
+  },
+  {
+   "w": "Always",
+   "start": 4.469,
+   "end": 4.855,
+   "line": 1
+  },
+  {
+   "w": "did.",
+   "start": 4.855,
+   "end": 5.279,
+   "line": 1
+  },
+  {
+   "w": "Rafael",
+   "start": 5.439,
+   "end": 5.787,
+   "line": 2
+  },
+  {
+   "w": "hummed",
+   "start": 5.787,
+   "end": 6.135,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 6.135,
+   "end": 6.309,
+   "line": 2
+  },
+  {
+   "w": "last",
+   "start": 6.309,
+   "end": 6.482,
+   "line": 2
+  },
+  {
+   "w": "note,",
+   "start": 6.482,
+   "end": 6.865,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 6.865,
+   "end": 7.039,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 7.039,
+   "end": 7.213,
+   "line": 2
+  },
+  {
+   "w": "message",
+   "start": 7.213,
+   "end": 7.561,
+   "line": 2
+  },
+  {
+   "w": "ended.",
+   "start": 7.561,
+   "end": 8.117,
+   "line": 2
+  },
+  {
+   "w": "Silence.",
+   "start": 8.277,
+   "end": 8.788,
+   "line": 3
+  },
+  {
+   "w": "One",
+   "start": 8.788,
+   "end": 9.107,
+   "line": 3
+  },
+  {
+   "w": "second.",
+   "start": 9.107,
+   "end": 9.618,
+   "line": 3
+  },
+  {
+   "w": "Two.",
+   "start": 9.618,
+   "end": 9.969,
+   "line": 3
+  },
+  {
+   "w": "Three.",
+   "start": 9.969,
+   "end": 10.321,
+   "line": 3
+  },
+  {
+   "w": "Round",
+   "start": 11.331,
+   "end": 11.566,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 11.566,
+   "end": 11.802,
+   "line": 4
+  },
+  {
+   "w": "round,",
+   "start": 11.802,
+   "end": 12.32,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 12.32,
+   "end": 12.556,
+   "line": 4
+  },
+  {
+   "w": "water's",
+   "start": 12.556,
+   "end": 13.027,
+   "line": 4
+  },
+  {
+   "w": "warm.",
+   "start": 13.027,
+   "end": 13.546,
+   "line": 4
+  },
+  {
+   "w": "Come",
+   "start": 13.546,
+   "end": 13.781,
+   "line": 4
+  },
+  {
+   "w": "back",
+   "start": 13.781,
+   "end": 14.017,
+   "line": 4
+  },
+  {
+   "w": "home",
+   "start": 14.017,
+   "end": 14.252,
+   "line": 4
+  },
+  {
+   "w": "before",
+   "start": 14.252,
+   "end": 14.724,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 14.724,
+   "end": 14.959,
+   "line": 4
+  },
+  {
+   "w": "morn.",
+   "start": 14.959,
+   "end": 15.478,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 15.638,
+   "end": 15.822,
+   "line": 5
+  },
+  {
+   "w": "knew",
+   "start": 15.822,
+   "end": 16.006,
+   "line": 5
+  },
+  {
+   "w": "that",
+   "start": 16.006,
+   "end": 16.19,
+   "line": 5
+  },
+  {
+   "w": "voice.",
+   "start": 16.19,
+   "end": 16.595,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 16.595,
+   "end": 16.779,
+   "line": 5
+  },
+  {
+   "w": "knew",
+   "start": 16.779,
+   "end": 16.963,
+   "line": 5
+  },
+  {
+   "w": "it",
+   "start": 16.963,
+   "end": 17.147,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 17.147,
+   "end": 17.331,
+   "line": 5
+  },
+  {
+   "w": "way",
+   "start": 17.331,
+   "end": 17.516,
+   "line": 5
+  },
+  {
+   "w": "you",
+   "start": 17.516,
+   "end": 17.7,
+   "line": 5
+  },
+  {
+   "w": "know",
+   "start": 17.7,
+   "end": 17.884,
+   "line": 5
+  },
+  {
+   "w": "your",
+   "start": 17.884,
+   "end": 18.068,
+   "line": 5
+  },
+  {
+   "w": "own",
+   "start": 18.068,
+   "end": 18.252,
+   "line": 5
+  },
+  {
+   "w": "name.",
+   "start": 18.252,
+   "end": 18.657,
+   "line": 5
+  },
+  {
+   "w": "Dina",
+   "start": 18.817,
+   "end": 19.201,
+   "line": 6
+  },
+  {
+   "w": "dropped",
+   "start": 19.201,
+   "end": 19.585,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 19.585,
+   "end": 19.777,
+   "line": 6
+  },
+  {
+   "w": "phone.",
+   "start": 19.777,
+   "end": 20.199,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 20.199,
+   "end": 20.391,
+   "line": 6
+  },
+  {
+   "w": "couldn't",
+   "start": 20.391,
+   "end": 20.583,
+   "line": 6
+  },
+  {
+   "w": "breathe.",
+   "start": 20.583,
+   "end": 21.005,
+   "line": 6
+  }
+ ],
+ "title": "The Voicemail Ended. Then a Woman's Voice Finished the Song."
+}

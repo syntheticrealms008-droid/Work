@@ -1,0 +1,54 @@
+{
+ "title": "He Had Seven Hours to Reopen My Mother's Case",
+ "ep": 7,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 73,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "face:briggs:stern",
+   "text": "Briggs had a meeting at ten. The DA. If he asked, they'd reopen the case."
+  },
+  {
+   "id": "L2",
+   "who": "briggs",
+   "shot": "two:briggs:noah:stern:worried",
+   "text": "Or I can retire next month and never think about her again."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "same",
+   "text": "You've thought about her every day."
+  },
+  {
+   "id": "L4",
+   "who": "briggs",
+   "shot": "same",
+   "text": "Every day."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "He wasn't a villain. He was a man who'd failed a seven-year-old boy."
+  },
+  {
+   "id": "L6",
+   "who": "briggs",
+   "shot": "face:briggs:sad",
+   "text": "Listen to the tape with me."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Briggs:6 HOURS",
+   "text": "I didn't want to. I pressed play anyway."
+  }
+ ]
+}

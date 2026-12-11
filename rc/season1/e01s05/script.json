@@ -1,0 +1,66 @@
+{
+ "title": "One Hour Left: What Daniel Did With the Ring",
+ "ep": 1,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 15,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:bridge",
+   "text": "Daniel walked back to the bridge. I followed ten steps behind."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "obj:tag:Daniel:1 HOUR",
+   "text": "The tag said one hour."
+  },
+  {
+   "id": "L3",
+   "who": "daniel",
+   "shot": "face:daniel:worried",
+   "text": "If I sign, it's over. If I don't, it's still over."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:ring",
+   "text": "He held the ring up to the streetlight."
+  },
+  {
+   "id": "L5",
+   "who": "daniel",
+   "shot": "face:daniel:sad",
+   "text": "She always said I'd never apologize first."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "Every part of me wanted to say it for him. I said nothing."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:papers",
+   "text": "He folded the papers once. Twice. Into his pocket."
+  },
+  {
+   "id": "L8",
+   "who": "daniel",
+   "shot": "face:daniel:hope",
+   "text": "I'm going to go say it."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "obj:tagback:Thank you,:Noah.",
+   "text": "When I looked at the tag again, the back had changed."
+  }
+ ]
+}

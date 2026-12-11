@@ -1,0 +1,536 @@
+{
+ "duration": 27.717,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The Dixie Truck Stop. Four in the morning. Diesel and cold coffee.",
+   "start": 0.45,
+   "end": 4.005
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "Deputy Cal Briggs sat at the counter, watching me.",
+   "start": 4.165,
+   "end": 6.998
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "briggs",
+   "text": "Out late, Calder. Or early.",
+   "start": 7.158,
+   "end": 8.915
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "Just looking for someone.",
+   "start": 9.075,
+   "end": 10.631
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "briggs",
+   "text": "Your mother used to say that.",
+   "start": 10.791,
+   "end": 12.358
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "He had never said her name. Not once in fifteen years.",
+   "start": 12.518,
+   "end": 15.598
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "briggs",
+   "text": "Stay out of trouble, kid. Some doors are better left shut.",
+   "start": 16.608,
+   "end": 19.504
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "I couldn't tell if it was a warning or a threat.",
+   "start": 19.664,
+   "end": 22.121
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "n",
+   "text": "Four hours. I walked into the dark.",
+   "start": 22.281,
+   "end": 24.357
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.652,
+   "line": 0
+  },
+  {
+   "w": "Dixie",
+   "start": 0.652,
+   "end": 0.854,
+   "line": 0
+  },
+  {
+   "w": "Truck",
+   "start": 0.854,
+   "end": 1.056,
+   "line": 0
+  },
+  {
+   "w": "Stop.",
+   "start": 1.056,
+   "end": 1.5,
+   "line": 0
+  },
+  {
+   "w": "Four",
+   "start": 1.5,
+   "end": 1.702,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 1.702,
+   "end": 1.904,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.904,
+   "end": 2.106,
+   "line": 0
+  },
+  {
+   "w": "morning.",
+   "start": 2.106,
+   "end": 2.753,
+   "line": 0
+  },
+  {
+   "w": "Diesel",
+   "start": 2.753,
+   "end": 3.157,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "start": 3.157,
+   "end": 3.359,
+   "line": 0
+  },
+  {
+   "w": "cold",
+   "start": 3.359,
+   "end": 3.561,
+   "line": 0
+  },
+  {
+   "w": "coffee.",
+   "start": 3.561,
+   "end": 4.005,
+   "line": 0
+  },
+  {
+   "w": "Deputy",
+   "start": 4.165,
+   "end": 4.717,
+   "line": 1
+  },
+  {
+   "w": "Cal",
+   "start": 4.717,
+   "end": 4.901,
+   "line": 1
+  },
+  {
+   "w": "Briggs",
+   "start": 4.901,
+   "end": 5.085,
+   "line": 1
+  },
+  {
+   "w": "sat",
+   "start": 5.085,
+   "end": 5.269,
+   "line": 1
+  },
+  {
+   "w": "at",
+   "start": 5.269,
+   "end": 5.453,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 5.453,
+   "end": 5.637,
+   "line": 1
+  },
+  {
+   "w": "counter,",
+   "start": 5.637,
+   "end": 6.226,
+   "line": 1
+  },
+  {
+   "w": "watching",
+   "start": 6.226,
+   "end": 6.594,
+   "line": 1
+  },
+  {
+   "w": "me.",
+   "start": 6.594,
+   "end": 6.998,
+   "line": 1
+  },
+  {
+   "w": "Out",
+   "start": 7.158,
+   "end": 7.324,
+   "line": 2
+  },
+  {
+   "w": "late,",
+   "start": 7.324,
+   "end": 7.689,
+   "line": 2
+  },
+  {
+   "w": "Calder.",
+   "start": 7.689,
+   "end": 8.219,
+   "line": 2
+  },
+  {
+   "w": "Or",
+   "start": 8.219,
+   "end": 8.385,
+   "line": 2
+  },
+  {
+   "w": "early.",
+   "start": 8.385,
+   "end": 8.915,
+   "line": 2
+  },
+  {
+   "w": "Just",
+   "start": 9.075,
+   "end": 9.291,
+   "line": 3
+  },
+  {
+   "w": "looking",
+   "start": 9.291,
+   "end": 9.723,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 9.723,
+   "end": 9.939,
+   "line": 3
+  },
+  {
+   "w": "someone.",
+   "start": 9.939,
+   "end": 10.631,
+   "line": 3
+  },
+  {
+   "w": "Your",
+   "start": 10.791,
+   "end": 10.961,
+   "line": 4
+  },
+  {
+   "w": "mother",
+   "start": 10.961,
+   "end": 11.302,
+   "line": 4
+  },
+  {
+   "w": "used",
+   "start": 11.302,
+   "end": 11.642,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 11.642,
+   "end": 11.813,
+   "line": 4
+  },
+  {
+   "w": "say",
+   "start": 11.813,
+   "end": 11.983,
+   "line": 4
+  },
+  {
+   "w": "that.",
+   "start": 11.983,
+   "end": 12.358,
+   "line": 4
+  },
+  {
+   "w": "He",
+   "start": 12.518,
+   "end": 12.718,
+   "line": 5
+  },
+  {
+   "w": "had",
+   "start": 12.718,
+   "end": 12.918,
+   "line": 5
+  },
+  {
+   "w": "never",
+   "start": 12.918,
+   "end": 13.318,
+   "line": 5
+  },
+  {
+   "w": "said",
+   "start": 13.318,
+   "end": 13.518,
+   "line": 5
+  },
+  {
+   "w": "her",
+   "start": 13.518,
+   "end": 13.718,
+   "line": 5
+  },
+  {
+   "w": "name.",
+   "start": 13.718,
+   "end": 14.158,
+   "line": 5
+  },
+  {
+   "w": "Not",
+   "start": 14.158,
+   "end": 14.358,
+   "line": 5
+  },
+  {
+   "w": "once",
+   "start": 14.358,
+   "end": 14.558,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 14.558,
+   "end": 14.758,
+   "line": 5
+  },
+  {
+   "w": "fifteen",
+   "start": 14.758,
+   "end": 15.158,
+   "line": 5
+  },
+  {
+   "w": "years.",
+   "start": 15.158,
+   "end": 15.598,
+   "line": 5
+  },
+  {
+   "w": "Stay",
+   "start": 16.608,
+   "end": 16.782,
+   "line": 6
+  },
+  {
+   "w": "out",
+   "start": 16.782,
+   "end": 16.957,
+   "line": 6
+  },
+  {
+   "w": "of",
+   "start": 16.957,
+   "end": 17.131,
+   "line": 6
+  },
+  {
+   "w": "trouble,",
+   "start": 17.131,
+   "end": 17.515,
+   "line": 6
+  },
+  {
+   "w": "kid.",
+   "start": 17.515,
+   "end": 17.899,
+   "line": 6
+  },
+  {
+   "w": "Some",
+   "start": 17.899,
+   "end": 18.073,
+   "line": 6
+  },
+  {
+   "w": "doors",
+   "start": 18.073,
+   "end": 18.248,
+   "line": 6
+  },
+  {
+   "w": "are",
+   "start": 18.248,
+   "end": 18.596,
+   "line": 6
+  },
+  {
+   "w": "better",
+   "start": 18.596,
+   "end": 18.945,
+   "line": 6
+  },
+  {
+   "w": "left",
+   "start": 18.945,
+   "end": 19.12,
+   "line": 6
+  },
+  {
+   "w": "shut.",
+   "start": 19.12,
+   "end": 19.504,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 19.664,
+   "end": 19.85,
+   "line": 7
+  },
+  {
+   "w": "couldn't",
+   "start": 19.85,
+   "end": 20.036,
+   "line": 7
+  },
+  {
+   "w": "tell",
+   "start": 20.036,
+   "end": 20.222,
+   "line": 7
+  },
+  {
+   "w": "if",
+   "start": 20.222,
+   "end": 20.408,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 20.408,
+   "end": 20.594,
+   "line": 7
+  },
+  {
+   "w": "was",
+   "start": 20.594,
+   "end": 20.781,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "start": 20.781,
+   "end": 20.967,
+   "line": 7
+  },
+  {
+   "w": "warning",
+   "start": 20.967,
+   "end": 21.339,
+   "line": 7
+  },
+  {
+   "w": "or",
+   "start": 21.339,
+   "end": 21.525,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "start": 21.525,
+   "end": 21.711,
+   "line": 7
+  },
+  {
+   "w": "threat.",
+   "start": 21.711,
+   "end": 22.121,
+   "line": 7
+  },
+  {
+   "w": "Four",
+   "start": 22.281,
+   "end": 22.463,
+   "line": 8
+  },
+  {
+   "w": "hours.",
+   "start": 22.463,
+   "end": 22.864,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "start": 22.864,
+   "end": 23.046,
+   "line": 8
+  },
+  {
+   "w": "walked",
+   "start": 23.046,
+   "end": 23.41,
+   "line": 8
+  },
+  {
+   "w": "into",
+   "start": 23.41,
+   "end": 23.775,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 23.775,
+   "end": 23.957,
+   "line": 8
+  },
+  {
+   "w": "dark.",
+   "start": 23.957,
+   "end": 24.357,
+   "line": 8
+  }
+ ],
+ "title": "A Deputy Was Watching Me at Four in the Morning"
+}

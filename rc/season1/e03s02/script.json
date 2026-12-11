@@ -1,0 +1,66 @@
+{
+ "title": "A Deputy Was Watching Me at Four in the Morning",
+ "ep": 3,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 32,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:truckstop",
+   "text": "The Dixie Truck Stop. Four in the morning. Diesel and cold coffee."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:briggs:suspicious",
+   "text": "Deputy Cal Briggs sat at the counter, watching me."
+  },
+  {
+   "id": "L3",
+   "who": "briggs",
+   "shot": "same",
+   "text": "Out late, Calder. Or early."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "two:noah:briggs:neutral:suspicious",
+   "text": "Just looking for someone."
+  },
+  {
+   "id": "L5",
+   "who": "briggs",
+   "shot": "same",
+   "text": "Your mother used to say that."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "He had never said her name. Not once in fifteen years."
+  },
+  {
+   "id": "L7",
+   "who": "briggs",
+   "shot": "face:briggs:stern",
+   "text": "Stay out of trouble, kid. Some doors are better left shut."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "I couldn't tell if it was a warning or a threat."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "obj:tag:Marcus:4 HOURS",
+   "text": "Four hours. I walked into the dark."
+  }
+ ]
+}

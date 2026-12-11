@@ -1,0 +1,488 @@
+{
+ "duration": 25.457,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Above the bakery on Elm. Six a.m. A light under the door.",
+   "start": 0.45,
+   "end": 4.206
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "Lena Moretti opened it in a black dress and bare feet.",
+   "start": 4.366,
+   "end": 7.386
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "lena",
+   "text": "Do I know you?",
+   "start": 7.546,
+   "end": 8.436
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "This came for you. It's from your father.",
+   "start": 8.596,
+   "end": 10.789
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "lena",
+   "text": "My father doesn't write.",
+   "start": 10.949,
+   "end": 12.316
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "She knew his handwriting before she touched it.",
+   "start": 13.326,
+   "end": 15.7
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "lena",
+   "text": "He wrote this when he was sick. Didn't he?",
+   "start": 15.86,
+   "end": 18.078
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "noah",
+   "text": "I didn't open it.",
+   "start": 18.238,
+   "end": 19.536
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "n",
+   "text": "Five hours to noon. She closed the door.",
+   "start": 19.696,
+   "end": 22.097
+  }
+ ],
+ "words": [
+  {
+   "w": "Above",
+   "start": 0.45,
+   "end": 0.833,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 0.833,
+   "end": 1.025,
+   "line": 0
+  },
+  {
+   "w": "bakery",
+   "start": 1.025,
+   "end": 1.6,
+   "line": 0
+  },
+  {
+   "w": "on",
+   "start": 1.6,
+   "end": 1.791,
+   "line": 0
+  },
+  {
+   "w": "Elm.",
+   "start": 1.791,
+   "end": 2.213,
+   "line": 0
+  },
+  {
+   "w": "Six",
+   "start": 2.213,
+   "end": 2.405,
+   "line": 0
+  },
+  {
+   "w": "a.m.",
+   "start": 2.405,
+   "end": 2.826,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 2.826,
+   "end": 3.018,
+   "line": 0
+  },
+  {
+   "w": "light",
+   "start": 3.018,
+   "end": 3.21,
+   "line": 0
+  },
+  {
+   "w": "under",
+   "start": 3.21,
+   "end": 3.593,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.593,
+   "end": 3.784,
+   "line": 0
+  },
+  {
+   "w": "door.",
+   "start": 3.784,
+   "end": 4.206,
+   "line": 0
+  },
+  {
+   "w": "Lena",
+   "start": 4.366,
+   "end": 4.717,
+   "line": 1
+  },
+  {
+   "w": "Moretti",
+   "start": 4.717,
+   "end": 5.244,
+   "line": 1
+  },
+  {
+   "w": "opened",
+   "start": 5.244,
+   "end": 5.77,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "start": 5.77,
+   "end": 5.946,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 5.946,
+   "end": 6.122,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 6.122,
+   "end": 6.297,
+   "line": 1
+  },
+  {
+   "w": "black",
+   "start": 6.297,
+   "end": 6.473,
+   "line": 1
+  },
+  {
+   "w": "dress",
+   "start": 6.473,
+   "end": 6.648,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 6.648,
+   "end": 6.824,
+   "line": 1
+  },
+  {
+   "w": "bare",
+   "start": 6.824,
+   "end": 6.999,
+   "line": 1
+  },
+  {
+   "w": "feet.",
+   "start": 6.999,
+   "end": 7.386,
+   "line": 1
+  },
+  {
+   "w": "Do",
+   "start": 7.546,
+   "end": 7.717,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 7.717,
+   "end": 7.888,
+   "line": 2
+  },
+  {
+   "w": "know",
+   "start": 7.888,
+   "end": 8.059,
+   "line": 2
+  },
+  {
+   "w": "you?",
+   "start": 8.059,
+   "end": 8.436,
+   "line": 2
+  },
+  {
+   "w": "This",
+   "start": 8.596,
+   "end": 8.789,
+   "line": 3
+  },
+  {
+   "w": "came",
+   "start": 8.789,
+   "end": 8.981,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 8.981,
+   "end": 9.173,
+   "line": 3
+  },
+  {
+   "w": "you.",
+   "start": 9.173,
+   "end": 9.596,
+   "line": 3
+  },
+  {
+   "w": "It's",
+   "start": 9.596,
+   "end": 9.789,
+   "line": 3
+  },
+  {
+   "w": "from",
+   "start": 9.789,
+   "end": 9.981,
+   "line": 3
+  },
+  {
+   "w": "your",
+   "start": 9.981,
+   "end": 10.174,
+   "line": 3
+  },
+  {
+   "w": "father.",
+   "start": 10.174,
+   "end": 10.789,
+   "line": 3
+  },
+  {
+   "w": "My",
+   "start": 10.949,
+   "end": 11.17,
+   "line": 4
+  },
+  {
+   "w": "father",
+   "start": 11.17,
+   "end": 11.611,
+   "line": 4
+  },
+  {
+   "w": "doesn't",
+   "start": 11.611,
+   "end": 11.831,
+   "line": 4
+  },
+  {
+   "w": "write.",
+   "start": 11.831,
+   "end": 12.316,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 13.326,
+   "end": 13.506,
+   "line": 5
+  },
+  {
+   "w": "knew",
+   "start": 13.506,
+   "end": 13.686,
+   "line": 5
+  },
+  {
+   "w": "his",
+   "start": 13.686,
+   "end": 13.866,
+   "line": 5
+  },
+  {
+   "w": "handwriting",
+   "start": 13.866,
+   "end": 14.405,
+   "line": 5
+  },
+  {
+   "w": "before",
+   "start": 14.405,
+   "end": 14.765,
+   "line": 5
+  },
+  {
+   "w": "she",
+   "start": 14.765,
+   "end": 14.944,
+   "line": 5
+  },
+  {
+   "w": "touched",
+   "start": 14.944,
+   "end": 15.304,
+   "line": 5
+  },
+  {
+   "w": "it.",
+   "start": 15.304,
+   "end": 15.7,
+   "line": 5
+  },
+  {
+   "w": "He",
+   "start": 15.86,
+   "end": 16.054,
+   "line": 6
+  },
+  {
+   "w": "wrote",
+   "start": 16.054,
+   "end": 16.249,
+   "line": 6
+  },
+  {
+   "w": "this",
+   "start": 16.249,
+   "end": 16.443,
+   "line": 6
+  },
+  {
+   "w": "when",
+   "start": 16.443,
+   "end": 16.638,
+   "line": 6
+  },
+  {
+   "w": "he",
+   "start": 16.638,
+   "end": 16.833,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 16.833,
+   "end": 17.027,
+   "line": 6
+  },
+  {
+   "w": "sick.",
+   "start": 17.027,
+   "end": 17.455,
+   "line": 6
+  },
+  {
+   "w": "Didn't",
+   "start": 17.455,
+   "end": 17.65,
+   "line": 6
+  },
+  {
+   "w": "he?",
+   "start": 17.65,
+   "end": 18.078,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 18.238,
+   "end": 18.447,
+   "line": 7
+  },
+  {
+   "w": "didn't",
+   "start": 18.447,
+   "end": 18.657,
+   "line": 7
+  },
+  {
+   "w": "open",
+   "start": 18.657,
+   "end": 19.075,
+   "line": 7
+  },
+  {
+   "w": "it.",
+   "start": 19.075,
+   "end": 19.536,
+   "line": 7
+  },
+  {
+   "w": "Five",
+   "start": 19.696,
+   "end": 19.906,
+   "line": 8
+  },
+  {
+   "w": "hours",
+   "start": 19.906,
+   "end": 20.117,
+   "line": 8
+  },
+  {
+   "w": "to",
+   "start": 20.117,
+   "end": 20.328,
+   "line": 8
+  },
+  {
+   "w": "noon.",
+   "start": 20.328,
+   "end": 20.791,
+   "line": 8
+  },
+  {
+   "w": "She",
+   "start": 20.791,
+   "end": 21.002,
+   "line": 8
+  },
+  {
+   "w": "closed",
+   "start": 21.002,
+   "end": 21.423,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 21.423,
+   "end": 21.633,
+   "line": 8
+  },
+  {
+   "w": "door.",
+   "start": 21.633,
+   "end": 22.097,
+   "line": 8
+  }
+ ],
+ "title": "I Handed Her Her Father's Letter. Then She Shut the Door."
+}

@@ -1,0 +1,54 @@
+{
+ "title": "An Hour With My Mother After Fifteen Years",
+ "ep": 12,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": true,
+ "next": "Next night at 2:17",
+ "seed": 123,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:booth",
+   "text": "We sat in the back booth, where I'd slept as a boy."
+  },
+  {
+   "id": "L2",
+   "who": "mari",
+   "shot": "face:mari:smile@warm",
+   "text": "You used to hide the socks. Remember?"
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:sad",
+   "text": "I don't remember anything, Mom. The machine took your face."
+  },
+  {
+   "id": "L4",
+   "who": "mari",
+   "shot": "face:mari:sad@warm",
+   "text": "Then I'll tell you. Every detail. We have time."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "mem:mari",
+   "text": "She told me about the lullaby. The wash song."
+  },
+  {
+   "id": "L6",
+   "who": "mari",
+   "shot": "face:mari:smile@warm",
+   "text": "Round and round, the water's warm. Come back home before the morn."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:hope",
+   "text": "And suddenly my chest remembered everything."
+  }
+ ]
+}

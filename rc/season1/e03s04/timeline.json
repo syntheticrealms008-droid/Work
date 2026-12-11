@@ -1,0 +1,502 @@
+{
+ "duration": 26.429,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Josie's mom's number was written on the back of the drawing. I could have called.",
+   "start": 0.45,
+   "end": 4.659
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "But Walt's voice was in my head. You never steer.",
+   "start": 4.819,
+   "end": 7.649
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "marcus",
+   "text": "Josie's at her mom's. I can't wake her at five in the morning.",
+   "start": 7.809,
+   "end": 11.391
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "Maybe you can.",
+   "start": 11.551,
+   "end": 12.807
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "I wanted to say: yes, you can. I bit it back so hard my jaw ached.",
+   "start": 13.817,
+   "end": 17.744
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "marcus",
+   "text": "If I take this route, I'll miss her birthday. Again.",
+   "start": 17.904,
+   "end": 21.001
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Two hours. He started the engine.",
+   "start": 21.161,
+   "end": 23.069
+  }
+ ],
+ "words": [
+  {
+   "w": "Josie's",
+   "start": 0.45,
+   "end": 0.826,
+   "line": 0
+  },
+  {
+   "w": "mom's",
+   "start": 0.826,
+   "end": 1.014,
+   "line": 0
+  },
+  {
+   "w": "number",
+   "start": 1.014,
+   "end": 1.39,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 1.39,
+   "end": 1.578,
+   "line": 0
+  },
+  {
+   "w": "written",
+   "start": 1.578,
+   "end": 1.953,
+   "line": 0
+  },
+  {
+   "w": "on",
+   "start": 1.953,
+   "end": 2.141,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.141,
+   "end": 2.329,
+   "line": 0
+  },
+  {
+   "w": "back",
+   "start": 2.329,
+   "end": 2.517,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 2.517,
+   "end": 2.705,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.705,
+   "end": 2.893,
+   "line": 0
+  },
+  {
+   "w": "drawing.",
+   "start": 2.893,
+   "end": 3.494,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 3.494,
+   "end": 3.682,
+   "line": 0
+  },
+  {
+   "w": "could",
+   "start": 3.682,
+   "end": 3.87,
+   "line": 0
+  },
+  {
+   "w": "have",
+   "start": 3.87,
+   "end": 4.058,
+   "line": 0
+  },
+  {
+   "w": "called.",
+   "start": 4.058,
+   "end": 4.659,
+   "line": 0
+  },
+  {
+   "w": "But",
+   "start": 4.819,
+   "end": 5.031,
+   "line": 1
+  },
+  {
+   "w": "Walt's",
+   "start": 5.031,
+   "end": 5.242,
+   "line": 1
+  },
+  {
+   "w": "voice",
+   "start": 5.242,
+   "end": 5.453,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 5.453,
+   "end": 5.664,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 5.664,
+   "end": 5.875,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "start": 5.875,
+   "end": 6.087,
+   "line": 1
+  },
+  {
+   "w": "head.",
+   "start": 6.087,
+   "end": 6.551,
+   "line": 1
+  },
+  {
+   "w": "You",
+   "start": 6.551,
+   "end": 6.762,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "start": 6.762,
+   "end": 7.185,
+   "line": 1
+  },
+  {
+   "w": "steer.",
+   "start": 7.185,
+   "end": 7.649,
+   "line": 1
+  },
+  {
+   "w": "Josie's",
+   "start": 7.809,
+   "end": 8.221,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "start": 8.221,
+   "end": 8.427,
+   "line": 2
+  },
+  {
+   "w": "her",
+   "start": 8.427,
+   "end": 8.633,
+   "line": 2
+  },
+  {
+   "w": "mom's.",
+   "start": 8.633,
+   "end": 9.086,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 9.086,
+   "end": 9.292,
+   "line": 2
+  },
+  {
+   "w": "can't",
+   "start": 9.292,
+   "end": 9.498,
+   "line": 2
+  },
+  {
+   "w": "wake",
+   "start": 9.498,
+   "end": 9.703,
+   "line": 2
+  },
+  {
+   "w": "her",
+   "start": 9.703,
+   "end": 9.909,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "start": 9.909,
+   "end": 10.115,
+   "line": 2
+  },
+  {
+   "w": "five",
+   "start": 10.115,
+   "end": 10.321,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 10.321,
+   "end": 10.527,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 10.527,
+   "end": 10.733,
+   "line": 2
+  },
+  {
+   "w": "morning.",
+   "start": 10.733,
+   "end": 11.391,
+   "line": 2
+  },
+  {
+   "w": "Maybe",
+   "start": 11.551,
+   "end": 11.85,
+   "line": 3
+  },
+  {
+   "w": "you",
+   "start": 11.85,
+   "end": 12.149,
+   "line": 3
+  },
+  {
+   "w": "can.",
+   "start": 12.149,
+   "end": 12.807,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 13.817,
+   "end": 13.999,
+   "line": 4
+  },
+  {
+   "w": "wanted",
+   "start": 13.999,
+   "end": 14.363,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 14.363,
+   "end": 14.545,
+   "line": 4
+  },
+  {
+   "w": "say:",
+   "start": 14.545,
+   "end": 14.726,
+   "line": 4
+  },
+  {
+   "w": "yes,",
+   "start": 14.726,
+   "end": 15.126,
+   "line": 4
+  },
+  {
+   "w": "you",
+   "start": 15.126,
+   "end": 15.308,
+   "line": 4
+  },
+  {
+   "w": "can.",
+   "start": 15.308,
+   "end": 15.708,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 15.708,
+   "end": 15.89,
+   "line": 4
+  },
+  {
+   "w": "bit",
+   "start": 15.89,
+   "end": 16.072,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "start": 16.072,
+   "end": 16.253,
+   "line": 4
+  },
+  {
+   "w": "back",
+   "start": 16.253,
+   "end": 16.435,
+   "line": 4
+  },
+  {
+   "w": "so",
+   "start": 16.435,
+   "end": 16.617,
+   "line": 4
+  },
+  {
+   "w": "hard",
+   "start": 16.617,
+   "end": 16.799,
+   "line": 4
+  },
+  {
+   "w": "my",
+   "start": 16.799,
+   "end": 16.981,
+   "line": 4
+  },
+  {
+   "w": "jaw",
+   "start": 16.981,
+   "end": 17.162,
+   "line": 4
+  },
+  {
+   "w": "ached.",
+   "start": 17.162,
+   "end": 17.744,
+   "line": 4
+  },
+  {
+   "w": "If",
+   "start": 17.904,
+   "end": 18.103,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 18.103,
+   "end": 18.301,
+   "line": 5
+  },
+  {
+   "w": "take",
+   "start": 18.301,
+   "end": 18.5,
+   "line": 5
+  },
+  {
+   "w": "this",
+   "start": 18.5,
+   "end": 18.698,
+   "line": 5
+  },
+  {
+   "w": "route,",
+   "start": 18.698,
+   "end": 19.135,
+   "line": 5
+  },
+  {
+   "w": "I'll",
+   "start": 19.135,
+   "end": 19.334,
+   "line": 5
+  },
+  {
+   "w": "miss",
+   "start": 19.334,
+   "end": 19.532,
+   "line": 5
+  },
+  {
+   "w": "her",
+   "start": 19.532,
+   "end": 19.731,
+   "line": 5
+  },
+  {
+   "w": "birthday.",
+   "start": 19.731,
+   "end": 20.366,
+   "line": 5
+  },
+  {
+   "w": "Again.",
+   "start": 20.366,
+   "end": 21.001,
+   "line": 5
+  },
+  {
+   "w": "Two",
+   "start": 21.161,
+   "end": 21.345,
+   "line": 6
+  },
+  {
+   "w": "hours.",
+   "start": 21.345,
+   "end": 21.748,
+   "line": 6
+  },
+  {
+   "w": "He",
+   "start": 21.748,
+   "end": 21.932,
+   "line": 6
+  },
+  {
+   "w": "started",
+   "start": 21.932,
+   "end": 22.298,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 22.298,
+   "end": 22.482,
+   "line": 6
+  },
+  {
+   "w": "engine.",
+   "start": 22.482,
+   "end": 23.069,
+   "line": 6
+  }
+ ],
+ "title": "I Wanted to Call His Daughter. I Couldn't."
+}

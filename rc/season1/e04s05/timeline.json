@@ -1,0 +1,360 @@
+{
+ "duration": 21.812,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Four in the morning. Walt was asleep in his chair.",
+   "start": 0.45,
+   "end": 3.092
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The back office door was never locked. That made it worse.",
+   "start": 3.252,
+   "end": 6.48
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Inside, a ledger. Every object the machine ever returned. Every name.",
+   "start": 6.64,
+   "end": 10.677
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "Marcus. Lena. Daniel. Forty years of names. Forty years of nights.",
+   "start": 10.837,
+   "end": 14.559
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "I turned to the first page. The first return.",
+   "start": 15.569,
+   "end": 18.452
+  }
+ ],
+ "words": [
+  {
+   "w": "Four",
+   "start": 0.45,
+   "end": 0.633,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 0.633,
+   "end": 0.817,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 0.817,
+   "end": 1.0,
+   "line": 0
+  },
+  {
+   "w": "morning.",
+   "start": 1.0,
+   "end": 1.587,
+   "line": 0
+  },
+  {
+   "w": "Walt",
+   "start": 1.587,
+   "end": 1.771,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 1.771,
+   "end": 1.954,
+   "line": 0
+  },
+  {
+   "w": "asleep",
+   "start": 1.954,
+   "end": 2.321,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.321,
+   "end": 2.505,
+   "line": 0
+  },
+  {
+   "w": "his",
+   "start": 2.505,
+   "end": 2.688,
+   "line": 0
+  },
+  {
+   "w": "chair.",
+   "start": 2.688,
+   "end": 3.092,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 3.252,
+   "end": 3.448,
+   "line": 1
+  },
+  {
+   "w": "back",
+   "start": 3.448,
+   "end": 3.645,
+   "line": 1
+  },
+  {
+   "w": "office",
+   "start": 3.645,
+   "end": 4.039,
+   "line": 1
+  },
+  {
+   "w": "door",
+   "start": 4.039,
+   "end": 4.236,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 4.236,
+   "end": 4.433,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "start": 4.433,
+   "end": 4.826,
+   "line": 1
+  },
+  {
+   "w": "locked.",
+   "start": 4.826,
+   "end": 5.456,
+   "line": 1
+  },
+  {
+   "w": "That",
+   "start": 5.456,
+   "end": 5.653,
+   "line": 1
+  },
+  {
+   "w": "made",
+   "start": 5.653,
+   "end": 5.85,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "start": 5.85,
+   "end": 6.047,
+   "line": 1
+  },
+  {
+   "w": "worse.",
+   "start": 6.047,
+   "end": 6.48,
+   "line": 1
+  },
+  {
+   "w": "Inside,",
+   "start": 6.64,
+   "end": 7.122,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 7.122,
+   "end": 7.272,
+   "line": 2
+  },
+  {
+   "w": "ledger.",
+   "start": 7.272,
+   "end": 7.754,
+   "line": 2
+  },
+  {
+   "w": "Every",
+   "start": 7.754,
+   "end": 8.206,
+   "line": 2
+  },
+  {
+   "w": "object",
+   "start": 8.206,
+   "end": 8.507,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 8.507,
+   "end": 8.658,
+   "line": 2
+  },
+  {
+   "w": "machine",
+   "start": 8.658,
+   "end": 8.959,
+   "line": 2
+  },
+  {
+   "w": "ever",
+   "start": 8.959,
+   "end": 9.261,
+   "line": 2
+  },
+  {
+   "w": "returned.",
+   "start": 9.261,
+   "end": 9.893,
+   "line": 2
+  },
+  {
+   "w": "Every",
+   "start": 9.893,
+   "end": 10.345,
+   "line": 2
+  },
+  {
+   "w": "name.",
+   "start": 10.345,
+   "end": 10.677,
+   "line": 2
+  },
+  {
+   "w": "Marcus.",
+   "start": 10.837,
+   "end": 11.355,
+   "line": 3
+  },
+  {
+   "w": "Lena.",
+   "start": 11.355,
+   "end": 11.873,
+   "line": 3
+  },
+  {
+   "w": "Daniel.",
+   "start": 11.873,
+   "end": 12.39,
+   "line": 3
+  },
+  {
+   "w": "Forty",
+   "start": 12.39,
+   "end": 12.714,
+   "line": 3
+  },
+  {
+   "w": "years",
+   "start": 12.714,
+   "end": 12.876,
+   "line": 3
+  },
+  {
+   "w": "of",
+   "start": 12.876,
+   "end": 13.038,
+   "line": 3
+  },
+  {
+   "w": "names.",
+   "start": 13.038,
+   "end": 13.556,
+   "line": 3
+  },
+  {
+   "w": "Forty",
+   "start": 13.556,
+   "end": 13.88,
+   "line": 3
+  },
+  {
+   "w": "years",
+   "start": 13.88,
+   "end": 14.041,
+   "line": 3
+  },
+  {
+   "w": "of",
+   "start": 14.041,
+   "end": 14.203,
+   "line": 3
+  },
+  {
+   "w": "nights.",
+   "start": 14.203,
+   "end": 14.559,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 15.569,
+   "end": 15.784,
+   "line": 4
+  },
+  {
+   "w": "turned",
+   "start": 15.784,
+   "end": 16.215,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 16.215,
+   "end": 16.43,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 16.43,
+   "end": 16.645,
+   "line": 4
+  },
+  {
+   "w": "first",
+   "start": 16.645,
+   "end": 16.86,
+   "line": 4
+  },
+  {
+   "w": "page.",
+   "start": 16.86,
+   "end": 17.333,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "start": 17.333,
+   "end": 17.548,
+   "line": 4
+  },
+  {
+   "w": "first",
+   "start": 17.548,
+   "end": 17.763,
+   "line": 4
+  },
+  {
+   "w": "return.",
+   "start": 17.763,
+   "end": 18.452,
+   "line": 4
+  }
+ ],
+ "title": "I Found the Ledger Walt Keeps Hidden"
+}

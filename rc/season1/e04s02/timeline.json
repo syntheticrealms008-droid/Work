@@ -1,0 +1,442 @@
+{
+ "duration": 24.73,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "On the back, in her handwriting, one sentence.",
+   "start": 0.45,
+   "end": 2.917
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "I'm sorry I never came home.",
+   "start": 3.077,
+   "end": 4.946
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "I was seven the night she disappeared. I'd been asleep in the back booth.",
+   "start": 5.106,
+   "end": 8.909
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "I remember a hum. I remember warm light. I remember nothing else.",
+   "start": 9.069,
+   "end": 12.861
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "Fifteen years. And now an apology. Not a goodbye.",
+   "start": 13.871,
+   "end": 17.065
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "noah",
+   "text": "If she's sorry, she's somewhere.",
+   "start": 17.225,
+   "end": 18.973
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Then I saw the tag clipped to the photo.",
+   "start": 19.133,
+   "end": 21.37
+  }
+ ],
+ "words": [
+  {
+   "w": "On",
+   "start": 0.45,
+   "end": 0.608,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 0.608,
+   "end": 0.766,
+   "line": 0
+  },
+  {
+   "w": "back,",
+   "start": 0.766,
+   "end": 1.114,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 1.114,
+   "end": 1.272,
+   "line": 0
+  },
+  {
+   "w": "her",
+   "start": 1.272,
+   "end": 1.431,
+   "line": 0
+  },
+  {
+   "w": "handwriting,",
+   "start": 1.431,
+   "end": 2.095,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "start": 2.095,
+   "end": 2.411,
+   "line": 0
+  },
+  {
+   "w": "sentence.",
+   "start": 2.411,
+   "end": 2.917,
+   "line": 0
+  },
+  {
+   "w": "I'm",
+   "start": 3.077,
+   "end": 3.28,
+   "line": 1
+  },
+  {
+   "w": "sorry",
+   "start": 3.28,
+   "end": 3.687,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 3.687,
+   "end": 3.89,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "start": 3.89,
+   "end": 4.296,
+   "line": 1
+  },
+  {
+   "w": "came",
+   "start": 4.296,
+   "end": 4.499,
+   "line": 1
+  },
+  {
+   "w": "home.",
+   "start": 4.499,
+   "end": 4.946,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 5.106,
+   "end": 5.284,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "start": 5.284,
+   "end": 5.462,
+   "line": 2
+  },
+  {
+   "w": "seven",
+   "start": 5.462,
+   "end": 5.817,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 5.817,
+   "end": 5.995,
+   "line": 2
+  },
+  {
+   "w": "night",
+   "start": 5.995,
+   "end": 6.172,
+   "line": 2
+  },
+  {
+   "w": "she",
+   "start": 6.172,
+   "end": 6.35,
+   "line": 2
+  },
+  {
+   "w": "disappeared.",
+   "start": 6.35,
+   "end": 7.274,
+   "line": 2
+  },
+  {
+   "w": "I'd",
+   "start": 7.274,
+   "end": 7.452,
+   "line": 2
+  },
+  {
+   "w": "been",
+   "start": 7.452,
+   "end": 7.63,
+   "line": 2
+  },
+  {
+   "w": "asleep",
+   "start": 7.63,
+   "end": 7.985,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 7.985,
+   "end": 8.163,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 8.163,
+   "end": 8.34,
+   "line": 2
+  },
+  {
+   "w": "back",
+   "start": 8.34,
+   "end": 8.518,
+   "line": 2
+  },
+  {
+   "w": "booth.",
+   "start": 8.518,
+   "end": 8.909,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 9.069,
+   "end": 9.237,
+   "line": 3
+  },
+  {
+   "w": "remember",
+   "start": 9.237,
+   "end": 9.74,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 9.74,
+   "end": 9.908,
+   "line": 3
+  },
+  {
+   "w": "hum.",
+   "start": 9.908,
+   "end": 10.277,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 10.277,
+   "end": 10.445,
+   "line": 3
+  },
+  {
+   "w": "remember",
+   "start": 10.445,
+   "end": 10.948,
+   "line": 3
+  },
+  {
+   "w": "warm",
+   "start": 10.948,
+   "end": 11.116,
+   "line": 3
+  },
+  {
+   "w": "light.",
+   "start": 11.116,
+   "end": 11.485,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 11.485,
+   "end": 11.653,
+   "line": 3
+  },
+  {
+   "w": "remember",
+   "start": 11.653,
+   "end": 12.156,
+   "line": 3
+  },
+  {
+   "w": "nothing",
+   "start": 12.156,
+   "end": 12.492,
+   "line": 3
+  },
+  {
+   "w": "else.",
+   "start": 12.492,
+   "end": 12.861,
+   "line": 3
+  },
+  {
+   "w": "Fifteen",
+   "start": 13.871,
+   "end": 14.256,
+   "line": 4
+  },
+  {
+   "w": "years.",
+   "start": 14.256,
+   "end": 14.679,
+   "line": 4
+  },
+  {
+   "w": "And",
+   "start": 14.679,
+   "end": 14.871,
+   "line": 4
+  },
+  {
+   "w": "now",
+   "start": 14.871,
+   "end": 15.064,
+   "line": 4
+  },
+  {
+   "w": "an",
+   "start": 15.064,
+   "end": 15.256,
+   "line": 4
+  },
+  {
+   "w": "apology.",
+   "start": 15.256,
+   "end": 16.256,
+   "line": 4
+  },
+  {
+   "w": "Not",
+   "start": 16.256,
+   "end": 16.449,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 16.449,
+   "end": 16.641,
+   "line": 4
+  },
+  {
+   "w": "goodbye.",
+   "start": 16.641,
+   "end": 17.065,
+   "line": 4
+  },
+  {
+   "w": "If",
+   "start": 17.225,
+   "end": 17.393,
+   "line": 5
+  },
+  {
+   "w": "she's",
+   "start": 17.393,
+   "end": 17.561,
+   "line": 5
+  },
+  {
+   "w": "sorry,",
+   "start": 17.561,
+   "end": 18.099,
+   "line": 5
+  },
+  {
+   "w": "she's",
+   "start": 18.099,
+   "end": 18.267,
+   "line": 5
+  },
+  {
+   "w": "somewhere.",
+   "start": 18.267,
+   "end": 18.973,
+   "line": 5
+  },
+  {
+   "w": "Then",
+   "start": 19.133,
+   "end": 19.316,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 19.316,
+   "end": 19.5,
+   "line": 6
+  },
+  {
+   "w": "saw",
+   "start": 19.5,
+   "end": 19.683,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 19.683,
+   "end": 19.866,
+   "line": 6
+  },
+  {
+   "w": "tag",
+   "start": 19.866,
+   "end": 20.05,
+   "line": 6
+  },
+  {
+   "w": "clipped",
+   "start": 20.05,
+   "end": 20.417,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 20.417,
+   "end": 20.6,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 20.6,
+   "end": 20.783,
+   "line": 6
+  },
+  {
+   "w": "photo.",
+   "start": 20.783,
+   "end": 21.37,
+   "line": 6
+  }
+ ],
+ "title": "The Note on the Back Was in My Mother's Handwriting"
+}

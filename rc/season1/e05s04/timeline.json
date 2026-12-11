@@ -1,0 +1,516 @@
+{
+ "duration": 27.418,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "It wasn't a pop song. It wasn't anything from the radio.",
+   "start": 0.45,
+   "end": 3.699
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "It was soft, and slow, and sweet. My chest knew it before my head did.",
+   "start": 3.859,
+   "end": 7.758
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "I knew this song. I knew every note.",
+   "start": 7.918,
+   "end": 9.97
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "And behind me, Washer Seven began to hum along.",
+   "start": 10.13,
+   "end": 12.972
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "noah",
+   "text": "That's the song my mom sang to me.",
+   "start": 13.982,
+   "end": 16.016
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "Dina looked at me. Then at the machine.",
+   "start": 16.176,
+   "end": 18.322
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "dina",
+   "text": "Noah, why is the washer humming his song?",
+   "start": 18.482,
+   "end": 21.669
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "I had no answer. Eight hours left.",
+   "start": 21.829,
+   "end": 24.058
+  }
+ ],
+ "words": [
+  {
+   "w": "It",
+   "start": 0.45,
+   "end": 0.648,
+   "line": 0
+  },
+  {
+   "w": "wasn't",
+   "start": 0.648,
+   "end": 0.846,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 0.846,
+   "end": 1.044,
+   "line": 0
+  },
+  {
+   "w": "pop",
+   "start": 1.044,
+   "end": 1.242,
+   "line": 0
+  },
+  {
+   "w": "song.",
+   "start": 1.242,
+   "end": 1.678,
+   "line": 0
+  },
+  {
+   "w": "It",
+   "start": 1.678,
+   "end": 1.876,
+   "line": 0
+  },
+  {
+   "w": "wasn't",
+   "start": 1.876,
+   "end": 2.074,
+   "line": 0
+  },
+  {
+   "w": "anything",
+   "start": 2.074,
+   "end": 2.669,
+   "line": 0
+  },
+  {
+   "w": "from",
+   "start": 2.669,
+   "end": 2.867,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.867,
+   "end": 3.065,
+   "line": 0
+  },
+  {
+   "w": "radio.",
+   "start": 3.065,
+   "end": 3.699,
+   "line": 0
+  },
+  {
+   "w": "It",
+   "start": 3.859,
+   "end": 4.046,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 4.046,
+   "end": 4.234,
+   "line": 1
+  },
+  {
+   "w": "soft,",
+   "start": 4.234,
+   "end": 4.646,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 4.646,
+   "end": 4.834,
+   "line": 1
+  },
+  {
+   "w": "slow,",
+   "start": 4.834,
+   "end": 5.246,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 5.246,
+   "end": 5.434,
+   "line": 1
+  },
+  {
+   "w": "sweet.",
+   "start": 5.434,
+   "end": 5.846,
+   "line": 1
+  },
+  {
+   "w": "My",
+   "start": 5.846,
+   "end": 6.034,
+   "line": 1
+  },
+  {
+   "w": "chest",
+   "start": 6.034,
+   "end": 6.221,
+   "line": 1
+  },
+  {
+   "w": "knew",
+   "start": 6.221,
+   "end": 6.408,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "start": 6.408,
+   "end": 6.596,
+   "line": 1
+  },
+  {
+   "w": "before",
+   "start": 6.596,
+   "end": 6.971,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "start": 6.971,
+   "end": 7.158,
+   "line": 1
+  },
+  {
+   "w": "head",
+   "start": 7.158,
+   "end": 7.346,
+   "line": 1
+  },
+  {
+   "w": "did.",
+   "start": 7.346,
+   "end": 7.758,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 7.918,
+   "end": 8.084,
+   "line": 2
+  },
+  {
+   "w": "knew",
+   "start": 8.084,
+   "end": 8.249,
+   "line": 2
+  },
+  {
+   "w": "this",
+   "start": 8.249,
+   "end": 8.415,
+   "line": 2
+  },
+  {
+   "w": "song.",
+   "start": 8.415,
+   "end": 8.779,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 8.779,
+   "end": 8.944,
+   "line": 2
+  },
+  {
+   "w": "knew",
+   "start": 8.944,
+   "end": 9.109,
+   "line": 2
+  },
+  {
+   "w": "every",
+   "start": 9.109,
+   "end": 9.606,
+   "line": 2
+  },
+  {
+   "w": "note.",
+   "start": 9.606,
+   "end": 9.97,
+   "line": 2
+  },
+  {
+   "w": "And",
+   "start": 10.13,
+   "end": 10.303,
+   "line": 3
+  },
+  {
+   "w": "behind",
+   "start": 10.303,
+   "end": 10.65,
+   "line": 3
+  },
+  {
+   "w": "me,",
+   "start": 10.65,
+   "end": 11.031,
+   "line": 3
+  },
+  {
+   "w": "Washer",
+   "start": 11.031,
+   "end": 11.378,
+   "line": 3
+  },
+  {
+   "w": "Seven",
+   "start": 11.378,
+   "end": 11.724,
+   "line": 3
+  },
+  {
+   "w": "began",
+   "start": 11.724,
+   "end": 12.071,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 12.071,
+   "end": 12.244,
+   "line": 3
+  },
+  {
+   "w": "hum",
+   "start": 12.244,
+   "end": 12.417,
+   "line": 3
+  },
+  {
+   "w": "along.",
+   "start": 12.417,
+   "end": 12.972,
+   "line": 3
+  },
+  {
+   "w": "That's",
+   "start": 13.982,
+   "end": 14.203,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 14.203,
+   "end": 14.424,
+   "line": 4
+  },
+  {
+   "w": "song",
+   "start": 14.424,
+   "end": 14.645,
+   "line": 4
+  },
+  {
+   "w": "my",
+   "start": 14.645,
+   "end": 14.866,
+   "line": 4
+  },
+  {
+   "w": "mom",
+   "start": 14.866,
+   "end": 15.087,
+   "line": 4
+  },
+  {
+   "w": "sang",
+   "start": 15.087,
+   "end": 15.308,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 15.308,
+   "end": 15.529,
+   "line": 4
+  },
+  {
+   "w": "me.",
+   "start": 15.529,
+   "end": 16.016,
+   "line": 4
+  },
+  {
+   "w": "Dina",
+   "start": 16.176,
+   "end": 16.496,
+   "line": 5
+  },
+  {
+   "w": "looked",
+   "start": 16.496,
+   "end": 16.816,
+   "line": 5
+  },
+  {
+   "w": "at",
+   "start": 16.816,
+   "end": 16.977,
+   "line": 5
+  },
+  {
+   "w": "me.",
+   "start": 16.977,
+   "end": 17.329,
+   "line": 5
+  },
+  {
+   "w": "Then",
+   "start": 17.329,
+   "end": 17.489,
+   "line": 5
+  },
+  {
+   "w": "at",
+   "start": 17.489,
+   "end": 17.649,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 17.649,
+   "end": 17.809,
+   "line": 5
+  },
+  {
+   "w": "machine.",
+   "start": 17.809,
+   "end": 18.322,
+   "line": 5
+  },
+  {
+   "w": "Noah,",
+   "start": 18.482,
+   "end": 19.047,
+   "line": 6
+  },
+  {
+   "w": "why",
+   "start": 19.047,
+   "end": 19.304,
+   "line": 6
+  },
+  {
+   "w": "is",
+   "start": 19.304,
+   "end": 19.561,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 19.561,
+   "end": 19.818,
+   "line": 6
+  },
+  {
+   "w": "washer",
+   "start": 19.818,
+   "end": 20.332,
+   "line": 6
+  },
+  {
+   "w": "humming",
+   "start": 20.332,
+   "end": 20.847,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 20.847,
+   "end": 21.104,
+   "line": 6
+  },
+  {
+   "w": "song?",
+   "start": 21.104,
+   "end": 21.669,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 21.829,
+   "end": 22.043,
+   "line": 7
+  },
+  {
+   "w": "had",
+   "start": 22.043,
+   "end": 22.258,
+   "line": 7
+  },
+  {
+   "w": "no",
+   "start": 22.258,
+   "end": 22.472,
+   "line": 7
+  },
+  {
+   "w": "answer.",
+   "start": 22.472,
+   "end": 23.158,
+   "line": 7
+  },
+  {
+   "w": "Eight",
+   "start": 23.158,
+   "end": 23.372,
+   "line": 7
+  },
+  {
+   "w": "hours",
+   "start": 23.372,
+   "end": 23.587,
+   "line": 7
+  },
+  {
+   "w": "left.",
+   "start": 23.587,
+   "end": 24.058,
+   "line": 7
+  }
+ ],
+ "title": "The Song Rafael Hummed Was a Song I Knew"
+}

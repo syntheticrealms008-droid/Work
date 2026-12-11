@@ -1,0 +1,54 @@
+{
+ "title": "I Wrote Back. Then She Told Me the Truth.",
+ "ep": 9,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 95,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:note:Where are you? How do I get you home?:56",
+   "text": "I wrote fast. Three questions."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "drum:hum",
+   "text": "The machine hummed. Walt stood very still."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "obj:note:I'm between. I can't come home unless someone takes my place.:48",
+   "text": "Her answer came before I could blink."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "Takes your place?"
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "The keeper, Noah. The door needs one."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "She had been holding that door open for fifteen years."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Noah:2 DAYS",
+   "text": "Two days."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "title": "He Chose His Daughter. I Didn't Say a Word.",
+ "ep": 3,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 35,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:truckstop",
+   "text": "Marcus sat there, idling. The engine hummed. So did my heartbeat."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:marcus:worried",
+   "text": "He looked at the drawing. Then at the road."
+  },
+  {
+   "id": "L3",
+   "who": "marcus",
+   "shot": "face:marcus:sad",
+   "text": "She wrote Daddy and Me because I'm never there."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:tag:Marcus:1 HOUR",
+   "text": "One hour. I said nothing. I just stood in the rain."
+  },
+  {
+   "id": "L5",
+   "who": "marcus",
+   "shot": "face:marcus:hope",
+   "text": "I'm calling dispatch. I'll take the local route."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:drawing:Daddy and Me",
+   "text": "He taped the drawing next to her photograph."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:hope",
+   "text": "For the first time in a long time, I felt something that wasn't dread."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "Then Walt texted me four words. Come back. Right now."
+  }
+ ]
+}

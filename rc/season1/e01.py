@@ -1,0 +1,52 @@
+EP, NAME = 1, "The Ring"
+BLURB = "Daniel Reyes is five hours from signing his divorce papers when Washer No. 7 returns the wedding ring he threw into a river. (Part 1 is the already-built cold open: the handwriting, 'Hurry, Noah.', 'Mom?')"
+SHORTS = [
+ dict(ep=1, part=2, title="The One Rule You Can't Break (Rule 3 Costs You)", log="Walt lays down the rules of the machine. Noah hides the back of the tag from him, and the ink is still wet.", lines=[
+  "n|obj:tagback:Hurry,:Noah.|I didn't tell Walt about the back of the tag.",
+  "walt|face:walt:stern|Three rules, kid. One thing a night. The tag is the clock.",
+  "walt|same|And rule three: you return it. You never steer.",
+  "noah|face:noah:worried|And if I do?",
+  "walt|face:walt:stern:d|Then it takes something from you.",
+  "noah|two:noah:walt:worried:stern|Takes what?",
+  "walt|same|Go find Daniel. Four hours and forty minutes.",
+  "n|obj:tagback:Hurry,:Noah.|I looked at the ink again. It was still wet."]),
+ dict(ep=1, part=3, title="He Was About to Sign the Papers. Then the Ring Came Back.", log="At 3 a.m. Noah finds Daniel at the diner. The ring he threw into a river three years ago is on the table.", lines=[
+  "n|obj:papers|Daniel Reyes had a pen in one hand and divorce papers in the other.",
+  "n|place:diner|Three a.m. at Rosie's Diner. The only light left in Wren Falls.",
+  "waitress|face:waitress:worried|Honey, he's been staring at those papers for an hour.",
+  "n|two:noah:daniel:neutral:tired|I sat across from him and slid the ring over the table.",
+  "daniel|same|Where did you get this?",
+  "noah|same|It was returned.",
+  "daniel|face:daniel:shock!|I threw this ring into the river three years ago.",
+  "n|obj:ring|And it came out of a washing machine. Warm. Dry.",
+  "daniel|face:daniel:suspicious|Who sent you?"]),
+ dict(ep=1, part=4, title="Why He Threw His Wedding Ring Into a River", log="Daniel tells Noah what happened on the bridge. Noah bites his tongue; the tag says two hours.", lines=[
+  "n|mem:bridge|Three years ago, Daniel Reyes stood on a bridge and threw his wedding ring into the river.",
+  "daniel|face:daniel:sad|Elena asked me for two words. Just two. I'm sorry.",
+  "daniel|same|I was too proud. So I threw the ring instead.",
+  "n|place:diner|He told me all of it, right there between the ketchup and the sugar.",
+  "n|face:noah:worried|Every part of me wanted to scream it. Don't sign. Go home.",
+  "n|sil:walt|But Walt's rule was in my head. You never steer.",
+  "noah|two:noah:daniel:worried:sad|I can't tell you what to do.",
+  "daniel|same|Then why are you here?",
+  "n|obj:tag:Daniel:2 HOURS|The tag said two hours. Daniel stood up and walked out into the rain."]),
+ dict(ep=1, part=5, title="One Hour Left: What Daniel Did With the Ring", log="On the bridge, with an hour on the clock, Daniel makes his choice while Noah says nothing. Then the tag changes.", lines=[
+  "n|place:bridge|Daniel walked back to the bridge. I followed ten steps behind.",
+  "n|obj:tag:Daniel:1 HOUR|The tag said one hour.",
+  "daniel|face:daniel:worried|If I sign, it's over. If I don't, it's still over.",
+  "n|obj:ring|He held the ring up to the streetlight.",
+  "daniel|face:daniel:sad|She always said I'd never apologize first.",
+  "n|face:noah:tired|Every part of me wanted to say it for him. I said nothing.",
+  "n|obj:papers|He folded the papers once. Twice. Into his pocket.",
+  "daniel|face:daniel:hope|I'm going to go say it.",
+  "n|obj:tagback:Thank you,:Noah.|When I looked at the tag again, the back had changed."]),
+ dict(ep=1, part=6, title="The Washing Machine Turned On a Minute Early", log="The next night, Washer 7 wakes at 2:16, a full minute early, for the first time in forty years. A new letter, a new tag.", lines=[
+  "n|clock:2:16|The next night, I was early. 2:16 a.m.",
+  "n|place:laundromat|Washer Seven was silent. Walt stood beside me with his arms crossed.",
+  "n|drum:hum|Then the drum began to glow. A full minute early.",
+  "walt|face:walt:afraid!|In forty years, it has never done that.",
+  "noah|face:noah:worried|What's changing?",
+  "walt|face:walt:stern|Something. Someone. Get ready, kid.",
+  "n|obj:letter:To Lena:read after I'm gone|Inside the drum, a sealed letter.",
+  "n|obj:tag:Lena:9 HOURS|And a tag. A new name. A new clock."], next="Episode 2: The Letter"),
+]

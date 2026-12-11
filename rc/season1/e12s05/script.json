@@ -1,0 +1,48 @@
+{
+ "title": "I Chose to Be the Keeper",
+ "ep": 12,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 125,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "noah",
+   "shot": "face:noah:neutral",
+   "text": "I'll stay on this side. You stay on yours. Every night."
+  },
+  {
+   "id": "L2",
+   "who": "mari",
+   "shot": "face:mari:hope@warm",
+   "text": "You'd give up your life."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:smile",
+   "text": "No. I'd get one. A real one, with you in it. Every night at 2:17."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:walt:smile",
+   "text": "Walt took off his cap. Dina cried. Tess pretended she wasn't crying."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:briggs:neutral",
+   "text": "Briggs closed the old case file and slid it into his pocket."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:note:I'm sorry I never came home. I'm here every night.:48",
+   "text": "And my mother's note had a new ending."
+  }
+ ]
+}

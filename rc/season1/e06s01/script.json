@@ -1,0 +1,54 @@
+{
+ "title": "The Key the Washing Machine Returned Opened Something Unexpected",
+ "ep": 6,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 61,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:key:217",
+   "text": "A key. An orange tag. Unit 217."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "obj:tag:Tess:5 HOURS",
+   "text": "The tag said Tess."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:shock",
+   "text": "Tess? The girl in the back booth?"
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "face:walt:worried",
+   "text": "She's seventeen. She's been sleeping in that booth more nights than she tells people."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "place:booth",
+   "text": "She was there right now. Backpack on the seat. Headphones in. Pretending to read."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:tess:neutral",
+   "text": "She looked up. She saw the key. She stopped pretending."
+  },
+  {
+   "id": "L7",
+   "who": "tess",
+   "shot": "same",
+   "text": "That's mine."
+  }
+ ]
+}

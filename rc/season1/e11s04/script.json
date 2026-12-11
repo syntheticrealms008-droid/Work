@@ -1,0 +1,54 @@
+{
+ "title": "Walt's Last Night as Owner",
+ "ep": 11,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 114,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "Walt took the offer papers out of the drawer."
+  },
+  {
+   "id": "L2",
+   "who": "walt",
+   "shot": "face:walt:tired",
+   "text": "I've been selling this place in my head for forty years."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "same",
+   "text": "If you stay, I'll keep it open. If you leave, I'll tear it down myself."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:papers:OFFER TO PURCHASE",
+   "text": "He tore the papers in half."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:walt:sad",
+   "text": "It was louder than anything I'd ever heard."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "Walt, I haven't decided."
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "same",
+   "text": "I know. I just wanted you to have all your choices."
+  }
+ ]
+}

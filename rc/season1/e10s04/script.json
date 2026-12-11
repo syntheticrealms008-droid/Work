@@ -1,0 +1,48 @@
+{
+ "title": "I Broke the Rule to Save Him. It Took My Mother's Face.",
+ "ep": 10,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 104,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "drum:bright!",
+   "text": "He started climbing in."
+  },
+  {
+   "id": "L2",
+   "who": "noah",
+   "shot": "face:noah:angry",
+   "text": "Clara wouldn't want this!"
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "hands:ring",
+   "text": "I grabbed his arm. I pulled him back. That was steering. The biggest steer of my life."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "title:RULE/BROKEN",
+   "text": "The lights went out. Every one."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "And something went out inside me."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "mem:mari",
+   "text": "I reached for my mother's face, the one I'd kept for fifteen years. It was a blank oval."
+  }
+ ]
+}

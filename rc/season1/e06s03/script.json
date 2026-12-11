@@ -1,0 +1,54 @@
+{
+ "title": "What Was Inside Storage Unit 217 Wasn't Money",
+ "ep": 6,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 63,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:storage",
+   "text": "Ironside Storage. Unit 217. The door was heavy and cold."
+  },
+  {
+   "id": "L2",
+   "who": "tess",
+   "shot": "face:tess:worried",
+   "text": "I've been saving for two years. For a bus ticket. And a new name."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:tess:sad",
+   "text": "Inside: one duffel bag. A thick envelope of cash. A photograph of a younger Tess with a woman who looked like her."
+  },
+  {
+   "id": "L4",
+   "who": "tess",
+   "shot": "same",
+   "text": "That's my mom. She left when I was nine."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "obj:tag:Tess:4 HOURS",
+   "text": "The bus to Columbus left at 7:17."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "Why 7:17?"
+  },
+  {
+   "id": "L7",
+   "who": "tess",
+   "shot": "face:tess:smirk",
+   "text": "Because I wanted to be on the same clock as you freaks."
+  }
+ ]
+}

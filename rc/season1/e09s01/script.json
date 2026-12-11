@@ -1,0 +1,54 @@
+{
+ "title": "I Wrote My Mother a Letter and Put It in the Washing Machine",
+ "ep": 9,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 91,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:note:Mom, are you there? It's me. It's Noah.:60",
+   "text": "I wrote three lines. My handwriting shook."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "I put the note in the drum myself, and closed the door."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "face:walt:worried",
+   "text": "You know that doesn't work."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:tired",
+   "text": "Nothing's worked for fifteen years. I'm trying something."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "drum:idle",
+   "text": "The drum stayed dark. The tag in my pocket had four days left."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "I went home. I couldn't eat. I couldn't sleep."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "clock:1:30",
+   "text": "I watched the ceiling until it was time to go back."
+  }
+ ]
+}

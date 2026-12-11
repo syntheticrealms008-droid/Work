@@ -1,0 +1,436 @@
+{
+ "duration": 25.675,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Every tag I'd ever seen counted in hours. This one counted in days.",
+   "start": 0.45,
+   "end": 4.765
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "noah",
+   "text": "Walt. What happens in seven days?",
+   "start": 4.925,
+   "end": 7.105
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "walt",
+   "text": "I don't know.",
+   "start": 7.265,
+   "end": 8.076
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "He said it too fast.",
+   "start": 8.236,
+   "end": 9.844
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "Something big was coming. Something with a deadline, and the deadline was me.",
+   "start": 10.004,
+   "end": 14.063
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "Then I saw the letter on Walt's desk. An offer to buy the laundromat. Closing in seven days.",
+   "start": 15.073,
+   "end": 20.445
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "That was no coincidence.",
+   "start": 20.605,
+   "end": 22.315
+  }
+ ],
+ "words": [
+  {
+   "w": "Every",
+   "start": 0.45,
+   "end": 1.055,
+   "line": 0
+  },
+  {
+   "w": "tag",
+   "start": 1.055,
+   "end": 1.257,
+   "line": 0
+  },
+  {
+   "w": "I'd",
+   "start": 1.257,
+   "end": 1.458,
+   "line": 0
+  },
+  {
+   "w": "ever",
+   "start": 1.458,
+   "end": 1.862,
+   "line": 0
+  },
+  {
+   "w": "seen",
+   "start": 1.862,
+   "end": 2.063,
+   "line": 0
+  },
+  {
+   "w": "counted",
+   "start": 2.063,
+   "end": 2.466,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.466,
+   "end": 2.668,
+   "line": 0
+  },
+  {
+   "w": "hours.",
+   "start": 2.668,
+   "end": 3.112,
+   "line": 0
+  },
+  {
+   "w": "This",
+   "start": 3.112,
+   "end": 3.313,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "start": 3.313,
+   "end": 3.717,
+   "line": 0
+  },
+  {
+   "w": "counted",
+   "start": 3.717,
+   "end": 4.12,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 4.12,
+   "end": 4.322,
+   "line": 0
+  },
+  {
+   "w": "days.",
+   "start": 4.322,
+   "end": 4.765,
+   "line": 0
+  },
+  {
+   "w": "Walt.",
+   "start": 4.925,
+   "end": 5.386,
+   "line": 1
+  },
+  {
+   "w": "What",
+   "start": 5.386,
+   "end": 5.596,
+   "line": 1
+  },
+  {
+   "w": "happens",
+   "start": 5.596,
+   "end": 6.015,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 6.015,
+   "end": 6.225,
+   "line": 1
+  },
+  {
+   "w": "seven",
+   "start": 6.225,
+   "end": 6.644,
+   "line": 1
+  },
+  {
+   "w": "days?",
+   "start": 6.644,
+   "end": 7.105,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 7.265,
+   "end": 7.458,
+   "line": 2
+  },
+  {
+   "w": "don't",
+   "start": 7.458,
+   "end": 7.652,
+   "line": 2
+  },
+  {
+   "w": "know.",
+   "start": 7.652,
+   "end": 8.076,
+   "line": 2
+  },
+  {
+   "w": "He",
+   "start": 8.236,
+   "end": 8.496,
+   "line": 3
+  },
+  {
+   "w": "said",
+   "start": 8.496,
+   "end": 8.755,
+   "line": 3
+  },
+  {
+   "w": "it",
+   "start": 8.755,
+   "end": 9.014,
+   "line": 3
+  },
+  {
+   "w": "too",
+   "start": 9.014,
+   "end": 9.273,
+   "line": 3
+  },
+  {
+   "w": "fast.",
+   "start": 9.273,
+   "end": 9.844,
+   "line": 3
+  },
+  {
+   "w": "Something",
+   "start": 10.004,
+   "end": 10.52,
+   "line": 4
+  },
+  {
+   "w": "big",
+   "start": 10.52,
+   "end": 10.692,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 10.692,
+   "end": 10.864,
+   "line": 4
+  },
+  {
+   "w": "coming.",
+   "start": 10.864,
+   "end": 11.414,
+   "line": 4
+  },
+  {
+   "w": "Something",
+   "start": 11.414,
+   "end": 11.93,
+   "line": 4
+  },
+  {
+   "w": "with",
+   "start": 11.93,
+   "end": 12.102,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 12.102,
+   "end": 12.274,
+   "line": 4
+  },
+  {
+   "w": "deadline,",
+   "start": 12.274,
+   "end": 12.824,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 12.824,
+   "end": 12.996,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 12.996,
+   "end": 13.168,
+   "line": 4
+  },
+  {
+   "w": "deadline",
+   "start": 13.168,
+   "end": 13.512,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 13.512,
+   "end": 13.684,
+   "line": 4
+  },
+  {
+   "w": "me.",
+   "start": 13.684,
+   "end": 14.063,
+   "line": 4
+  },
+  {
+   "w": "Then",
+   "start": 15.073,
+   "end": 15.268,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 15.268,
+   "end": 15.462,
+   "line": 5
+  },
+  {
+   "w": "saw",
+   "start": 15.462,
+   "end": 15.657,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 15.657,
+   "end": 15.851,
+   "line": 5
+  },
+  {
+   "w": "letter",
+   "start": 15.851,
+   "end": 16.241,
+   "line": 5
+  },
+  {
+   "w": "on",
+   "start": 16.241,
+   "end": 16.435,
+   "line": 5
+  },
+  {
+   "w": "Walt's",
+   "start": 16.435,
+   "end": 16.63,
+   "line": 5
+  },
+  {
+   "w": "desk.",
+   "start": 16.63,
+   "end": 17.058,
+   "line": 5
+  },
+  {
+   "w": "An",
+   "start": 17.058,
+   "end": 17.253,
+   "line": 5
+  },
+  {
+   "w": "offer",
+   "start": 17.253,
+   "end": 17.642,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "start": 17.642,
+   "end": 17.837,
+   "line": 5
+  },
+  {
+   "w": "buy",
+   "start": 17.837,
+   "end": 18.031,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 18.031,
+   "end": 18.226,
+   "line": 5
+  },
+  {
+   "w": "laundromat.",
+   "start": 18.226,
+   "end": 19.043,
+   "line": 5
+  },
+  {
+   "w": "Closing",
+   "start": 19.043,
+   "end": 19.433,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 19.433,
+   "end": 19.627,
+   "line": 5
+  },
+  {
+   "w": "seven",
+   "start": 19.627,
+   "end": 20.017,
+   "line": 5
+  },
+  {
+   "w": "days.",
+   "start": 20.017,
+   "end": 20.445,
+   "line": 5
+  },
+  {
+   "w": "That",
+   "start": 20.605,
+   "end": 20.842,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 20.842,
+   "end": 21.08,
+   "line": 6
+  },
+  {
+   "w": "no",
+   "start": 21.08,
+   "end": 21.317,
+   "line": 6
+  },
+  {
+   "w": "coincidence.",
+   "start": 21.317,
+   "end": 22.315,
+   "line": 6
+  }
+ ],
+ "title": "The Washing Machine Gave Me a Countdown. Seven Days."
+}

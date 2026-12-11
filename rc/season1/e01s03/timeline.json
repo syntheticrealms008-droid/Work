@@ -1,0 +1,554 @@
+{
+ "duration": 28.697,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Daniel Reyes had a pen in one hand and divorce papers in the other.",
+   "start": 0.45,
+   "end": 4.111
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "Three a.m. at Rosie's Diner. The only light left in Wren Falls.",
+   "start": 4.271,
+   "end": 8.514
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "waitress",
+   "text": "Honey, he's been staring at those papers for an hour.",
+   "start": 8.674,
+   "end": 11.353
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "I sat across from him and slid the ring over the table.",
+   "start": 11.513,
+   "end": 14.515
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "daniel",
+   "text": "Where did you get this?",
+   "start": 14.675,
+   "end": 15.891
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "noah",
+   "text": "It was returned.",
+   "start": 16.051,
+   "end": 17.371
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "daniel",
+   "text": "I threw this ring into the river three years ago.",
+   "start": 18.381,
+   "end": 21.31
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "And it came out of a washing machine. Warm. Dry.",
+   "start": 21.47,
+   "end": 24.198
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "daniel",
+   "text": "Who sent you?",
+   "start": 24.358,
+   "end": 25.337
+  }
+ ],
+ "words": [
+  {
+   "w": "Daniel",
+   "start": 0.45,
+   "end": 0.812,
+   "line": 0
+  },
+  {
+   "w": "Reyes",
+   "start": 0.812,
+   "end": 0.994,
+   "line": 0
+  },
+  {
+   "w": "had",
+   "start": 0.994,
+   "end": 1.175,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.175,
+   "end": 1.356,
+   "line": 0
+  },
+  {
+   "w": "pen",
+   "start": 1.356,
+   "end": 1.537,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 1.537,
+   "end": 1.719,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "start": 1.719,
+   "end": 2.081,
+   "line": 0
+  },
+  {
+   "w": "hand",
+   "start": 2.081,
+   "end": 2.262,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "start": 2.262,
+   "end": 2.444,
+   "line": 0
+  },
+  {
+   "w": "divorce",
+   "start": 2.444,
+   "end": 2.806,
+   "line": 0
+  },
+  {
+   "w": "papers",
+   "start": 2.806,
+   "end": 3.169,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 3.169,
+   "end": 3.35,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.35,
+   "end": 3.531,
+   "line": 0
+  },
+  {
+   "w": "other.",
+   "start": 3.531,
+   "end": 4.111,
+   "line": 0
+  },
+  {
+   "w": "Three",
+   "start": 4.271,
+   "end": 4.499,
+   "line": 1
+  },
+  {
+   "w": "a.m.",
+   "start": 4.499,
+   "end": 5.001,
+   "line": 1
+  },
+  {
+   "w": "at",
+   "start": 5.001,
+   "end": 5.229,
+   "line": 1
+  },
+  {
+   "w": "Rosie's",
+   "start": 5.229,
+   "end": 5.685,
+   "line": 1
+  },
+  {
+   "w": "Diner.",
+   "start": 5.685,
+   "end": 6.416,
+   "line": 1
+  },
+  {
+   "w": "The",
+   "start": 6.416,
+   "end": 6.644,
+   "line": 1
+  },
+  {
+   "w": "only",
+   "start": 6.644,
+   "end": 7.1,
+   "line": 1
+  },
+  {
+   "w": "light",
+   "start": 7.1,
+   "end": 7.328,
+   "line": 1
+  },
+  {
+   "w": "left",
+   "start": 7.328,
+   "end": 7.556,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 7.556,
+   "end": 7.784,
+   "line": 1
+  },
+  {
+   "w": "Wren",
+   "start": 7.784,
+   "end": 8.013,
+   "line": 1
+  },
+  {
+   "w": "Falls.",
+   "start": 8.013,
+   "end": 8.514,
+   "line": 1
+  },
+  {
+   "w": "Honey,",
+   "start": 8.674,
+   "end": 9.231,
+   "line": 2
+  },
+  {
+   "w": "he's",
+   "start": 9.231,
+   "end": 9.405,
+   "line": 2
+  },
+  {
+   "w": "been",
+   "start": 9.405,
+   "end": 9.579,
+   "line": 2
+  },
+  {
+   "w": "staring",
+   "start": 9.579,
+   "end": 9.927,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "start": 9.927,
+   "end": 10.101,
+   "line": 2
+  },
+  {
+   "w": "those",
+   "start": 10.101,
+   "end": 10.275,
+   "line": 2
+  },
+  {
+   "w": "papers",
+   "start": 10.275,
+   "end": 10.623,
+   "line": 2
+  },
+  {
+   "w": "for",
+   "start": 10.623,
+   "end": 10.796,
+   "line": 2
+  },
+  {
+   "w": "an",
+   "start": 10.796,
+   "end": 10.97,
+   "line": 2
+  },
+  {
+   "w": "hour.",
+   "start": 10.97,
+   "end": 11.353,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 11.513,
+   "end": 11.711,
+   "line": 3
+  },
+  {
+   "w": "sat",
+   "start": 11.711,
+   "end": 11.908,
+   "line": 3
+  },
+  {
+   "w": "across",
+   "start": 11.908,
+   "end": 12.303,
+   "line": 3
+  },
+  {
+   "w": "from",
+   "start": 12.303,
+   "end": 12.501,
+   "line": 3
+  },
+  {
+   "w": "him",
+   "start": 12.501,
+   "end": 12.698,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "start": 12.698,
+   "end": 12.896,
+   "line": 3
+  },
+  {
+   "w": "slid",
+   "start": 12.896,
+   "end": 13.093,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 13.093,
+   "end": 13.291,
+   "line": 3
+  },
+  {
+   "w": "ring",
+   "start": 13.291,
+   "end": 13.488,
+   "line": 3
+  },
+  {
+   "w": "over",
+   "start": 13.488,
+   "end": 13.883,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 13.883,
+   "end": 14.081,
+   "line": 3
+  },
+  {
+   "w": "table.",
+   "start": 14.081,
+   "end": 14.515,
+   "line": 3
+  },
+  {
+   "w": "Where",
+   "start": 14.675,
+   "end": 14.871,
+   "line": 4
+  },
+  {
+   "w": "did",
+   "start": 14.871,
+   "end": 15.067,
+   "line": 4
+  },
+  {
+   "w": "you",
+   "start": 15.067,
+   "end": 15.264,
+   "line": 4
+  },
+  {
+   "w": "get",
+   "start": 15.264,
+   "end": 15.46,
+   "line": 4
+  },
+  {
+   "w": "this?",
+   "start": 15.46,
+   "end": 15.891,
+   "line": 4
+  },
+  {
+   "w": "It",
+   "start": 16.051,
+   "end": 16.264,
+   "line": 5
+  },
+  {
+   "w": "was",
+   "start": 16.264,
+   "end": 16.477,
+   "line": 5
+  },
+  {
+   "w": "returned.",
+   "start": 16.477,
+   "end": 17.371,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 18.381,
+   "end": 18.587,
+   "line": 6
+  },
+  {
+   "w": "threw",
+   "start": 18.587,
+   "end": 18.793,
+   "line": 6
+  },
+  {
+   "w": "this",
+   "start": 18.793,
+   "end": 19.0,
+   "line": 6
+  },
+  {
+   "w": "ring",
+   "start": 19.0,
+   "end": 19.206,
+   "line": 6
+  },
+  {
+   "w": "into",
+   "start": 19.206,
+   "end": 19.618,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 19.618,
+   "end": 19.825,
+   "line": 6
+  },
+  {
+   "w": "river",
+   "start": 19.825,
+   "end": 20.237,
+   "line": 6
+  },
+  {
+   "w": "three",
+   "start": 20.237,
+   "end": 20.444,
+   "line": 6
+  },
+  {
+   "w": "years",
+   "start": 20.444,
+   "end": 20.65,
+   "line": 6
+  },
+  {
+   "w": "ago.",
+   "start": 20.65,
+   "end": 21.31,
+   "line": 6
+  },
+  {
+   "w": "And",
+   "start": 21.47,
+   "end": 21.645,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 21.645,
+   "end": 21.82,
+   "line": 7
+  },
+  {
+   "w": "came",
+   "start": 21.82,
+   "end": 21.995,
+   "line": 7
+  },
+  {
+   "w": "out",
+   "start": 21.995,
+   "end": 22.169,
+   "line": 7
+  },
+  {
+   "w": "of",
+   "start": 22.169,
+   "end": 22.344,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "start": 22.344,
+   "end": 22.519,
+   "line": 7
+  },
+  {
+   "w": "washing",
+   "start": 22.519,
+   "end": 22.869,
+   "line": 7
+  },
+  {
+   "w": "machine.",
+   "start": 22.869,
+   "end": 23.429,
+   "line": 7
+  },
+  {
+   "w": "Warm.",
+   "start": 23.429,
+   "end": 23.813,
+   "line": 7
+  },
+  {
+   "w": "Dry.",
+   "start": 23.813,
+   "end": 24.198,
+   "line": 7
+  },
+  {
+   "w": "Who",
+   "start": 24.358,
+   "end": 24.591,
+   "line": 8
+  },
+  {
+   "w": "sent",
+   "start": 24.591,
+   "end": 24.824,
+   "line": 8
+  },
+  {
+   "w": "you?",
+   "start": 24.824,
+   "end": 25.337,
+   "line": 8
+  }
+ ],
+ "title": "He Was About to Sign the Papers. Then the Ring Came Back."
+}

@@ -1,0 +1,542 @@
+{
+ "duration": 31.109,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Tess Whitaker did her homework in the back booth every night. Seventeen. Sarcastic. Always awake at three a.m.",
+   "start": 0.45,
+   "end": 7.249
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "tess",
+   "text": "That letter just came out of Seven, didn't it?",
+   "start": 7.409,
+   "end": 9.65
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "What? No. It's a dryer thing.",
+   "start": 9.81,
+   "end": 11.531
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "tess",
+   "text": "Right. A dryer thing. At 2:17. Every night.",
+   "start": 11.691,
+   "end": 14.766
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "She'd been watching the machine for months.",
+   "start": 15.776,
+   "end": 17.818
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "tess",
+   "text": "That's Lena Moretti's name on the envelope. She babysat my cousin.",
+   "start": 17.978,
+   "end": 21.62
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "noah",
+   "text": "Where does she live?",
+   "start": 21.78,
+   "end": 23.073
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "tess",
+   "text": "Above the bakery on Elm. You're welcome.",
+   "start": 23.233,
+   "end": 25.525
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "n",
+   "text": "Eight hours. And now someone else knew.",
+   "start": 25.685,
+   "end": 27.749
+  }
+ ],
+ "words": [
+  {
+   "w": "Tess",
+   "start": 0.45,
+   "end": 0.645,
+   "line": 0
+  },
+  {
+   "w": "Whitaker",
+   "start": 0.645,
+   "end": 1.231,
+   "line": 0
+  },
+  {
+   "w": "did",
+   "start": 1.231,
+   "end": 1.427,
+   "line": 0
+  },
+  {
+   "w": "her",
+   "start": 1.427,
+   "end": 1.622,
+   "line": 0
+  },
+  {
+   "w": "homework",
+   "start": 1.622,
+   "end": 2.208,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.208,
+   "end": 2.404,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.404,
+   "end": 2.599,
+   "line": 0
+  },
+  {
+   "w": "back",
+   "start": 2.599,
+   "end": 2.794,
+   "line": 0
+  },
+  {
+   "w": "booth",
+   "start": 2.794,
+   "end": 2.99,
+   "line": 0
+  },
+  {
+   "w": "every",
+   "start": 2.99,
+   "end": 3.576,
+   "line": 0
+  },
+  {
+   "w": "night.",
+   "start": 3.576,
+   "end": 4.006,
+   "line": 0
+  },
+  {
+   "w": "Seventeen.",
+   "start": 4.006,
+   "end": 4.826,
+   "line": 0
+  },
+  {
+   "w": "Sarcastic.",
+   "start": 4.826,
+   "end": 5.647,
+   "line": 0
+  },
+  {
+   "w": "Always",
+   "start": 5.647,
+   "end": 6.037,
+   "line": 0
+  },
+  {
+   "w": "awake",
+   "start": 6.037,
+   "end": 6.428,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "start": 6.428,
+   "end": 6.624,
+   "line": 0
+  },
+  {
+   "w": "three",
+   "start": 6.624,
+   "end": 6.819,
+   "line": 0
+  },
+  {
+   "w": "a.m.",
+   "start": 6.819,
+   "end": 7.249,
+   "line": 0
+  },
+  {
+   "w": "That",
+   "start": 7.409,
+   "end": 7.576,
+   "line": 1
+  },
+  {
+   "w": "letter",
+   "start": 7.576,
+   "end": 7.91,
+   "line": 1
+  },
+  {
+   "w": "just",
+   "start": 7.91,
+   "end": 8.078,
+   "line": 1
+  },
+  {
+   "w": "came",
+   "start": 8.078,
+   "end": 8.245,
+   "line": 1
+  },
+  {
+   "w": "out",
+   "start": 8.245,
+   "end": 8.412,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "start": 8.412,
+   "end": 8.58,
+   "line": 1
+  },
+  {
+   "w": "Seven,",
+   "start": 8.58,
+   "end": 9.115,
+   "line": 1
+  },
+  {
+   "w": "didn't",
+   "start": 9.115,
+   "end": 9.282,
+   "line": 1
+  },
+  {
+   "w": "it?",
+   "start": 9.282,
+   "end": 9.65,
+   "line": 1
+  },
+  {
+   "w": "What?",
+   "start": 9.81,
+   "end": 10.204,
+   "line": 2
+  },
+  {
+   "w": "No.",
+   "start": 10.204,
+   "end": 10.599,
+   "line": 2
+  },
+  {
+   "w": "It's",
+   "start": 10.599,
+   "end": 10.778,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 10.778,
+   "end": 10.957,
+   "line": 2
+  },
+  {
+   "w": "dryer",
+   "start": 10.957,
+   "end": 11.137,
+   "line": 2
+  },
+  {
+   "w": "thing.",
+   "start": 11.137,
+   "end": 11.531,
+   "line": 2
+  },
+  {
+   "w": "Right.",
+   "start": 11.691,
+   "end": 12.094,
+   "line": 3
+  },
+  {
+   "w": "A",
+   "start": 12.094,
+   "end": 12.277,
+   "line": 3
+  },
+  {
+   "w": "dryer",
+   "start": 12.277,
+   "end": 12.46,
+   "line": 3
+  },
+  {
+   "w": "thing.",
+   "start": 12.46,
+   "end": 12.862,
+   "line": 3
+  },
+  {
+   "w": "At",
+   "start": 12.862,
+   "end": 13.045,
+   "line": 3
+  },
+  {
+   "w": "2:17.",
+   "start": 13.045,
+   "end": 13.814,
+   "line": 3
+  },
+  {
+   "w": "Every",
+   "start": 13.814,
+   "end": 14.363,
+   "line": 3
+  },
+  {
+   "w": "night.",
+   "start": 14.363,
+   "end": 14.766,
+   "line": 3
+  },
+  {
+   "w": "She'd",
+   "start": 15.776,
+   "end": 15.976,
+   "line": 4
+  },
+  {
+   "w": "been",
+   "start": 15.976,
+   "end": 16.176,
+   "line": 4
+  },
+  {
+   "w": "watching",
+   "start": 16.176,
+   "end": 16.577,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 16.577,
+   "end": 16.777,
+   "line": 4
+  },
+  {
+   "w": "machine",
+   "start": 16.777,
+   "end": 17.177,
+   "line": 4
+  },
+  {
+   "w": "for",
+   "start": 17.177,
+   "end": 17.378,
+   "line": 4
+  },
+  {
+   "w": "months.",
+   "start": 17.378,
+   "end": 17.818,
+   "line": 4
+  },
+  {
+   "w": "That's",
+   "start": 17.978,
+   "end": 18.148,
+   "line": 5
+  },
+  {
+   "w": "Lena",
+   "start": 18.148,
+   "end": 18.489,
+   "line": 5
+  },
+  {
+   "w": "Moretti's",
+   "start": 18.489,
+   "end": 18.999,
+   "line": 5
+  },
+  {
+   "w": "name",
+   "start": 18.999,
+   "end": 19.169,
+   "line": 5
+  },
+  {
+   "w": "on",
+   "start": 19.169,
+   "end": 19.339,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 19.339,
+   "end": 19.51,
+   "line": 5
+  },
+  {
+   "w": "envelope.",
+   "start": 19.51,
+   "end": 20.224,
+   "line": 5
+  },
+  {
+   "w": "She",
+   "start": 20.224,
+   "end": 20.394,
+   "line": 5
+  },
+  {
+   "w": "babysat",
+   "start": 20.394,
+   "end": 20.905,
+   "line": 5
+  },
+  {
+   "w": "my",
+   "start": 20.905,
+   "end": 21.075,
+   "line": 5
+  },
+  {
+   "w": "cousin.",
+   "start": 21.075,
+   "end": 21.62,
+   "line": 5
+  },
+  {
+   "w": "Where",
+   "start": 21.78,
+   "end": 22.028,
+   "line": 6
+  },
+  {
+   "w": "does",
+   "start": 22.028,
+   "end": 22.277,
+   "line": 6
+  },
+  {
+   "w": "she",
+   "start": 22.277,
+   "end": 22.526,
+   "line": 6
+  },
+  {
+   "w": "live?",
+   "start": 22.526,
+   "end": 23.073,
+   "line": 6
+  },
+  {
+   "w": "Above",
+   "start": 23.233,
+   "end": 23.575,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 23.575,
+   "end": 23.746,
+   "line": 7
+  },
+  {
+   "w": "bakery",
+   "start": 23.746,
+   "end": 24.259,
+   "line": 7
+  },
+  {
+   "w": "on",
+   "start": 24.259,
+   "end": 24.43,
+   "line": 7
+  },
+  {
+   "w": "Elm.",
+   "start": 24.43,
+   "end": 24.807,
+   "line": 7
+  },
+  {
+   "w": "You're",
+   "start": 24.807,
+   "end": 24.978,
+   "line": 7
+  },
+  {
+   "w": "welcome.",
+   "start": 24.978,
+   "end": 25.525,
+   "line": 7
+  },
+  {
+   "w": "Eight",
+   "start": 25.685,
+   "end": 25.883,
+   "line": 8
+  },
+  {
+   "w": "hours.",
+   "start": 25.883,
+   "end": 26.32,
+   "line": 8
+  },
+  {
+   "w": "And",
+   "start": 26.32,
+   "end": 26.518,
+   "line": 8
+  },
+  {
+   "w": "now",
+   "start": 26.518,
+   "end": 26.717,
+   "line": 8
+  },
+  {
+   "w": "someone",
+   "start": 26.717,
+   "end": 27.114,
+   "line": 8
+  },
+  {
+   "w": "else",
+   "start": 27.114,
+   "end": 27.312,
+   "line": 8
+  },
+  {
+   "w": "knew.",
+   "start": 27.312,
+   "end": 27.749,
+   "line": 8
+  }
+ ],
+ "title": "The Teenager in the Back Booth Knew About the Machine"
+}

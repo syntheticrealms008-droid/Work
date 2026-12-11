@@ -1,0 +1,54 @@
+{
+ "title": "The Voicemail Ended. Then a Woman's Voice Finished the Song.",
+ "ep": 5,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": true,
+ "next": "Episode 6: The Key",
+ "seed": 56,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:phone:PLAY",
+   "text": "Dina played the voicemail one last time."
+  },
+  {
+   "id": "L2",
+   "who": "rafael",
+   "shot": "face:rafael:smile",
+   "text": "I love you, Dina. Always did."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:dina:sad",
+   "text": "Rafael hummed the last note, and the message ended."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:phone:VOICEMAIL ENDED",
+   "text": "Silence. One second. Two. Three."
+  },
+  {
+   "id": "L5",
+   "who": "mari",
+   "shot": "face:mari:smile@warm",
+   "text": "Round and round, the water's warm. Come back home before the morn."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:shock!",
+   "text": "I knew that voice. I knew it the way you know your own name."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "title:MOM",
+   "text": "Dina dropped the phone. I couldn't breathe."
+  }
+ ]
+}

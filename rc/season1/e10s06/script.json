@@ -1,0 +1,54 @@
+{
+ "title": "I Looked at My Mother's Photo and Didn't Recognize Her",
+ "ep": 10,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 11: Seven Days",
+ "seed": 106,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:photo:",
+   "text": "I took the photograph out of my wallet. The one with her smile."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "A woman looked back at me. Beautiful. Warm. A stranger."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:sad",
+   "text": "Walt, who is this?"
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "That's your mother, kid."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "The machine had taken the one thing I wanted most to keep."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:tag:Noah:1 DAY",
+   "text": "The tag in my pocket said one day."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "title:ONE/DAY",
+   "text": "I had never been so afraid."
+  }
+ ]
+}

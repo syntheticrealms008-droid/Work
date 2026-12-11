@@ -1,0 +1,60 @@
+{
+ "title": "Walt Said the Keeper Before Me Was My Mother",
+ "ep": 8,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 84,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "Marianne was the keeper, Noah."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:shock!",
+   "text": "The floor tilted."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "She worked my nights. She found the machine's secret before I did."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "mem:mari",
+   "text": "Fifteen years ago, a stranger was about to do something terrible."
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "She broke the rule. She steered him. She saved him."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "And the machine?"
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "face:walt:afraid",
+   "text": "It took her. In exchange."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "title:IN/EXCHANGE",
+   "text": "My mother hadn't left me. She had been taken."
+  }
+ ]
+}

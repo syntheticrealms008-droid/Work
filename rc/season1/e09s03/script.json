@@ -1,0 +1,54 @@
+{
+ "title": "2:17. The Washing Machine Opened. It Had My Note.",
+ "ep": 9,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 93,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "clock:2:17",
+   "text": "2:17 a.m."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "drum:bright",
+   "text": "The drum lit up, brighter than I'd ever seen it."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "obj:note:Mom, are you there? It's me. It's Noah.:60",
+   "text": "My note. The same paper. The same ink."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "Except now there was another line."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "obj:note:Mom, are you there?/Yes.:60",
+   "text": "Below mine, in her handwriting: Yes."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:shock!",
+   "text": "Yes."
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "face:walt:afraid",
+   "text": "I never thought I'd see this."
+  }
+ ]
+}

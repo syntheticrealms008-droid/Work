@@ -1,0 +1,54 @@
+{
+ "title": "He Told Me Why He Wanted the Machine",
+ "ep": 10,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 102,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "sloane",
+   "shot": "face:sloane:sad",
+   "text": "Her name was Clara. She was six."
+  },
+  {
+   "id": "L2",
+   "who": "sloane",
+   "shot": "same",
+   "text": "She slipped out of the world on a rainy Tuesday. I've been looking for a door ever since."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:sloane:sad",
+   "text": "I'd been told he was the villain. I'd been told a lot of things."
+  },
+  {
+   "id": "L4",
+   "who": "sloane",
+   "shot": "same",
+   "text": "I found this laundromat fifteen years ago. I couldn't find the keeper. Your mother made sure of that."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "face:noah:shock",
+   "text": "My mother?"
+  },
+  {
+   "id": "L6",
+   "who": "sloane",
+   "shot": "two:sloane:noah:sad:shock",
+   "text": "She saw what I wanted to do. She stopped me. And then she was gone."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Noah:2 DAYS",
+   "text": "I didn't know whether to trust him. I only knew I understood him."
+  }
+ ]
+}

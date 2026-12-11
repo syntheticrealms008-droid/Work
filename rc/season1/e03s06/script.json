@@ -1,0 +1,60 @@
+{
+ "title": "The Washing Machine Turned On Twice in One Night",
+ "ep": 3,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 4: I'm Sorry I Never Came Home",
+ "seed": 36,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "clock:2:17",
+   "text": "The next night. 2:17."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "drum:hum",
+   "text": "Washer Seven hummed. The drum glowed. And then it stopped."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "face:walt:afraid",
+   "text": "It's done. It has never run twice in one night."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "drum:bright!",
+   "text": "Then it started again."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "Walt..."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:photo:",
+   "text": "Inside the drum, a photograph."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:shock!",
+   "text": "It was me. Seven years old."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "title:WHO TOOK/THIS PHOTO?",
+   "text": "Holding a laundry basket. In this laundromat."
+  }
+ ]
+}

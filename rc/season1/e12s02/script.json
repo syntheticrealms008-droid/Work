@@ -1,0 +1,48 @@
+{
+ "title": "My Mother's First Words: Don't Make This Choice for Me",
+ "ep": 12,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 122,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "mari",
+   "shot": "face:mari:stern@warm",
+   "text": "Before you say anything. Don't make this choice for me."
+  },
+  {
+   "id": "L2",
+   "who": "noah",
+   "shot": "face:noah:shock",
+   "text": "I came to take your place."
+  },
+  {
+   "id": "L3",
+   "who": "mari",
+   "shot": "face:mari:sad@warm",
+   "text": "I know. And I love you for it. But this isn't a rescue, Noah. It's a choice. Yours."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "Fifteen years of dreaming about this hour. And she wouldn't let me give up my life for it."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "face:noah:angry",
+   "text": "Then what's the point?"
+  },
+  {
+   "id": "L6",
+   "who": "mari",
+   "shot": "face:mari:smile@warm",
+   "text": "The point is we get an hour. Let's spend it."
+  }
+ ]
+}

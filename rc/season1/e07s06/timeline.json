@@ -1,0 +1,384 @@
+{
+ "duration": 21.419,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The tape had one more line.",
+   "start": 0.45,
+   "end": 2.288
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "kid",
+   "text": "Mommy said she'd be right back.",
+   "start": 2.448,
+   "end": 4.117
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "kid",
+   "text": "She went into the washer.",
+   "start": 4.277,
+   "end": 5.722
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "Briggs stopped the tape. Neither of us spoke.",
+   "start": 5.882,
+   "end": 8.258
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "briggs",
+   "text": "Noah, I believe you. I always did.",
+   "start": 8.418,
+   "end": 10.596
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "It was the first time anyone had said it.",
+   "start": 11.606,
+   "end": 13.825
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "briggs",
+   "text": "I'm reopening the case.",
+   "start": 13.985,
+   "end": 15.544
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "But some doors, once opened, don't close.",
+   "start": 15.704,
+   "end": 18.059
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.674,
+   "line": 0
+  },
+  {
+   "w": "tape",
+   "start": 0.674,
+   "end": 0.898,
+   "line": 0
+  },
+  {
+   "w": "had",
+   "start": 0.898,
+   "end": 1.122,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "start": 1.122,
+   "end": 1.571,
+   "line": 0
+  },
+  {
+   "w": "more",
+   "start": 1.571,
+   "end": 1.795,
+   "line": 0
+  },
+  {
+   "w": "line.",
+   "start": 1.795,
+   "end": 2.288,
+   "line": 0
+  },
+  {
+   "w": "Mommy",
+   "start": 2.448,
+   "end": 2.855,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 2.855,
+   "end": 3.058,
+   "line": 1
+  },
+  {
+   "w": "she'd",
+   "start": 3.058,
+   "end": 3.262,
+   "line": 1
+  },
+  {
+   "w": "be",
+   "start": 3.262,
+   "end": 3.465,
+   "line": 1
+  },
+  {
+   "w": "right",
+   "start": 3.465,
+   "end": 3.669,
+   "line": 1
+  },
+  {
+   "w": "back.",
+   "start": 3.669,
+   "end": 4.117,
+   "line": 1
+  },
+  {
+   "w": "She",
+   "start": 4.277,
+   "end": 4.453,
+   "line": 2
+  },
+  {
+   "w": "went",
+   "start": 4.453,
+   "end": 4.629,
+   "line": 2
+  },
+  {
+   "w": "into",
+   "start": 4.629,
+   "end": 4.982,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 4.982,
+   "end": 5.158,
+   "line": 2
+  },
+  {
+   "w": "washer.",
+   "start": 5.158,
+   "end": 5.722,
+   "line": 2
+  },
+  {
+   "w": "Briggs",
+   "start": 5.882,
+   "end": 6.074,
+   "line": 3
+  },
+  {
+   "w": "stopped",
+   "start": 6.074,
+   "end": 6.457,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 6.457,
+   "end": 6.649,
+   "line": 3
+  },
+  {
+   "w": "tape.",
+   "start": 6.649,
+   "end": 7.07,
+   "line": 3
+  },
+  {
+   "w": "Neither",
+   "start": 7.07,
+   "end": 7.454,
+   "line": 3
+  },
+  {
+   "w": "of",
+   "start": 7.454,
+   "end": 7.645,
+   "line": 3
+  },
+  {
+   "w": "us",
+   "start": 7.645,
+   "end": 7.837,
+   "line": 3
+  },
+  {
+   "w": "spoke.",
+   "start": 7.837,
+   "end": 8.258,
+   "line": 3
+  },
+  {
+   "w": "Noah,",
+   "start": 8.418,
+   "end": 8.799,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 8.799,
+   "end": 8.972,
+   "line": 4
+  },
+  {
+   "w": "believe",
+   "start": 8.972,
+   "end": 9.317,
+   "line": 4
+  },
+  {
+   "w": "you.",
+   "start": 9.317,
+   "end": 9.698,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 9.698,
+   "end": 9.87,
+   "line": 4
+  },
+  {
+   "w": "always",
+   "start": 9.87,
+   "end": 10.216,
+   "line": 4
+  },
+  {
+   "w": "did.",
+   "start": 10.216,
+   "end": 10.596,
+   "line": 4
+  },
+  {
+   "w": "It",
+   "start": 11.606,
+   "end": 11.805,
+   "line": 5
+  },
+  {
+   "w": "was",
+   "start": 11.805,
+   "end": 12.003,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 12.003,
+   "end": 12.201,
+   "line": 5
+  },
+  {
+   "w": "first",
+   "start": 12.201,
+   "end": 12.399,
+   "line": 5
+  },
+  {
+   "w": "time",
+   "start": 12.399,
+   "end": 12.597,
+   "line": 5
+  },
+  {
+   "w": "anyone",
+   "start": 12.597,
+   "end": 12.993,
+   "line": 5
+  },
+  {
+   "w": "had",
+   "start": 12.993,
+   "end": 13.191,
+   "line": 5
+  },
+  {
+   "w": "said",
+   "start": 13.191,
+   "end": 13.389,
+   "line": 5
+  },
+  {
+   "w": "it.",
+   "start": 13.389,
+   "end": 13.825,
+   "line": 5
+  },
+  {
+   "w": "I'm",
+   "start": 13.985,
+   "end": 14.201,
+   "line": 6
+  },
+  {
+   "w": "reopening",
+   "start": 14.201,
+   "end": 14.851,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 14.851,
+   "end": 15.067,
+   "line": 6
+  },
+  {
+   "w": "case.",
+   "start": 15.067,
+   "end": 15.544,
+   "line": 6
+  },
+  {
+   "w": "But",
+   "start": 15.704,
+   "end": 15.891,
+   "line": 7
+  },
+  {
+   "w": "some",
+   "start": 15.891,
+   "end": 16.078,
+   "line": 7
+  },
+  {
+   "w": "doors,",
+   "start": 16.078,
+   "end": 16.489,
+   "line": 7
+  },
+  {
+   "w": "once",
+   "start": 16.489,
+   "end": 16.676,
+   "line": 7
+  },
+  {
+   "w": "opened,",
+   "start": 16.676,
+   "end": 17.461,
+   "line": 7
+  },
+  {
+   "w": "don't",
+   "start": 17.461,
+   "end": 17.648,
+   "line": 7
+  },
+  {
+   "w": "close.",
+   "start": 17.648,
+   "end": 18.059,
+   "line": 7
+  }
+ ],
+ "title": "She Went Into the Washer"
+}

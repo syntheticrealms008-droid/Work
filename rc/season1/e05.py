@@ -1,0 +1,55 @@
+EP, NAME = 5, "The Voicemail"
+BLURB = "Dina Vasquez, Noah's friend and an ER nurse, gets back the phone her late husband Rafael had when he died. It holds one voicemail, a lullaby Noah knows by heart, and a woman's voice that finishes the song."
+SHORTS = [
+ dict(ep=5, part=1, title="A Dead Man's Phone Came Out of the Washing Machine", log="Washer 7 returns a cracked phone with one voicemail, and the tag says Dina.", lines=[
+  "n|obj:phone:1 NEW VOICEMAIL|Tonight, the machine returned a phone. Cracked screen. One voicemail.",
+  "n|obj:tag:Dina:10 HOURS|The tag said Dina. Ten hours.",
+  "noah|face:noah:worried|Walt, Dina's my friend.",
+  "walt|face:walt:stern|Then be careful with her.",
+  "n|face:dina:tired|Dina Vasquez works nights at the ER. She comes in at three a.m. for coffee and bad TV.",
+  "n|face:dina:sad|Fourteen months ago, her husband Rafael died. A car. A wet road.",
+  "n|obj:phone:1 NEW VOICEMAIL|This was his phone."]),
+ dict(ep=5, part=2, title="She Was Selling the House Today. Then She Saw the Phone.", log="Dina comes in after her shift. Noah slides her husband's phone across the table.", lines=[
+  "n|place:booth|Dina came in at ten past three, still in her scrubs.",
+  "dina|face:dina:tired|Long shift. Don't ask.",
+  "noah|face:noah:worried|Dina, I have something of Rafael's.",
+  "dina|face:dina:shock!|Don't joke about him.",
+  "n|obj:phone:1 NEW VOICEMAIL|I put the phone on the table. She stopped breathing for a second.",
+  "dina|face:dina:afraid|That's his phone. It was in the car. They told me it was destroyed.",
+  "noah|two:noah:dina:worried:afraid|It has one voicemail.",
+  "n|obj:tag:Dina:9 HOURS|Nine hours. The closing on her house was at noon."]),
+ dict(ep=5, part=3, title="She Pressed Play. Her Husband's Voice Was Still There.", log="Dina hears Rafael's last voicemail. At the end, he hums.", lines=[
+  "n|obj:phone:PLAY|Dina's thumb hovered over the screen for a full minute.",
+  "dina|face:dina:afraid|I haven't heard his voice in a year.",
+  "n|face:dina:sad|She pressed play.",
+  "rafael|face:rafael:smile|Hey, it's me. I'm running late. Save me a plate, okay?",
+  "rafael|same|I love you, Dina. Always did. Always will.",
+  "n|face:dina:sad|She smiled and cried at the same time.",
+  "n|face:rafael:smile|Then he started to hum."]),
+ dict(ep=5, part=4, title="The Song Rafael Hummed Was a Song I Knew", log="Noah recognizes the tune: his mother's lullaby. The washing machine begins to hum along.", lines=[
+  "n|face:noah:shock|It wasn't a pop song. It wasn't anything from the radio.",
+  "n|face:noah:afraid|It was soft, and slow, and sweet. My chest knew it before my head did.",
+  "n|obj:note:The wash song:70|I knew this song. I knew every note.",
+  "n|drum:hum|And behind me, Washer Seven began to hum along.",
+  "noah|face:noah:afraid|That's the song my mom sang to me.",
+  "n|face:dina:worried|Dina looked at me. Then at the machine.",
+  "dina|same|Noah, why is the washer humming his song?",
+  "n|obj:tag:Dina:8 HOURS|I had no answer. Eight hours left."]),
+ dict(ep=5, part=5, title="Should She Sell the House? I Couldn't Tell Her.", log="Dina sits on the porch Rafael built. Noah stays quiet and stays beside her.", lines=[
+  "n|place:house|Dina's house. A for-sale sign in the front yard. The porch light still on.",
+  "n|face:dina:sad|Rafael built that porch. Every board. She'd told me three times.",
+  "dina|same|If I sell, I lose him again. If I keep it, I lose myself.",
+  "n|face:noah:worried|I wanted to tell her what to do. I knew my favorite song was already gone.",
+  "n|face:noah:tired|I didn't want to lose anything else.",
+  "noah|two:noah:dina:worried:sad|I'm here. Whatever you choose, I'm here.",
+  "dina|face:dina:hope|Thank you for not telling me what to do.",
+  "n|obj:tag:Dina:1 HOUR|One hour. She walked up the steps and sat on the porch."]),
+ dict(ep=5, part=6, title="The Voicemail Ended. Then a Woman's Voice Finished the Song.", log="Three seconds after Rafael's message ends, a voice that isn't his finishes the lullaby, and Noah knows whose it is.", lullaby=True, lines=[
+  "n|obj:phone:PLAY|Dina played the voicemail one last time.",
+  "rafael|face:rafael:smile|I love you, Dina. Always did.",
+  "n|face:dina:sad|Rafael hummed the last note, and the message ended.",
+  "n|obj:phone:VOICEMAIL ENDED|Silence. One second. Two. Three.",
+  "mari|face:mari:smile@warm|Round and round, the water's warm. Come back home before the morn.",
+  "n|face:noah:shock!|I knew that voice. I knew it the way you know your own name.",
+  "n|title:MOM|Dina dropped the phone. I couldn't breathe."], next="Episode 6: The Key"),
+]

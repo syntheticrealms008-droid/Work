@@ -1,0 +1,60 @@
+{
+ "title": "The Song Rafael Hummed Was a Song I Knew",
+ "ep": 5,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 54,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "It wasn't a pop song. It wasn't anything from the radio."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "It was soft, and slow, and sweet. My chest knew it before my head did."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "obj:note:The wash song:70",
+   "text": "I knew this song. I knew every note."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "drum:hum",
+   "text": "And behind me, Washer Seven began to hum along."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "That's the song my mom sang to me."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:dina:worried",
+   "text": "Dina looked at me. Then at the machine."
+  },
+  {
+   "id": "L7",
+   "who": "dina",
+   "shot": "same",
+   "text": "Noah, why is the washer humming his song?"
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:tag:Dina:8 HOURS",
+   "text": "I had no answer. Eight hours left."
+  }
+ ]
+}

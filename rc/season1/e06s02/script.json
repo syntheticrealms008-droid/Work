@@ -1,0 +1,54 @@
+{
+ "title": "She Had Been Watching the Machine for Months",
+ "ep": 6,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 62,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "tess",
+   "shot": "face:tess:suspicious",
+   "text": "Seven turns on at 2:17. Every night. It spits something out. You hand it to someone. They cry."
+  },
+  {
+   "id": "L2",
+   "who": "noah",
+   "shot": "face:noah:shock",
+   "text": "You know?"
+  },
+  {
+   "id": "L3",
+   "who": "tess",
+   "shot": "face:tess:smirk",
+   "text": "I'm seventeen, not stupid. I've been timing it since March."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:tess:smirk",
+   "text": "She had a notebook. Dates, objects, names."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "two:noah:tess:worried:suspicious",
+   "text": "Then you know it's dangerous."
+  },
+  {
+   "id": "L6",
+   "who": "tess",
+   "shot": "same",
+   "text": "I know it's the only thing in this town that's ever given anything back."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:key:217",
+   "text": "She held out her hand for the key."
+  }
+ ]
+}

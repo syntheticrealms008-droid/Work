@@ -1,0 +1,48 @@
+{
+ "title": "Why She Can't Come Home",
+ "ep": 12,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 124,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "mari",
+   "shot": "face:mari:sad@warm",
+   "text": "I broke the rule, Noah. I saved a man's life. The machine took me in exchange."
+  },
+  {
+   "id": "L2",
+   "who": "mari",
+   "shot": "same",
+   "text": "There's a price for every door. Mine was staying on the other side."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "There has to be another way."
+  },
+  {
+   "id": "L4",
+   "who": "mari",
+   "shot": "face:mari:stern@warm",
+   "text": "There is. Two keepers. One on each side. The door stays open. Every night at 2:17."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "Two keepers."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:mari:smile@warm",
+   "text": "She had been holding the door from her side for fifteen years. All she needed was someone on mine."
+  }
+ ]
+}

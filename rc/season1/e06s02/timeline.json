@@ -1,0 +1,448 @@
+{
+ "duration": 25.189,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "tess",
+   "text": "Seven turns on at 2:17. Every night. It spits something out. You hand it to someone. They cry.",
+   "start": 0.45,
+   "end": 5.908
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "noah",
+   "text": "You know?",
+   "start": 6.068,
+   "end": 6.835
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "tess",
+   "text": "I'm seventeen, not stupid. I've been timing it since March.",
+   "start": 6.995,
+   "end": 10.572
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "She had a notebook. Dates, objects, names.",
+   "start": 10.732,
+   "end": 13.154
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "noah",
+   "text": "Then you know it's dangerous.",
+   "start": 14.164,
+   "end": 15.918
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "tess",
+   "text": "I know it's the only thing in this town that's ever given anything back.",
+   "start": 16.078,
+   "end": 19.756
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "She held out her hand for the key.",
+   "start": 19.916,
+   "end": 21.829
+  }
+ ],
+ "words": [
+  {
+   "w": "Seven",
+   "start": 0.45,
+   "end": 0.791,
+   "line": 0
+  },
+  {
+   "w": "turns",
+   "start": 0.791,
+   "end": 0.962,
+   "line": 0
+  },
+  {
+   "w": "on",
+   "start": 0.962,
+   "end": 1.132,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "start": 1.132,
+   "end": 1.303,
+   "line": 0
+  },
+  {
+   "w": "2:17.",
+   "start": 1.303,
+   "end": 2.019,
+   "line": 0
+  },
+  {
+   "w": "Every",
+   "start": 2.019,
+   "end": 2.531,
+   "line": 0
+  },
+  {
+   "w": "night.",
+   "start": 2.531,
+   "end": 2.906,
+   "line": 0
+  },
+  {
+   "w": "It",
+   "start": 2.906,
+   "end": 3.077,
+   "line": 0
+  },
+  {
+   "w": "spits",
+   "start": 3.077,
+   "end": 3.247,
+   "line": 0
+  },
+  {
+   "w": "something",
+   "start": 3.247,
+   "end": 3.759,
+   "line": 0
+  },
+  {
+   "w": "out.",
+   "start": 3.759,
+   "end": 4.134,
+   "line": 0
+  },
+  {
+   "w": "You",
+   "start": 4.134,
+   "end": 4.304,
+   "line": 0
+  },
+  {
+   "w": "hand",
+   "start": 4.304,
+   "end": 4.475,
+   "line": 0
+  },
+  {
+   "w": "it",
+   "start": 4.475,
+   "end": 4.646,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "start": 4.646,
+   "end": 4.816,
+   "line": 0
+  },
+  {
+   "w": "someone.",
+   "start": 4.816,
+   "end": 5.362,
+   "line": 0
+  },
+  {
+   "w": "They",
+   "start": 5.362,
+   "end": 5.532,
+   "line": 0
+  },
+  {
+   "w": "cry.",
+   "start": 5.532,
+   "end": 5.908,
+   "line": 0
+  },
+  {
+   "w": "You",
+   "start": 6.068,
+   "end": 6.307,
+   "line": 1
+  },
+  {
+   "w": "know?",
+   "start": 6.307,
+   "end": 6.835,
+   "line": 1
+  },
+  {
+   "w": "I'm",
+   "start": 6.995,
+   "end": 7.187,
+   "line": 2
+  },
+  {
+   "w": "seventeen,",
+   "start": 7.187,
+   "end": 7.995,
+   "line": 2
+  },
+  {
+   "w": "not",
+   "start": 7.995,
+   "end": 8.187,
+   "line": 2
+  },
+  {
+   "w": "stupid.",
+   "start": 8.187,
+   "end": 8.803,
+   "line": 2
+  },
+  {
+   "w": "I've",
+   "start": 8.803,
+   "end": 9.187,
+   "line": 2
+  },
+  {
+   "w": "been",
+   "start": 9.187,
+   "end": 9.38,
+   "line": 2
+  },
+  {
+   "w": "timing",
+   "start": 9.38,
+   "end": 9.765,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "start": 9.765,
+   "end": 9.957,
+   "line": 2
+  },
+  {
+   "w": "since",
+   "start": 9.957,
+   "end": 10.149,
+   "line": 2
+  },
+  {
+   "w": "March.",
+   "start": 10.149,
+   "end": 10.572,
+   "line": 2
+  },
+  {
+   "w": "She",
+   "start": 10.732,
+   "end": 10.877,
+   "line": 3
+  },
+  {
+   "w": "had",
+   "start": 10.877,
+   "end": 11.021,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 11.021,
+   "end": 11.165,
+   "line": 3
+  },
+  {
+   "w": "notebook.",
+   "start": 11.165,
+   "end": 11.77,
+   "line": 3
+  },
+  {
+   "w": "Dates,",
+   "start": 11.77,
+   "end": 12.231,
+   "line": 3
+  },
+  {
+   "w": "objects,",
+   "start": 12.231,
+   "end": 12.693,
+   "line": 3
+  },
+  {
+   "w": "names.",
+   "start": 12.693,
+   "end": 13.154,
+   "line": 3
+  },
+  {
+   "w": "Then",
+   "start": 14.164,
+   "end": 14.378,
+   "line": 4
+  },
+  {
+   "w": "you",
+   "start": 14.378,
+   "end": 14.592,
+   "line": 4
+  },
+  {
+   "w": "know",
+   "start": 14.592,
+   "end": 14.806,
+   "line": 4
+  },
+  {
+   "w": "it's",
+   "start": 14.806,
+   "end": 15.02,
+   "line": 4
+  },
+  {
+   "w": "dangerous.",
+   "start": 15.02,
+   "end": 15.918,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 16.078,
+   "end": 16.26,
+   "line": 5
+  },
+  {
+   "w": "know",
+   "start": 16.26,
+   "end": 16.442,
+   "line": 5
+  },
+  {
+   "w": "it's",
+   "start": 16.442,
+   "end": 16.624,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 16.624,
+   "end": 16.807,
+   "line": 5
+  },
+  {
+   "w": "only",
+   "start": 16.807,
+   "end": 17.171,
+   "line": 5
+  },
+  {
+   "w": "thing",
+   "start": 17.171,
+   "end": 17.353,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 17.353,
+   "end": 17.535,
+   "line": 5
+  },
+  {
+   "w": "this",
+   "start": 17.535,
+   "end": 17.717,
+   "line": 5
+  },
+  {
+   "w": "town",
+   "start": 17.717,
+   "end": 17.899,
+   "line": 5
+  },
+  {
+   "w": "that's",
+   "start": 17.899,
+   "end": 18.081,
+   "line": 5
+  },
+  {
+   "w": "ever",
+   "start": 18.081,
+   "end": 18.445,
+   "line": 5
+  },
+  {
+   "w": "given",
+   "start": 18.445,
+   "end": 18.809,
+   "line": 5
+  },
+  {
+   "w": "anything",
+   "start": 18.809,
+   "end": 19.356,
+   "line": 5
+  },
+  {
+   "w": "back.",
+   "start": 19.356,
+   "end": 19.756,
+   "line": 5
+  },
+  {
+   "w": "She",
+   "start": 19.916,
+   "end": 20.124,
+   "line": 6
+  },
+  {
+   "w": "held",
+   "start": 20.124,
+   "end": 20.332,
+   "line": 6
+  },
+  {
+   "w": "out",
+   "start": 20.332,
+   "end": 20.54,
+   "line": 6
+  },
+  {
+   "w": "her",
+   "start": 20.54,
+   "end": 20.748,
+   "line": 6
+  },
+  {
+   "w": "hand",
+   "start": 20.748,
+   "end": 20.956,
+   "line": 6
+  },
+  {
+   "w": "for",
+   "start": 20.956,
+   "end": 21.164,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 21.164,
+   "end": 21.372,
+   "line": 6
+  },
+  {
+   "w": "key.",
+   "start": 21.372,
+   "end": 21.829,
+   "line": 6
+  }
+ ],
+ "title": "She Had Been Watching the Machine for Months"
+}

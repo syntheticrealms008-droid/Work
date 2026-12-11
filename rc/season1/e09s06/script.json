@@ -1,0 +1,48 @@
+{
+ "title": "Don't Let Him Near the Machine",
+ "ep": 9,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 10: The Buyer",
+ "seed": 96,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:note:Noah. Don't let him near the machine.:56",
+   "text": "One last line. The ink was shaking."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:afraid",
+   "text": "Who?"
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "place:exterior",
+   "text": "Across the street, a black car idled in the rain."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "sil:sloane",
+   "text": "A man in a gray suit sat in the back seat. Watching. Smiling."
+  },
+  {
+   "id": "L5",
+   "who": "mari",
+   "shot": "face:mari:afraid@dark",
+   "text": "Don't. Let him. Near. The machine."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "title:DON'T LET HIM/NEAR THE/MACHINE",
+   "text": "My mother had never sounded so afraid."
+  }
+ ]
+}

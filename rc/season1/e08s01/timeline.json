@@ -1,0 +1,396 @@
+{
+ "duration": 22.76,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "A birthday card. Yellowed. Never mailed.",
+   "start": 0.45,
+   "end": 2.705
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The tag said Walt.",
+   "start": 2.865,
+   "end": 4.411
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Walt took the card in both hands like it was made of glass.",
+   "start": 4.571,
+   "end": 7.746
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "walt",
+   "text": "That's June's handwriting.",
+   "start": 7.906,
+   "end": 9.317
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "His wife. Gone forty years.",
+   "start": 9.477,
+   "end": 11.337
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "walt",
+   "text": "She wrote this the week she died.",
+   "start": 11.497,
+   "end": 13.237
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "noah",
+   "text": "Walt, the tag.",
+   "start": 14.247,
+   "end": 15.463
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "walt",
+   "text": "I know what it means. It means I have five hours to decide.",
+   "start": 15.623,
+   "end": 19.4
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "start": 0.45,
+   "end": 0.604,
+   "line": 0
+  },
+  {
+   "w": "birthday",
+   "start": 0.604,
+   "end": 0.913,
+   "line": 0
+  },
+  {
+   "w": "card.",
+   "start": 0.913,
+   "end": 1.253,
+   "line": 0
+  },
+  {
+   "w": "Yellowed.",
+   "start": 1.253,
+   "end": 1.902,
+   "line": 0
+  },
+  {
+   "w": "Never",
+   "start": 1.902,
+   "end": 2.211,
+   "line": 0
+  },
+  {
+   "w": "mailed.",
+   "start": 2.211,
+   "end": 2.705,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 2.865,
+   "end": 3.163,
+   "line": 1
+  },
+  {
+   "w": "tag",
+   "start": 3.163,
+   "end": 3.46,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 3.46,
+   "end": 3.757,
+   "line": 1
+  },
+  {
+   "w": "Walt.",
+   "start": 3.757,
+   "end": 4.411,
+   "line": 1
+  },
+  {
+   "w": "Walt",
+   "start": 4.571,
+   "end": 4.794,
+   "line": 2
+  },
+  {
+   "w": "took",
+   "start": 4.794,
+   "end": 5.018,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 5.018,
+   "end": 5.242,
+   "line": 2
+  },
+  {
+   "w": "card",
+   "start": 5.242,
+   "end": 5.465,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 5.465,
+   "end": 5.689,
+   "line": 2
+  },
+  {
+   "w": "both",
+   "start": 5.689,
+   "end": 5.912,
+   "line": 2
+  },
+  {
+   "w": "hands",
+   "start": 5.912,
+   "end": 6.136,
+   "line": 2
+  },
+  {
+   "w": "like",
+   "start": 6.136,
+   "end": 6.36,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "start": 6.36,
+   "end": 6.583,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "start": 6.583,
+   "end": 6.807,
+   "line": 2
+  },
+  {
+   "w": "made",
+   "start": 6.807,
+   "end": 7.03,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 7.03,
+   "end": 7.254,
+   "line": 2
+  },
+  {
+   "w": "glass.",
+   "start": 7.254,
+   "end": 7.746,
+   "line": 2
+  },
+  {
+   "w": "That's",
+   "start": 7.906,
+   "end": 8.102,
+   "line": 3
+  },
+  {
+   "w": "June's",
+   "start": 8.102,
+   "end": 8.494,
+   "line": 3
+  },
+  {
+   "w": "handwriting.",
+   "start": 8.494,
+   "end": 9.317,
+   "line": 3
+  },
+  {
+   "w": "His",
+   "start": 9.477,
+   "end": 9.699,
+   "line": 4
+  },
+  {
+   "w": "wife.",
+   "start": 9.699,
+   "end": 10.186,
+   "line": 4
+  },
+  {
+   "w": "Gone",
+   "start": 10.186,
+   "end": 10.407,
+   "line": 4
+  },
+  {
+   "w": "forty",
+   "start": 10.407,
+   "end": 10.85,
+   "line": 4
+  },
+  {
+   "w": "years.",
+   "start": 10.85,
+   "end": 11.337,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 11.497,
+   "end": 11.71,
+   "line": 5
+  },
+  {
+   "w": "wrote",
+   "start": 11.71,
+   "end": 11.922,
+   "line": 5
+  },
+  {
+   "w": "this",
+   "start": 11.922,
+   "end": 12.134,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 12.134,
+   "end": 12.346,
+   "line": 5
+  },
+  {
+   "w": "week",
+   "start": 12.346,
+   "end": 12.558,
+   "line": 5
+  },
+  {
+   "w": "she",
+   "start": 12.558,
+   "end": 12.77,
+   "line": 5
+  },
+  {
+   "w": "died.",
+   "start": 12.77,
+   "end": 13.237,
+   "line": 5
+  },
+  {
+   "w": "Walt,",
+   "start": 14.247,
+   "end": 14.742,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 14.742,
+   "end": 14.968,
+   "line": 6
+  },
+  {
+   "w": "tag.",
+   "start": 14.968,
+   "end": 15.463,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 15.623,
+   "end": 15.853,
+   "line": 7
+  },
+  {
+   "w": "know",
+   "start": 15.853,
+   "end": 16.084,
+   "line": 7
+  },
+  {
+   "w": "what",
+   "start": 16.084,
+   "end": 16.314,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 16.314,
+   "end": 16.544,
+   "line": 7
+  },
+  {
+   "w": "means.",
+   "start": 16.544,
+   "end": 17.051,
+   "line": 7
+  },
+  {
+   "w": "It",
+   "start": 17.051,
+   "end": 17.281,
+   "line": 7
+  },
+  {
+   "w": "means",
+   "start": 17.281,
+   "end": 17.511,
+   "line": 7
+  },
+  {
+   "w": "I",
+   "start": 17.511,
+   "end": 17.742,
+   "line": 7
+  },
+  {
+   "w": "have",
+   "start": 17.742,
+   "end": 17.972,
+   "line": 7
+  },
+  {
+   "w": "five",
+   "start": 17.972,
+   "end": 18.202,
+   "line": 7
+  },
+  {
+   "w": "hours",
+   "start": 18.202,
+   "end": 18.433,
+   "line": 7
+  },
+  {
+   "w": "to",
+   "start": 18.433,
+   "end": 18.663,
+   "line": 7
+  },
+  {
+   "w": "decide.",
+   "start": 18.663,
+   "end": 19.4,
+   "line": 7
+  }
+ ],
+ "title": "The Washing Machine Returned a Birthday Card From Forty Years Ago"
+}

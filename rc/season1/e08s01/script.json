@@ -1,0 +1,60 @@
+{
+ "title": "The Washing Machine Returned a Birthday Card From Forty Years Ago",
+ "ep": 8,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 81,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:card:Happy Birthday, Walt",
+   "text": "A birthday card. Yellowed. Never mailed."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "obj:tag:Walt:5 HOURS",
+   "text": "The tag said Walt."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:walt:shock",
+   "text": "Walt took the card in both hands like it was made of glass."
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "same",
+   "text": "That's June's handwriting."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:walt:sad",
+   "text": "His wife. Gone forty years."
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "same",
+   "text": "She wrote this the week she died."
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "Walt, the tag."
+  },
+  {
+   "id": "L8",
+   "who": "walt",
+   "shot": "face:walt:afraid",
+   "text": "I know what it means. It means I have five hours to decide."
+  }
+ ]
+}

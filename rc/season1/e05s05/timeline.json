@@ -1,0 +1,612 @@
+{
+ "duration": 33.112,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Dina's house. A for-sale sign in the front yard. The porch light still on.",
+   "start": 0.45,
+   "end": 4.462
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "Rafael built that porch. Every board. She'd told me three times.",
+   "start": 4.622,
+   "end": 8.455
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "dina",
+   "text": "If I sell, I lose him again. If I keep it, I lose myself.",
+   "start": 8.615,
+   "end": 14.545
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "I wanted to tell her what to do. I knew my favorite song was already gone.",
+   "start": 14.705,
+   "end": 18.848
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "I didn't want to lose anything else.",
+   "start": 19.008,
+   "end": 20.881
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "noah",
+   "text": "I'm here. Whatever you choose, I'm here.",
+   "start": 21.891,
+   "end": 23.971
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "dina",
+   "text": "Thank you for not telling me what to do.",
+   "start": 24.131,
+   "end": 26.736
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "One hour. She walked up the steps and sat on the porch.",
+   "start": 26.896,
+   "end": 29.752
+  }
+ ],
+ "words": [
+  {
+   "w": "Dina's",
+   "start": 0.45,
+   "end": 0.859,
+   "line": 0
+  },
+  {
+   "w": "house.",
+   "start": 0.859,
+   "end": 1.31,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 1.31,
+   "end": 1.514,
+   "line": 0
+  },
+  {
+   "w": "for-sale",
+   "start": 1.514,
+   "end": 1.924,
+   "line": 0
+  },
+  {
+   "w": "sign",
+   "start": 1.924,
+   "end": 2.129,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.129,
+   "end": 2.333,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.333,
+   "end": 2.538,
+   "line": 0
+  },
+  {
+   "w": "front",
+   "start": 2.538,
+   "end": 2.743,
+   "line": 0
+  },
+  {
+   "w": "yard.",
+   "start": 2.743,
+   "end": 3.193,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 3.193,
+   "end": 3.398,
+   "line": 0
+  },
+  {
+   "w": "porch",
+   "start": 3.398,
+   "end": 3.603,
+   "line": 0
+  },
+  {
+   "w": "light",
+   "start": 3.603,
+   "end": 3.807,
+   "line": 0
+  },
+  {
+   "w": "still",
+   "start": 3.807,
+   "end": 4.012,
+   "line": 0
+  },
+  {
+   "w": "on.",
+   "start": 4.012,
+   "end": 4.462,
+   "line": 0
+  },
+  {
+   "w": "Rafael",
+   "start": 4.622,
+   "end": 5.034,
+   "line": 1
+  },
+  {
+   "w": "built",
+   "start": 5.034,
+   "end": 5.24,
+   "line": 1
+  },
+  {
+   "w": "that",
+   "start": 5.24,
+   "end": 5.446,
+   "line": 1
+  },
+  {
+   "w": "porch.",
+   "start": 5.446,
+   "end": 5.9,
+   "line": 1
+  },
+  {
+   "w": "Every",
+   "start": 5.9,
+   "end": 6.518,
+   "line": 1
+  },
+  {
+   "w": "board.",
+   "start": 6.518,
+   "end": 6.971,
+   "line": 1
+  },
+  {
+   "w": "She'd",
+   "start": 6.971,
+   "end": 7.177,
+   "line": 1
+  },
+  {
+   "w": "told",
+   "start": 7.177,
+   "end": 7.383,
+   "line": 1
+  },
+  {
+   "w": "me",
+   "start": 7.383,
+   "end": 7.589,
+   "line": 1
+  },
+  {
+   "w": "three",
+   "start": 7.589,
+   "end": 7.795,
+   "line": 1
+  },
+  {
+   "w": "times.",
+   "start": 7.795,
+   "end": 8.455,
+   "line": 1
+  },
+  {
+   "w": "If",
+   "start": 8.615,
+   "end": 8.9,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 8.9,
+   "end": 9.185,
+   "line": 2
+  },
+  {
+   "w": "sell,",
+   "start": 9.185,
+   "end": 9.812,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 9.812,
+   "end": 10.097,
+   "line": 2
+  },
+  {
+   "w": "lose",
+   "start": 10.097,
+   "end": 10.382,
+   "line": 2
+  },
+  {
+   "w": "him",
+   "start": 10.382,
+   "end": 10.667,
+   "line": 2
+  },
+  {
+   "w": "again.",
+   "start": 10.667,
+   "end": 11.58,
+   "line": 2
+  },
+  {
+   "w": "If",
+   "start": 11.58,
+   "end": 11.865,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 11.865,
+   "end": 12.15,
+   "line": 2
+  },
+  {
+   "w": "keep",
+   "start": 12.15,
+   "end": 12.435,
+   "line": 2
+  },
+  {
+   "w": "it,",
+   "start": 12.435,
+   "end": 13.062,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 13.062,
+   "end": 13.347,
+   "line": 2
+  },
+  {
+   "w": "lose",
+   "start": 13.347,
+   "end": 13.633,
+   "line": 2
+  },
+  {
+   "w": "myself.",
+   "start": 13.633,
+   "end": 14.545,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 14.705,
+   "end": 14.882,
+   "line": 3
+  },
+  {
+   "w": "wanted",
+   "start": 14.882,
+   "end": 15.236,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 15.236,
+   "end": 15.413,
+   "line": 3
+  },
+  {
+   "w": "tell",
+   "start": 15.413,
+   "end": 15.59,
+   "line": 3
+  },
+  {
+   "w": "her",
+   "start": 15.59,
+   "end": 15.767,
+   "line": 3
+  },
+  {
+   "w": "what",
+   "start": 15.767,
+   "end": 15.944,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 15.944,
+   "end": 16.121,
+   "line": 3
+  },
+  {
+   "w": "do.",
+   "start": 16.121,
+   "end": 16.511,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 16.511,
+   "end": 16.688,
+   "line": 3
+  },
+  {
+   "w": "knew",
+   "start": 16.688,
+   "end": 16.865,
+   "line": 3
+  },
+  {
+   "w": "my",
+   "start": 16.865,
+   "end": 17.042,
+   "line": 3
+  },
+  {
+   "w": "favorite",
+   "start": 17.042,
+   "end": 17.573,
+   "line": 3
+  },
+  {
+   "w": "song",
+   "start": 17.573,
+   "end": 17.75,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 17.75,
+   "end": 17.927,
+   "line": 3
+  },
+  {
+   "w": "already",
+   "start": 17.927,
+   "end": 18.459,
+   "line": 3
+  },
+  {
+   "w": "gone.",
+   "start": 18.459,
+   "end": 18.848,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 19.008,
+   "end": 19.192,
+   "line": 4
+  },
+  {
+   "w": "didn't",
+   "start": 19.192,
+   "end": 19.375,
+   "line": 4
+  },
+  {
+   "w": "want",
+   "start": 19.375,
+   "end": 19.559,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 19.559,
+   "end": 19.742,
+   "line": 4
+  },
+  {
+   "w": "lose",
+   "start": 19.742,
+   "end": 19.926,
+   "line": 4
+  },
+  {
+   "w": "anything",
+   "start": 19.926,
+   "end": 20.477,
+   "line": 4
+  },
+  {
+   "w": "else.",
+   "start": 20.477,
+   "end": 20.881,
+   "line": 4
+  },
+  {
+   "w": "I'm",
+   "start": 21.891,
+   "end": 22.056,
+   "line": 5
+  },
+  {
+   "w": "here.",
+   "start": 22.056,
+   "end": 22.419,
+   "line": 5
+  },
+  {
+   "w": "Whatever",
+   "start": 22.419,
+   "end": 22.915,
+   "line": 5
+  },
+  {
+   "w": "you",
+   "start": 22.915,
+   "end": 23.08,
+   "line": 5
+  },
+  {
+   "w": "choose,",
+   "start": 23.08,
+   "end": 23.443,
+   "line": 5
+  },
+  {
+   "w": "I'm",
+   "start": 23.443,
+   "end": 23.608,
+   "line": 5
+  },
+  {
+   "w": "here.",
+   "start": 23.608,
+   "end": 23.971,
+   "line": 5
+  },
+  {
+   "w": "Thank",
+   "start": 24.131,
+   "end": 24.364,
+   "line": 6
+  },
+  {
+   "w": "you",
+   "start": 24.364,
+   "end": 24.596,
+   "line": 6
+  },
+  {
+   "w": "for",
+   "start": 24.596,
+   "end": 24.829,
+   "line": 6
+  },
+  {
+   "w": "not",
+   "start": 24.829,
+   "end": 25.061,
+   "line": 6
+  },
+  {
+   "w": "telling",
+   "start": 25.061,
+   "end": 25.526,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "start": 25.526,
+   "end": 25.759,
+   "line": 6
+  },
+  {
+   "w": "what",
+   "start": 25.759,
+   "end": 25.992,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 25.992,
+   "end": 26.224,
+   "line": 6
+  },
+  {
+   "w": "do.",
+   "start": 26.224,
+   "end": 26.736,
+   "line": 6
+  },
+  {
+   "w": "One",
+   "start": 26.896,
+   "end": 27.244,
+   "line": 7
+  },
+  {
+   "w": "hour.",
+   "start": 27.244,
+   "end": 27.627,
+   "line": 7
+  },
+  {
+   "w": "She",
+   "start": 27.627,
+   "end": 27.801,
+   "line": 7
+  },
+  {
+   "w": "walked",
+   "start": 27.801,
+   "end": 28.15,
+   "line": 7
+  },
+  {
+   "w": "up",
+   "start": 28.15,
+   "end": 28.324,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 28.324,
+   "end": 28.498,
+   "line": 7
+  },
+  {
+   "w": "steps",
+   "start": 28.498,
+   "end": 28.672,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "start": 28.672,
+   "end": 28.846,
+   "line": 7
+  },
+  {
+   "w": "sat",
+   "start": 28.846,
+   "end": 29.021,
+   "line": 7
+  },
+  {
+   "w": "on",
+   "start": 29.021,
+   "end": 29.195,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 29.195,
+   "end": 29.369,
+   "line": 7
+  },
+  {
+   "w": "porch.",
+   "start": 29.369,
+   "end": 29.752,
+   "line": 7
+  }
+ ],
+ "title": "Should She Sell the House? I Couldn't Tell Her."
+}

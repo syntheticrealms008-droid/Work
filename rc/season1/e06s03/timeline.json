@@ -1,0 +1,520 @@
+{
+ "duration": 29.746,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Ironside Storage. Unit 217. The door was heavy and cold.",
+   "start": 0.45,
+   "end": 5.018
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "tess",
+   "text": "I've been saving for two years. For a bus ticket. And a new name.",
+   "start": 5.178,
+   "end": 8.642
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Inside: one duffel bag. A thick envelope of cash. A photograph of a younger Tess with a woman who looked like her.",
+   "start": 8.802,
+   "end": 15.293
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "tess",
+   "text": "That's my mom. She left when I was nine.",
+   "start": 15.453,
+   "end": 17.753
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "The bus to Columbus left at 7:17.",
+   "start": 17.913,
+   "end": 20.692
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "noah",
+   "text": "Why 7:17?",
+   "start": 21.702,
+   "end": 23.371
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "tess",
+   "text": "Because I wanted to be on the same clock as you freaks.",
+   "start": 23.531,
+   "end": 26.386
+  }
+ ],
+ "words": [
+  {
+   "w": "Ironside",
+   "start": 0.45,
+   "end": 1.115,
+   "line": 0
+  },
+  {
+   "w": "Storage.",
+   "start": 1.115,
+   "end": 1.825,
+   "line": 0
+  },
+  {
+   "w": "Unit",
+   "start": 1.825,
+   "end": 2.268,
+   "line": 0
+  },
+  {
+   "w": "217.",
+   "start": 2.268,
+   "end": 3.2,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 3.2,
+   "end": 3.422,
+   "line": 0
+  },
+  {
+   "w": "door",
+   "start": 3.422,
+   "end": 3.643,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 3.643,
+   "end": 3.865,
+   "line": 0
+  },
+  {
+   "w": "heavy",
+   "start": 3.865,
+   "end": 4.309,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "start": 4.309,
+   "end": 4.53,
+   "line": 0
+  },
+  {
+   "w": "cold.",
+   "start": 4.53,
+   "end": 5.018,
+   "line": 0
+  },
+  {
+   "w": "I've",
+   "start": 5.178,
+   "end": 5.515,
+   "line": 1
+  },
+  {
+   "w": "been",
+   "start": 5.515,
+   "end": 5.683,
+   "line": 1
+  },
+  {
+   "w": "saving",
+   "start": 5.683,
+   "end": 6.019,
+   "line": 1
+  },
+  {
+   "w": "for",
+   "start": 6.019,
+   "end": 6.187,
+   "line": 1
+  },
+  {
+   "w": "two",
+   "start": 6.187,
+   "end": 6.355,
+   "line": 1
+  },
+  {
+   "w": "years.",
+   "start": 6.355,
+   "end": 6.725,
+   "line": 1
+  },
+  {
+   "w": "For",
+   "start": 6.725,
+   "end": 6.893,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 6.893,
+   "end": 7.061,
+   "line": 1
+  },
+  {
+   "w": "bus",
+   "start": 7.061,
+   "end": 7.23,
+   "line": 1
+  },
+  {
+   "w": "ticket.",
+   "start": 7.23,
+   "end": 7.768,
+   "line": 1
+  },
+  {
+   "w": "And",
+   "start": 7.768,
+   "end": 7.936,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 7.936,
+   "end": 8.104,
+   "line": 1
+  },
+  {
+   "w": "new",
+   "start": 8.104,
+   "end": 8.272,
+   "line": 1
+  },
+  {
+   "w": "name.",
+   "start": 8.272,
+   "end": 8.642,
+   "line": 1
+  },
+  {
+   "w": "Inside:",
+   "start": 8.802,
+   "end": 9.167,
+   "line": 2
+  },
+  {
+   "w": "one",
+   "start": 9.167,
+   "end": 9.531,
+   "line": 2
+  },
+  {
+   "w": "duffel",
+   "start": 9.531,
+   "end": 9.896,
+   "line": 2
+  },
+  {
+   "w": "bag.",
+   "start": 9.896,
+   "end": 10.297,
+   "line": 2
+  },
+  {
+   "w": "A",
+   "start": 10.297,
+   "end": 10.48,
+   "line": 2
+  },
+  {
+   "w": "thick",
+   "start": 10.48,
+   "end": 10.662,
+   "line": 2
+  },
+  {
+   "w": "envelope",
+   "start": 10.662,
+   "end": 11.209,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 11.209,
+   "end": 11.391,
+   "line": 2
+  },
+  {
+   "w": "cash.",
+   "start": 11.391,
+   "end": 11.792,
+   "line": 2
+  },
+  {
+   "w": "A",
+   "start": 11.792,
+   "end": 11.975,
+   "line": 2
+  },
+  {
+   "w": "photograph",
+   "start": 11.975,
+   "end": 12.522,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 12.522,
+   "end": 12.704,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 12.704,
+   "end": 12.886,
+   "line": 2
+  },
+  {
+   "w": "younger",
+   "start": 12.886,
+   "end": 13.251,
+   "line": 2
+  },
+  {
+   "w": "Tess",
+   "start": 13.251,
+   "end": 13.433,
+   "line": 2
+  },
+  {
+   "w": "with",
+   "start": 13.433,
+   "end": 13.616,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 13.616,
+   "end": 13.798,
+   "line": 2
+  },
+  {
+   "w": "woman",
+   "start": 13.798,
+   "end": 14.163,
+   "line": 2
+  },
+  {
+   "w": "who",
+   "start": 14.163,
+   "end": 14.345,
+   "line": 2
+  },
+  {
+   "w": "looked",
+   "start": 14.345,
+   "end": 14.71,
+   "line": 2
+  },
+  {
+   "w": "like",
+   "start": 14.71,
+   "end": 14.892,
+   "line": 2
+  },
+  {
+   "w": "her.",
+   "start": 14.892,
+   "end": 15.293,
+   "line": 2
+  },
+  {
+   "w": "That's",
+   "start": 15.453,
+   "end": 15.655,
+   "line": 3
+  },
+  {
+   "w": "my",
+   "start": 15.655,
+   "end": 15.857,
+   "line": 3
+  },
+  {
+   "w": "mom.",
+   "start": 15.857,
+   "end": 16.301,
+   "line": 3
+  },
+  {
+   "w": "She",
+   "start": 16.301,
+   "end": 16.502,
+   "line": 3
+  },
+  {
+   "w": "left",
+   "start": 16.502,
+   "end": 16.704,
+   "line": 3
+  },
+  {
+   "w": "when",
+   "start": 16.704,
+   "end": 16.906,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 16.906,
+   "end": 17.108,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 17.108,
+   "end": 17.309,
+   "line": 3
+  },
+  {
+   "w": "nine.",
+   "start": 17.309,
+   "end": 17.753,
+   "line": 3
+  },
+  {
+   "w": "The",
+   "start": 17.913,
+   "end": 18.141,
+   "line": 4
+  },
+  {
+   "w": "bus",
+   "start": 18.141,
+   "end": 18.369,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 18.369,
+   "end": 18.597,
+   "line": 4
+  },
+  {
+   "w": "Columbus",
+   "start": 18.597,
+   "end": 19.28,
+   "line": 4
+  },
+  {
+   "w": "left",
+   "start": 19.28,
+   "end": 19.508,
+   "line": 4
+  },
+  {
+   "w": "at",
+   "start": 19.508,
+   "end": 19.735,
+   "line": 4
+  },
+  {
+   "w": "7:17.",
+   "start": 19.735,
+   "end": 20.692,
+   "line": 4
+  },
+  {
+   "w": "Why",
+   "start": 21.702,
+   "end": 22.023,
+   "line": 5
+  },
+  {
+   "w": "7:17?",
+   "start": 22.023,
+   "end": 23.371,
+   "line": 5
+  },
+  {
+   "w": "Because",
+   "start": 23.531,
+   "end": 23.907,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 23.907,
+   "end": 24.094,
+   "line": 6
+  },
+  {
+   "w": "wanted",
+   "start": 24.094,
+   "end": 24.47,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 24.47,
+   "end": 24.658,
+   "line": 6
+  },
+  {
+   "w": "be",
+   "start": 24.658,
+   "end": 24.846,
+   "line": 6
+  },
+  {
+   "w": "on",
+   "start": 24.846,
+   "end": 25.034,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 25.034,
+   "end": 25.221,
+   "line": 6
+  },
+  {
+   "w": "same",
+   "start": 25.221,
+   "end": 25.409,
+   "line": 6
+  },
+  {
+   "w": "clock",
+   "start": 25.409,
+   "end": 25.597,
+   "line": 6
+  },
+  {
+   "w": "as",
+   "start": 25.597,
+   "end": 25.785,
+   "line": 6
+  },
+  {
+   "w": "you",
+   "start": 25.785,
+   "end": 25.973,
+   "line": 6
+  },
+  {
+   "w": "freaks.",
+   "start": 25.973,
+   "end": 26.386,
+   "line": 6
+  }
+ ],
+ "title": "What Was Inside Storage Unit 217 Wasn't Money"
+}

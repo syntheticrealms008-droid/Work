@@ -1,0 +1,66 @@
+{
+ "title": "The Teenager in the Back Booth Knew About the Machine",
+ "ep": 2,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 22,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:booth",
+   "text": "Tess Whitaker did her homework in the back booth every night. Seventeen. Sarcastic. Always awake at three a.m."
+  },
+  {
+   "id": "L2",
+   "who": "tess",
+   "shot": "face:tess:suspicious",
+   "text": "That letter just came out of Seven, didn't it?"
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:shock",
+   "text": "What? No. It's a dryer thing."
+  },
+  {
+   "id": "L4",
+   "who": "tess",
+   "shot": "face:tess:smirk",
+   "text": "Right. A dryer thing. At 2:17. Every night."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:tess:smirk",
+   "text": "She'd been watching the machine for months."
+  },
+  {
+   "id": "L6",
+   "who": "tess",
+   "shot": "two:tess:noah:suspicious:worried",
+   "text": "That's Lena Moretti's name on the envelope. She babysat my cousin."
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "same",
+   "text": "Where does she live?"
+  },
+  {
+   "id": "L8",
+   "who": "tess",
+   "shot": "same",
+   "text": "Above the bakery on Elm. You're welcome."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "obj:tag:Lena:8 HOURS",
+   "text": "Eight hours. And now someone else knew."
+  }
+ ]
+}

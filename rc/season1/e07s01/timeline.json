@@ -1,0 +1,368 @@
+{
+ "duration": 23.65,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The machine returned a cassette. Handwritten label. A date fifteen years old.",
+   "start": 0.45,
+   "end": 4.701
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The tag said Briggs.",
+   "start": 4.861,
+   "end": 6.453
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "Deputy Briggs?",
+   "start": 6.613,
+   "end": 7.961
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "walt",
+   "text": "Cal's been guilty for fifteen years. He just never knew about what.",
+   "start": 8.121,
+   "end": 12.536
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "Deputy Cal Briggs worked my mother's case. He lost an interview tape the night she vanished.",
+   "start": 13.546,
+   "end": 18.451
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "Now it was in my hands.",
+   "start": 18.611,
+   "end": 20.29
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.63,
+   "line": 0
+  },
+  {
+   "w": "machine",
+   "start": 0.63,
+   "end": 0.99,
+   "line": 0
+  },
+  {
+   "w": "returned",
+   "start": 0.99,
+   "end": 1.531,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.531,
+   "end": 1.711,
+   "line": 0
+  },
+  {
+   "w": "cassette.",
+   "start": 1.711,
+   "end": 2.287,
+   "line": 0
+  },
+  {
+   "w": "Handwritten",
+   "start": 2.287,
+   "end": 2.828,
+   "line": 0
+  },
+  {
+   "w": "label.",
+   "start": 2.828,
+   "end": 3.404,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 3.404,
+   "end": 3.584,
+   "line": 0
+  },
+  {
+   "w": "date",
+   "start": 3.584,
+   "end": 3.764,
+   "line": 0
+  },
+  {
+   "w": "fifteen",
+   "start": 3.764,
+   "end": 4.125,
+   "line": 0
+  },
+  {
+   "w": "years",
+   "start": 4.125,
+   "end": 4.305,
+   "line": 0
+  },
+  {
+   "w": "old.",
+   "start": 4.305,
+   "end": 4.701,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 4.861,
+   "end": 5.167,
+   "line": 1
+  },
+  {
+   "w": "tag",
+   "start": 5.167,
+   "end": 5.473,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 5.473,
+   "end": 5.78,
+   "line": 1
+  },
+  {
+   "w": "Briggs.",
+   "start": 5.78,
+   "end": 6.453,
+   "line": 1
+  },
+  {
+   "w": "Deputy",
+   "start": 6.613,
+   "end": 7.391,
+   "line": 2
+  },
+  {
+   "w": "Briggs?",
+   "start": 7.391,
+   "end": 7.961,
+   "line": 2
+  },
+  {
+   "w": "Cal's",
+   "start": 8.121,
+   "end": 8.361,
+   "line": 3
+  },
+  {
+   "w": "been",
+   "start": 8.361,
+   "end": 8.601,
+   "line": 3
+  },
+  {
+   "w": "guilty",
+   "start": 8.601,
+   "end": 9.081,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 9.081,
+   "end": 9.321,
+   "line": 3
+  },
+  {
+   "w": "fifteen",
+   "start": 9.321,
+   "end": 9.8,
+   "line": 3
+  },
+  {
+   "w": "years.",
+   "start": 9.8,
+   "end": 10.328,
+   "line": 3
+  },
+  {
+   "w": "He",
+   "start": 10.328,
+   "end": 10.568,
+   "line": 3
+  },
+  {
+   "w": "just",
+   "start": 10.568,
+   "end": 10.808,
+   "line": 3
+  },
+  {
+   "w": "never",
+   "start": 10.808,
+   "end": 11.288,
+   "line": 3
+  },
+  {
+   "w": "knew",
+   "start": 11.288,
+   "end": 11.528,
+   "line": 3
+  },
+  {
+   "w": "about",
+   "start": 11.528,
+   "end": 12.008,
+   "line": 3
+  },
+  {
+   "w": "what.",
+   "start": 12.008,
+   "end": 12.536,
+   "line": 3
+  },
+  {
+   "w": "Deputy",
+   "start": 13.546,
+   "end": 14.103,
+   "line": 4
+  },
+  {
+   "w": "Cal",
+   "start": 14.103,
+   "end": 14.289,
+   "line": 4
+  },
+  {
+   "w": "Briggs",
+   "start": 14.289,
+   "end": 14.475,
+   "line": 4
+  },
+  {
+   "w": "worked",
+   "start": 14.475,
+   "end": 14.846,
+   "line": 4
+  },
+  {
+   "w": "my",
+   "start": 14.846,
+   "end": 15.032,
+   "line": 4
+  },
+  {
+   "w": "mother's",
+   "start": 15.032,
+   "end": 15.404,
+   "line": 4
+  },
+  {
+   "w": "case.",
+   "start": 15.404,
+   "end": 15.812,
+   "line": 4
+  },
+  {
+   "w": "He",
+   "start": 15.812,
+   "end": 15.998,
+   "line": 4
+  },
+  {
+   "w": "lost",
+   "start": 15.998,
+   "end": 16.184,
+   "line": 4
+  },
+  {
+   "w": "an",
+   "start": 16.184,
+   "end": 16.37,
+   "line": 4
+  },
+  {
+   "w": "interview",
+   "start": 16.37,
+   "end": 16.927,
+   "line": 4
+  },
+  {
+   "w": "tape",
+   "start": 16.927,
+   "end": 17.113,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 17.113,
+   "end": 17.299,
+   "line": 4
+  },
+  {
+   "w": "night",
+   "start": 17.299,
+   "end": 17.485,
+   "line": 4
+  },
+  {
+   "w": "she",
+   "start": 17.485,
+   "end": 17.67,
+   "line": 4
+  },
+  {
+   "w": "vanished.",
+   "start": 17.67,
+   "end": 18.451,
+   "line": 4
+  },
+  {
+   "w": "Now",
+   "start": 18.611,
+   "end": 18.844,
+   "line": 5
+  },
+  {
+   "w": "it",
+   "start": 18.844,
+   "end": 19.077,
+   "line": 5
+  },
+  {
+   "w": "was",
+   "start": 19.077,
+   "end": 19.31,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 19.31,
+   "end": 19.544,
+   "line": 5
+  },
+  {
+   "w": "my",
+   "start": 19.544,
+   "end": 19.777,
+   "line": 5
+  },
+  {
+   "w": "hands.",
+   "start": 19.777,
+   "end": 20.29,
+   "line": 5
+  }
+ ],
+ "title": "A Deputy's Lost Cassette Tape Came Out of the Washing Machine"
+}

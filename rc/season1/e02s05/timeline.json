@@ -1,0 +1,594 @@
+{
+ "duration": 29.084,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Saint Anne's. Eleven fifty. She stood outside in her black dress with the letter, unopened.",
+   "start": 0.45,
+   "end": 5.396
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "lena",
+   "text": "I wasn't going to come. Why would he write to me now?",
+   "start": 5.556,
+   "end": 8.33
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Everything in me said it. Tell her. Tell her.",
+   "start": 8.49,
+   "end": 10.882
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "He wrote it the night before he died. He wanted you to come.",
+   "start": 11.042,
+   "end": 14.236
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "lena",
+   "text": "You knew him?",
+   "start": 15.246,
+   "end": 16.052
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "She walked inside. She sat in the back row.",
+   "start": 16.212,
+   "end": 18.59
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "I broke the rule. I knew it the second the words left my mouth.",
+   "start": 18.75,
+   "end": 22.081
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "Behind me, a streetlight went out. Then the next. Then the next.",
+   "start": 22.241,
+   "end": 25.724
+  }
+ ],
+ "words": [
+  {
+   "w": "Saint",
+   "start": 0.45,
+   "end": 0.622,
+   "line": 0
+  },
+  {
+   "w": "Anne's.",
+   "start": 0.622,
+   "end": 1.171,
+   "line": 0
+  },
+  {
+   "w": "Eleven",
+   "start": 1.171,
+   "end": 1.686,
+   "line": 0
+  },
+  {
+   "w": "fifty.",
+   "start": 1.686,
+   "end": 2.236,
+   "line": 0
+  },
+  {
+   "w": "She",
+   "start": 2.236,
+   "end": 2.408,
+   "line": 0
+  },
+  {
+   "w": "stood",
+   "start": 2.408,
+   "end": 2.579,
+   "line": 0
+  },
+  {
+   "w": "outside",
+   "start": 2.579,
+   "end": 2.923,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.923,
+   "end": 3.095,
+   "line": 0
+  },
+  {
+   "w": "her",
+   "start": 3.095,
+   "end": 3.266,
+   "line": 0
+  },
+  {
+   "w": "black",
+   "start": 3.266,
+   "end": 3.438,
+   "line": 0
+  },
+  {
+   "w": "dress",
+   "start": 3.438,
+   "end": 3.61,
+   "line": 0
+  },
+  {
+   "w": "with",
+   "start": 3.61,
+   "end": 3.782,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.782,
+   "end": 3.953,
+   "line": 0
+  },
+  {
+   "w": "letter,",
+   "start": 3.953,
+   "end": 4.503,
+   "line": 0
+  },
+  {
+   "w": "unopened.",
+   "start": 4.503,
+   "end": 5.396,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 5.556,
+   "end": 5.748,
+   "line": 1
+  },
+  {
+   "w": "wasn't",
+   "start": 5.748,
+   "end": 5.941,
+   "line": 1
+  },
+  {
+   "w": "going",
+   "start": 5.941,
+   "end": 6.134,
+   "line": 1
+  },
+  {
+   "w": "to",
+   "start": 6.134,
+   "end": 6.326,
+   "line": 1
+  },
+  {
+   "w": "come.",
+   "start": 6.326,
+   "end": 6.75,
+   "line": 1
+  },
+  {
+   "w": "Why",
+   "start": 6.75,
+   "end": 6.943,
+   "line": 1
+  },
+  {
+   "w": "would",
+   "start": 6.943,
+   "end": 7.135,
+   "line": 1
+  },
+  {
+   "w": "he",
+   "start": 7.135,
+   "end": 7.328,
+   "line": 1
+  },
+  {
+   "w": "write",
+   "start": 7.328,
+   "end": 7.521,
+   "line": 1
+  },
+  {
+   "w": "to",
+   "start": 7.521,
+   "end": 7.713,
+   "line": 1
+  },
+  {
+   "w": "me",
+   "start": 7.713,
+   "end": 7.906,
+   "line": 1
+  },
+  {
+   "w": "now?",
+   "start": 7.906,
+   "end": 8.33,
+   "line": 1
+  },
+  {
+   "w": "Everything",
+   "start": 8.49,
+   "end": 9.103,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 9.103,
+   "end": 9.256,
+   "line": 2
+  },
+  {
+   "w": "me",
+   "start": 9.256,
+   "end": 9.41,
+   "line": 2
+  },
+  {
+   "w": "said",
+   "start": 9.41,
+   "end": 9.563,
+   "line": 2
+  },
+  {
+   "w": "it.",
+   "start": 9.563,
+   "end": 9.901,
+   "line": 2
+  },
+  {
+   "w": "Tell",
+   "start": 9.901,
+   "end": 10.054,
+   "line": 2
+  },
+  {
+   "w": "her.",
+   "start": 10.054,
+   "end": 10.392,
+   "line": 2
+  },
+  {
+   "w": "Tell",
+   "start": 10.392,
+   "end": 10.545,
+   "line": 2
+  },
+  {
+   "w": "her.",
+   "start": 10.545,
+   "end": 10.882,
+   "line": 2
+  },
+  {
+   "w": "He",
+   "start": 11.042,
+   "end": 11.226,
+   "line": 3
+  },
+  {
+   "w": "wrote",
+   "start": 11.226,
+   "end": 11.409,
+   "line": 3
+  },
+  {
+   "w": "it",
+   "start": 11.409,
+   "end": 11.593,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 11.593,
+   "end": 11.777,
+   "line": 3
+  },
+  {
+   "w": "night",
+   "start": 11.777,
+   "end": 11.96,
+   "line": 3
+  },
+  {
+   "w": "before",
+   "start": 11.96,
+   "end": 12.327,
+   "line": 3
+  },
+  {
+   "w": "he",
+   "start": 12.327,
+   "end": 12.511,
+   "line": 3
+  },
+  {
+   "w": "died.",
+   "start": 12.511,
+   "end": 12.914,
+   "line": 3
+  },
+  {
+   "w": "He",
+   "start": 12.914,
+   "end": 13.098,
+   "line": 3
+  },
+  {
+   "w": "wanted",
+   "start": 13.098,
+   "end": 13.465,
+   "line": 3
+  },
+  {
+   "w": "you",
+   "start": 13.465,
+   "end": 13.649,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 13.649,
+   "end": 13.832,
+   "line": 3
+  },
+  {
+   "w": "come.",
+   "start": 13.832,
+   "end": 14.236,
+   "line": 3
+  },
+  {
+   "w": "You",
+   "start": 15.246,
+   "end": 15.438,
+   "line": 4
+  },
+  {
+   "w": "knew",
+   "start": 15.438,
+   "end": 15.63,
+   "line": 4
+  },
+  {
+   "w": "him?",
+   "start": 15.63,
+   "end": 16.052,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 16.212,
+   "end": 16.39,
+   "line": 5
+  },
+  {
+   "w": "walked",
+   "start": 16.39,
+   "end": 16.744,
+   "line": 5
+  },
+  {
+   "w": "inside.",
+   "start": 16.744,
+   "end": 17.312,
+   "line": 5
+  },
+  {
+   "w": "She",
+   "start": 17.312,
+   "end": 17.49,
+   "line": 5
+  },
+  {
+   "w": "sat",
+   "start": 17.49,
+   "end": 17.667,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 17.667,
+   "end": 17.844,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 17.844,
+   "end": 18.022,
+   "line": 5
+  },
+  {
+   "w": "back",
+   "start": 18.022,
+   "end": 18.199,
+   "line": 5
+  },
+  {
+   "w": "row.",
+   "start": 18.199,
+   "end": 18.59,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 18.75,
+   "end": 18.941,
+   "line": 6
+  },
+  {
+   "w": "broke",
+   "start": 18.941,
+   "end": 19.132,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 19.132,
+   "end": 19.324,
+   "line": 6
+  },
+  {
+   "w": "rule.",
+   "start": 19.324,
+   "end": 19.745,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 19.745,
+   "end": 19.936,
+   "line": 6
+  },
+  {
+   "w": "knew",
+   "start": 19.936,
+   "end": 20.128,
+   "line": 6
+  },
+  {
+   "w": "it",
+   "start": 20.128,
+   "end": 20.319,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 20.319,
+   "end": 20.511,
+   "line": 6
+  },
+  {
+   "w": "second",
+   "start": 20.511,
+   "end": 20.894,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 20.894,
+   "end": 21.085,
+   "line": 6
+  },
+  {
+   "w": "words",
+   "start": 21.085,
+   "end": 21.276,
+   "line": 6
+  },
+  {
+   "w": "left",
+   "start": 21.276,
+   "end": 21.468,
+   "line": 6
+  },
+  {
+   "w": "my",
+   "start": 21.468,
+   "end": 21.659,
+   "line": 6
+  },
+  {
+   "w": "mouth.",
+   "start": 21.659,
+   "end": 22.081,
+   "line": 6
+  },
+  {
+   "w": "Behind",
+   "start": 22.241,
+   "end": 22.611,
+   "line": 7
+  },
+  {
+   "w": "me,",
+   "start": 22.611,
+   "end": 23.019,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "start": 23.019,
+   "end": 23.204,
+   "line": 7
+  },
+  {
+   "w": "streetlight",
+   "start": 23.204,
+   "end": 23.575,
+   "line": 7
+  },
+  {
+   "w": "went",
+   "start": 23.575,
+   "end": 23.76,
+   "line": 7
+  },
+  {
+   "w": "out.",
+   "start": 23.76,
+   "end": 24.168,
+   "line": 7
+  },
+  {
+   "w": "Then",
+   "start": 24.168,
+   "end": 24.353,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 24.353,
+   "end": 24.538,
+   "line": 7
+  },
+  {
+   "w": "next.",
+   "start": 24.538,
+   "end": 24.946,
+   "line": 7
+  },
+  {
+   "w": "Then",
+   "start": 24.946,
+   "end": 25.131,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 25.131,
+   "end": 25.317,
+   "line": 7
+  },
+  {
+   "w": "next.",
+   "start": 25.317,
+   "end": 25.724,
+   "line": 7
+  }
+ ],
+ "title": "I Broke the Rule. The Machine Noticed."
+}

@@ -1,0 +1,54 @@
+{
+ "title": "The Hardest Part of the Rule Is Following It Yourself",
+ "ep": 11,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 113,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "For seven days I had refused to steer anyone else's choice."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "Now everyone wanted to steer mine."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "face:walt:tired",
+   "text": "I can't decide this for you, kid. Nobody can."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "two:noah:walt:tired:sad",
+   "text": "Then how do I choose?"
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "same",
+   "text": "The way you've been helping everyone else. By asking the right question."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "same",
+   "text": "Which is?"
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "face:walt:smile",
+   "text": "Not what should I do. Who do I want to be at 2:17?"
+  }
+ ]
+}

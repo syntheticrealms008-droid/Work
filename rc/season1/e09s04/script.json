@@ -1,0 +1,54 @@
+{
+ "title": "My Mother Wrote Back",
+ "ep": 9,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 94,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:note:Noah. I'm here. I can't stay long. You've grown so tall.:56",
+   "text": "Three lines. Her writing."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "You've grown so tall."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "mem:mari",
+   "text": "She hadn't seen me since I was seven."
+  },
+  {
+   "id": "L4",
+   "who": "mari",
+   "shot": "face:mari:sad@warm",
+   "text": "I've been writing on every tag, Noah. The door only opens one way."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "Every tag. Hurry, Noah. Thank you, Noah. She'd been talking to me the whole time."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:sad",
+   "text": "I'm here, Mom."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Noah:3 DAYS",
+   "text": "Three days."
+  }
+ ]
+}

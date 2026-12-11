@@ -1,0 +1,486 @@
+{
+ "duration": 29.058,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "A photograph. Warm. Dry. Smelling like lavender.",
+   "start": 0.45,
+   "end": 3.314
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "I was seven. Holding a laundry basket almost as big as me.",
+   "start": 3.474,
+   "end": 7.036
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Behind me: these exact machines. This exact floor.",
+   "start": 7.196,
+   "end": 10.49
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "I don't remember anyone taking this picture.",
+   "start": 10.65,
+   "end": 13.149
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "Walt looked at it for exactly one second. Then he looked away.",
+   "start": 14.159,
+   "end": 17.678
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "walt",
+   "text": "Probably a coincidence.",
+   "start": 17.838,
+   "end": 19.317
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Walt had never lied to me before. I could tell because his hands were shaking.",
+   "start": 19.477,
+   "end": 23.772
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "I turned the photograph over.",
+   "start": 23.932,
+   "end": 25.698
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "start": 0.45,
+   "end": 0.62,
+   "line": 0
+  },
+  {
+   "w": "photograph.",
+   "start": 0.62,
+   "end": 1.336,
+   "line": 0
+  },
+  {
+   "w": "Warm.",
+   "start": 1.336,
+   "end": 1.711,
+   "line": 0
+  },
+  {
+   "w": "Dry.",
+   "start": 1.711,
+   "end": 2.086,
+   "line": 0
+  },
+  {
+   "w": "Smelling",
+   "start": 2.086,
+   "end": 2.427,
+   "line": 0
+  },
+  {
+   "w": "like",
+   "start": 2.427,
+   "end": 2.598,
+   "line": 0
+  },
+  {
+   "w": "lavender.",
+   "start": 2.598,
+   "end": 3.314,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 3.474,
+   "end": 3.657,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 3.657,
+   "end": 3.841,
+   "line": 1
+  },
+  {
+   "w": "seven.",
+   "start": 3.841,
+   "end": 4.428,
+   "line": 1
+  },
+  {
+   "w": "Holding",
+   "start": 4.428,
+   "end": 4.796,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 4.796,
+   "end": 4.979,
+   "line": 1
+  },
+  {
+   "w": "laundry",
+   "start": 4.979,
+   "end": 5.346,
+   "line": 1
+  },
+  {
+   "w": "basket",
+   "start": 5.346,
+   "end": 5.714,
+   "line": 1
+  },
+  {
+   "w": "almost",
+   "start": 5.714,
+   "end": 6.081,
+   "line": 1
+  },
+  {
+   "w": "as",
+   "start": 6.081,
+   "end": 6.265,
+   "line": 1
+  },
+  {
+   "w": "big",
+   "start": 6.265,
+   "end": 6.448,
+   "line": 1
+  },
+  {
+   "w": "as",
+   "start": 6.448,
+   "end": 6.632,
+   "line": 1
+  },
+  {
+   "w": "me.",
+   "start": 6.632,
+   "end": 7.036,
+   "line": 1
+  },
+  {
+   "w": "Behind",
+   "start": 7.196,
+   "end": 7.624,
+   "line": 2
+  },
+  {
+   "w": "me:",
+   "start": 7.624,
+   "end": 7.837,
+   "line": 2
+  },
+  {
+   "w": "these",
+   "start": 7.837,
+   "end": 8.051,
+   "line": 2
+  },
+  {
+   "w": "exact",
+   "start": 8.051,
+   "end": 8.479,
+   "line": 2
+  },
+  {
+   "w": "machines.",
+   "start": 8.479,
+   "end": 9.377,
+   "line": 2
+  },
+  {
+   "w": "This",
+   "start": 9.377,
+   "end": 9.591,
+   "line": 2
+  },
+  {
+   "w": "exact",
+   "start": 9.591,
+   "end": 10.019,
+   "line": 2
+  },
+  {
+   "w": "floor.",
+   "start": 10.019,
+   "end": 10.49,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 10.65,
+   "end": 10.839,
+   "line": 3
+  },
+  {
+   "w": "don't",
+   "start": 10.839,
+   "end": 11.028,
+   "line": 3
+  },
+  {
+   "w": "remember",
+   "start": 11.028,
+   "end": 11.596,
+   "line": 3
+  },
+  {
+   "w": "anyone",
+   "start": 11.596,
+   "end": 11.975,
+   "line": 3
+  },
+  {
+   "w": "taking",
+   "start": 11.975,
+   "end": 12.354,
+   "line": 3
+  },
+  {
+   "w": "this",
+   "start": 12.354,
+   "end": 12.543,
+   "line": 3
+  },
+  {
+   "w": "picture.",
+   "start": 12.543,
+   "end": 13.149,
+   "line": 3
+  },
+  {
+   "w": "Walt",
+   "start": 14.159,
+   "end": 14.323,
+   "line": 4
+  },
+  {
+   "w": "looked",
+   "start": 14.323,
+   "end": 14.652,
+   "line": 4
+  },
+  {
+   "w": "at",
+   "start": 14.652,
+   "end": 14.817,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "start": 14.817,
+   "end": 14.981,
+   "line": 4
+  },
+  {
+   "w": "for",
+   "start": 14.981,
+   "end": 15.146,
+   "line": 4
+  },
+  {
+   "w": "exactly",
+   "start": 15.146,
+   "end": 15.639,
+   "line": 4
+  },
+  {
+   "w": "one",
+   "start": 15.639,
+   "end": 15.968,
+   "line": 4
+  },
+  {
+   "w": "second.",
+   "start": 15.968,
+   "end": 16.494,
+   "line": 4
+  },
+  {
+   "w": "Then",
+   "start": 16.494,
+   "end": 16.659,
+   "line": 4
+  },
+  {
+   "w": "he",
+   "start": 16.659,
+   "end": 16.823,
+   "line": 4
+  },
+  {
+   "w": "looked",
+   "start": 16.823,
+   "end": 17.152,
+   "line": 4
+  },
+  {
+   "w": "away.",
+   "start": 17.152,
+   "end": 17.678,
+   "line": 4
+  },
+  {
+   "w": "Probably",
+   "start": 17.838,
+   "end": 18.379,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 18.379,
+   "end": 18.56,
+   "line": 5
+  },
+  {
+   "w": "coincidence.",
+   "start": 18.56,
+   "end": 19.317,
+   "line": 5
+  },
+  {
+   "w": "Walt",
+   "start": 19.477,
+   "end": 19.678,
+   "line": 6
+  },
+  {
+   "w": "had",
+   "start": 19.678,
+   "end": 19.879,
+   "line": 6
+  },
+  {
+   "w": "never",
+   "start": 19.879,
+   "end": 20.28,
+   "line": 6
+  },
+  {
+   "w": "lied",
+   "start": 20.28,
+   "end": 20.481,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 20.481,
+   "end": 20.681,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "start": 20.681,
+   "end": 20.882,
+   "line": 6
+  },
+  {
+   "w": "before.",
+   "start": 20.882,
+   "end": 21.524,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 21.524,
+   "end": 21.725,
+   "line": 6
+  },
+  {
+   "w": "could",
+   "start": 21.725,
+   "end": 21.926,
+   "line": 6
+  },
+  {
+   "w": "tell",
+   "start": 21.926,
+   "end": 22.127,
+   "line": 6
+  },
+  {
+   "w": "because",
+   "start": 22.127,
+   "end": 22.528,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 22.528,
+   "end": 22.729,
+   "line": 6
+  },
+  {
+   "w": "hands",
+   "start": 22.729,
+   "end": 22.929,
+   "line": 6
+  },
+  {
+   "w": "were",
+   "start": 22.929,
+   "end": 23.13,
+   "line": 6
+  },
+  {
+   "w": "shaking.",
+   "start": 23.13,
+   "end": 23.772,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 23.932,
+   "end": 24.105,
+   "line": 7
+  },
+  {
+   "w": "turned",
+   "start": 24.105,
+   "end": 24.451,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 24.451,
+   "end": 24.625,
+   "line": 7
+  },
+  {
+   "w": "photograph",
+   "start": 24.625,
+   "end": 25.144,
+   "line": 7
+  },
+  {
+   "w": "over.",
+   "start": 25.144,
+   "end": 25.698,
+   "line": 7
+  }
+ ],
+ "title": "The Washing Machine Returned a Photo of Me as a Kid"
+}

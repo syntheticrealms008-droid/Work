@@ -1,0 +1,54 @@
+{
+ "title": "My Boss Was About to Tell Me What the Machine Really Is",
+ "ep": 8,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 82,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "Walt sat on the counter with the card in his lap."
+  },
+  {
+   "id": "L2",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "Forty years ago, my wife June lost her wedding ring in Washer Seven."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "same",
+   "text": "I took that machine apart. Every screw. It was gone."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:ring",
+   "text": "The night after she died, the ring came back."
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "face:walt:sad",
+   "text": "Warm. Dry. Smelling like lavender. That was the first return."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:shock",
+   "text": "Why didn't you tell me?"
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "same",
+   "text": "Because every night since, I've been trying not to be late again."
+  }
+ ]
+}

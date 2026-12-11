@@ -1,0 +1,414 @@
+{
+ "duration": 21.785,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "A click. A hiss. A policeman's voice, much younger.",
+   "start": 0.45,
+   "end": 3.32
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "briggs",
+   "text": "State your name for the tape.",
+   "start": 3.48,
+   "end": 5.242
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "kid",
+   "text": "Noah.",
+   "start": 5.402,
+   "end": 6.039
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "briggs",
+   "text": "Noah, can you tell me what you saw?",
+   "start": 6.199,
+   "end": 8.137
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "kid",
+   "text": "I was sleeping in the booth.",
+   "start": 9.147,
+   "end": 10.538
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "I had never heard my own voice at seven. It sounded so small.",
+   "start": 10.698,
+   "end": 14.334
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "kid",
+   "text": "Mommy said she'd be right back.",
+   "start": 14.494,
+   "end": 16.163
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "The tape hissed. And then it kept going.",
+   "start": 16.323,
+   "end": 18.425
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "start": 0.45,
+   "end": 0.611,
+   "line": 0
+  },
+  {
+   "w": "click.",
+   "start": 0.611,
+   "end": 0.966,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 0.966,
+   "end": 1.127,
+   "line": 0
+  },
+  {
+   "w": "hiss.",
+   "start": 1.127,
+   "end": 1.482,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 1.482,
+   "end": 1.643,
+   "line": 0
+  },
+  {
+   "w": "policeman's",
+   "start": 1.643,
+   "end": 2.288,
+   "line": 0
+  },
+  {
+   "w": "voice,",
+   "start": 2.288,
+   "end": 2.643,
+   "line": 0
+  },
+  {
+   "w": "much",
+   "start": 2.643,
+   "end": 2.804,
+   "line": 0
+  },
+  {
+   "w": "younger.",
+   "start": 2.804,
+   "end": 3.32,
+   "line": 0
+  },
+  {
+   "w": "State",
+   "start": 3.48,
+   "end": 3.725,
+   "line": 1
+  },
+  {
+   "w": "your",
+   "start": 3.725,
+   "end": 3.969,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "start": 3.969,
+   "end": 4.214,
+   "line": 1
+  },
+  {
+   "w": "for",
+   "start": 4.214,
+   "end": 4.459,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 4.459,
+   "end": 4.704,
+   "line": 1
+  },
+  {
+   "w": "tape.",
+   "start": 4.704,
+   "end": 5.242,
+   "line": 1
+  },
+  {
+   "w": "Noah.",
+   "start": 5.402,
+   "end": 6.039,
+   "line": 2
+  },
+  {
+   "w": "Noah,",
+   "start": 6.199,
+   "end": 6.609,
+   "line": 3
+  },
+  {
+   "w": "can",
+   "start": 6.609,
+   "end": 6.796,
+   "line": 3
+  },
+  {
+   "w": "you",
+   "start": 6.796,
+   "end": 6.982,
+   "line": 3
+  },
+  {
+   "w": "tell",
+   "start": 6.982,
+   "end": 7.168,
+   "line": 3
+  },
+  {
+   "w": "me",
+   "start": 7.168,
+   "end": 7.355,
+   "line": 3
+  },
+  {
+   "w": "what",
+   "start": 7.355,
+   "end": 7.541,
+   "line": 3
+  },
+  {
+   "w": "you",
+   "start": 7.541,
+   "end": 7.727,
+   "line": 3
+  },
+  {
+   "w": "saw?",
+   "start": 7.727,
+   "end": 8.137,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 9.147,
+   "end": 9.317,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 9.317,
+   "end": 9.486,
+   "line": 4
+  },
+  {
+   "w": "sleeping",
+   "start": 9.486,
+   "end": 9.826,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "start": 9.826,
+   "end": 9.995,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 9.995,
+   "end": 10.165,
+   "line": 4
+  },
+  {
+   "w": "booth.",
+   "start": 10.165,
+   "end": 10.538,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 10.698,
+   "end": 10.896,
+   "line": 5
+  },
+  {
+   "w": "had",
+   "start": 10.896,
+   "end": 11.093,
+   "line": 5
+  },
+  {
+   "w": "never",
+   "start": 11.093,
+   "end": 11.488,
+   "line": 5
+  },
+  {
+   "w": "heard",
+   "start": 11.488,
+   "end": 11.686,
+   "line": 5
+  },
+  {
+   "w": "my",
+   "start": 11.686,
+   "end": 11.884,
+   "line": 5
+  },
+  {
+   "w": "own",
+   "start": 11.884,
+   "end": 12.081,
+   "line": 5
+  },
+  {
+   "w": "voice",
+   "start": 12.081,
+   "end": 12.279,
+   "line": 5
+  },
+  {
+   "w": "at",
+   "start": 12.279,
+   "end": 12.477,
+   "line": 5
+  },
+  {
+   "w": "seven.",
+   "start": 12.477,
+   "end": 13.109,
+   "line": 5
+  },
+  {
+   "w": "It",
+   "start": 13.109,
+   "end": 13.307,
+   "line": 5
+  },
+  {
+   "w": "sounded",
+   "start": 13.307,
+   "end": 13.702,
+   "line": 5
+  },
+  {
+   "w": "so",
+   "start": 13.702,
+   "end": 13.9,
+   "line": 5
+  },
+  {
+   "w": "small.",
+   "start": 13.9,
+   "end": 14.334,
+   "line": 5
+  },
+  {
+   "w": "Mommy",
+   "start": 14.494,
+   "end": 14.901,
+   "line": 6
+  },
+  {
+   "w": "said",
+   "start": 14.901,
+   "end": 15.105,
+   "line": 6
+  },
+  {
+   "w": "she'd",
+   "start": 15.105,
+   "end": 15.308,
+   "line": 6
+  },
+  {
+   "w": "be",
+   "start": 15.308,
+   "end": 15.512,
+   "line": 6
+  },
+  {
+   "w": "right",
+   "start": 15.512,
+   "end": 15.716,
+   "line": 6
+  },
+  {
+   "w": "back.",
+   "start": 15.716,
+   "end": 16.163,
+   "line": 6
+  },
+  {
+   "w": "The",
+   "start": 16.323,
+   "end": 16.508,
+   "line": 7
+  },
+  {
+   "w": "tape",
+   "start": 16.508,
+   "end": 16.692,
+   "line": 7
+  },
+  {
+   "w": "hissed.",
+   "start": 16.692,
+   "end": 17.282,
+   "line": 7
+  },
+  {
+   "w": "And",
+   "start": 17.282,
+   "end": 17.466,
+   "line": 7
+  },
+  {
+   "w": "then",
+   "start": 17.466,
+   "end": 17.651,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 17.651,
+   "end": 17.835,
+   "line": 7
+  },
+  {
+   "w": "kept",
+   "start": 17.835,
+   "end": 18.019,
+   "line": 7
+  },
+  {
+   "w": "going.",
+   "start": 18.019,
+   "end": 18.425,
+   "line": 7
+  }
+ ],
+ "title": "Seven-Year-Old Noah Was on the Tape"
+}

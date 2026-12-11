@@ -1,0 +1,48 @@
+{
+ "title": "Keep Her or Save Him: Everyone Picked a Side",
+ "ep": 11,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 112,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:booth",
+   "text": "By noon, the whole laundromat knew."
+  },
+  {
+   "id": "L2",
+   "who": "dina",
+   "shot": "face:dina:worried",
+   "text": "Take her place. Bring her home. She's your mother."
+  },
+  {
+   "id": "L3",
+   "who": "tess",
+   "shot": "face:tess:angry",
+   "text": "Don't you dare. You'd give up your whole life."
+  },
+  {
+   "id": "L4",
+   "who": "briggs",
+   "shot": "face:briggs:stern",
+   "text": "There's a case file on my desk. Maybe we find her another way."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:tired",
+   "text": "Everyone loved me enough to tell me what to do."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "The irony wasn't lost on me."
+  }
+ ]
+}

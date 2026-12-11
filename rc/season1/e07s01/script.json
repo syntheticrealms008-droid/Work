@@ -1,0 +1,48 @@
+{
+ "title": "A Deputy's Lost Cassette Tape Came Out of the Washing Machine",
+ "ep": 7,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 71,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:cassette:INTERVIEW:Calder, N.  15 yrs ago",
+   "text": "The machine returned a cassette. Handwritten label. A date fifteen years old."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "obj:tag:Briggs:8 HOURS",
+   "text": "The tag said Briggs."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "Deputy Briggs?"
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "face:walt:worried",
+   "text": "Cal's been guilty for fifteen years. He just never knew about what."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:briggs:tired",
+   "text": "Deputy Cal Briggs worked my mother's case. He lost an interview tape the night she vanished."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:cassette:INTERVIEW:Calder, N.  15 yrs ago",
+   "text": "Now it was in my hands."
+  }
+ ]
+}

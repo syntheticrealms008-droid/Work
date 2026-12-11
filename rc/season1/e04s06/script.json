@@ -1,0 +1,66 @@
+{
+ "title": "The First Thing the Machine Ever Returned",
+ "ep": 4,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 5: The Voicemail",
+ "seed": 46,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:ledger:No. 1  a wedding ring/Owner  June Hadley",
+   "text": "Entry one. A wedding ring. The owner: June."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "June was Walt's wife."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "obj:note:Returned too late.:60",
+   "text": "Under her name, three words in Walt's handwriting. Returned too late."
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "sil:walt",
+   "text": "Close it."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:walt:sad",
+   "text": "He stood in the doorway, a shadow with tired eyes."
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "same",
+   "text": "The first return was the one I didn't make in time."
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "Walt, what happened to June?"
+  },
+  {
+   "id": "L8",
+   "who": "walt",
+   "shot": "face:walt:afraid!",
+   "text": "Ask me something else."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "title:ASK ME/SOMETHING ELSE",
+   "text": "I wasn't ready for the answer anyway."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "title": "Sloane Made His Choice. Then He Left.",
+ "ep": 10,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 105,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "sloane",
+   "shot": "face:sloane:sad",
+   "text": "She wouldn't want this. You're right."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:sloane:sad",
+   "text": "He sat on the floor, a man in a gray suit with nothing left to hold."
+  },
+  {
+   "id": "L3",
+   "who": "sloane",
+   "shot": "same",
+   "text": "I'll withdraw the offer. The building is yours."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "place:exterior",
+   "text": "He walked out into the rain. Not saved. But not lost."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:walt:sad",
+   "text": "Walt came in at 2:31. He took one look at my face."
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "same",
+   "text": "What did it take?"
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "My mother's face."
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "duration": 25.955,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The sheriff's station. Five a.m. Briggs at his desk with cold coffee and a thin file.",
+   "start": 0.45,
+   "end": 5.579
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "briggs",
+   "text": "You shouldn't be here, Noah.",
+   "start": 5.739,
+   "end": 7.279
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "I brought something. A cassette. Fifteen years old.",
+   "start": 7.439,
+   "end": 10.09
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "His hands shook when he saw the label.",
+   "start": 10.25,
+   "end": 12.331
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "briggs",
+   "text": "I lost that tape the night she disappeared. I looked everywhere.",
+   "start": 13.341,
+   "end": 16.754
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "briggs",
+   "text": "There's a page missing from the file too. I never knew where it went.",
+   "start": 16.914,
+   "end": 20.283
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Seven hours. I didn't yet know why.",
+   "start": 20.443,
+   "end": 22.595
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.687,
+   "line": 0
+  },
+  {
+   "w": "sheriff's",
+   "start": 0.687,
+   "end": 1.162,
+   "line": 0
+  },
+  {
+   "w": "station.",
+   "start": 1.162,
+   "end": 1.922,
+   "line": 0
+  },
+  {
+   "w": "Five",
+   "start": 1.922,
+   "end": 2.16,
+   "line": 0
+  },
+  {
+   "w": "a.m.",
+   "start": 2.16,
+   "end": 2.682,
+   "line": 0
+  },
+  {
+   "w": "Briggs",
+   "start": 2.682,
+   "end": 2.92,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "start": 2.92,
+   "end": 3.157,
+   "line": 0
+  },
+  {
+   "w": "his",
+   "start": 3.157,
+   "end": 3.395,
+   "line": 0
+  },
+  {
+   "w": "desk",
+   "start": 3.395,
+   "end": 3.632,
+   "line": 0
+  },
+  {
+   "w": "with",
+   "start": 3.632,
+   "end": 3.87,
+   "line": 0
+  },
+  {
+   "w": "cold",
+   "start": 3.87,
+   "end": 4.107,
+   "line": 0
+  },
+  {
+   "w": "coffee",
+   "start": 4.107,
+   "end": 4.344,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "start": 4.344,
+   "end": 4.582,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 4.582,
+   "end": 4.819,
+   "line": 0
+  },
+  {
+   "w": "thin",
+   "start": 4.819,
+   "end": 5.057,
+   "line": 0
+  },
+  {
+   "w": "file.",
+   "start": 5.057,
+   "end": 5.579,
+   "line": 0
+  },
+  {
+   "w": "You",
+   "start": 5.739,
+   "end": 5.947,
+   "line": 1
+  },
+  {
+   "w": "shouldn't",
+   "start": 5.947,
+   "end": 6.155,
+   "line": 1
+  },
+  {
+   "w": "be",
+   "start": 6.155,
+   "end": 6.364,
+   "line": 1
+  },
+  {
+   "w": "here,",
+   "start": 6.364,
+   "end": 6.821,
+   "line": 1
+  },
+  {
+   "w": "Noah.",
+   "start": 6.821,
+   "end": 7.279,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 7.439,
+   "end": 7.609,
+   "line": 2
+  },
+  {
+   "w": "brought",
+   "start": 7.609,
+   "end": 7.779,
+   "line": 2
+  },
+  {
+   "w": "something.",
+   "start": 7.779,
+   "end": 8.493,
+   "line": 2
+  },
+  {
+   "w": "A",
+   "start": 8.493,
+   "end": 8.662,
+   "line": 2
+  },
+  {
+   "w": "cassette.",
+   "start": 8.662,
+   "end": 9.206,
+   "line": 2
+  },
+  {
+   "w": "Fifteen",
+   "start": 9.206,
+   "end": 9.546,
+   "line": 2
+  },
+  {
+   "w": "years",
+   "start": 9.546,
+   "end": 9.716,
+   "line": 2
+  },
+  {
+   "w": "old.",
+   "start": 9.716,
+   "end": 10.09,
+   "line": 2
+  },
+  {
+   "w": "His",
+   "start": 10.25,
+   "end": 10.454,
+   "line": 3
+  },
+  {
+   "w": "hands",
+   "start": 10.454,
+   "end": 10.658,
+   "line": 3
+  },
+  {
+   "w": "shook",
+   "start": 10.658,
+   "end": 10.862,
+   "line": 3
+  },
+  {
+   "w": "when",
+   "start": 10.862,
+   "end": 11.066,
+   "line": 3
+  },
+  {
+   "w": "he",
+   "start": 11.066,
+   "end": 11.27,
+   "line": 3
+  },
+  {
+   "w": "saw",
+   "start": 11.27,
+   "end": 11.474,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 11.474,
+   "end": 11.678,
+   "line": 3
+  },
+  {
+   "w": "label.",
+   "start": 11.678,
+   "end": 12.331,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 13.341,
+   "end": 13.509,
+   "line": 4
+  },
+  {
+   "w": "lost",
+   "start": 13.509,
+   "end": 13.676,
+   "line": 4
+  },
+  {
+   "w": "that",
+   "start": 13.676,
+   "end": 13.843,
+   "line": 4
+  },
+  {
+   "w": "tape",
+   "start": 13.843,
+   "end": 14.01,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 14.01,
+   "end": 14.178,
+   "line": 4
+  },
+  {
+   "w": "night",
+   "start": 14.178,
+   "end": 14.345,
+   "line": 4
+  },
+  {
+   "w": "she",
+   "start": 14.345,
+   "end": 14.512,
+   "line": 4
+  },
+  {
+   "w": "disappeared.",
+   "start": 14.512,
+   "end": 15.382,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 15.382,
+   "end": 15.55,
+   "line": 4
+  },
+  {
+   "w": "looked",
+   "start": 15.55,
+   "end": 15.884,
+   "line": 4
+  },
+  {
+   "w": "everywhere.",
+   "start": 15.884,
+   "end": 16.754,
+   "line": 4
+  },
+  {
+   "w": "There's",
+   "start": 16.914,
+   "end": 17.262,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 17.262,
+   "end": 17.435,
+   "line": 5
+  },
+  {
+   "w": "page",
+   "start": 17.435,
+   "end": 17.609,
+   "line": 5
+  },
+  {
+   "w": "missing",
+   "start": 17.609,
+   "end": 17.956,
+   "line": 5
+  },
+  {
+   "w": "from",
+   "start": 17.956,
+   "end": 18.13,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 18.13,
+   "end": 18.303,
+   "line": 5
+  },
+  {
+   "w": "file",
+   "start": 18.303,
+   "end": 18.477,
+   "line": 5
+  },
+  {
+   "w": "too.",
+   "start": 18.477,
+   "end": 18.859,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 18.859,
+   "end": 19.033,
+   "line": 5
+  },
+  {
+   "w": "never",
+   "start": 19.033,
+   "end": 19.38,
+   "line": 5
+  },
+  {
+   "w": "knew",
+   "start": 19.38,
+   "end": 19.554,
+   "line": 5
+  },
+  {
+   "w": "where",
+   "start": 19.554,
+   "end": 19.727,
+   "line": 5
+  },
+  {
+   "w": "it",
+   "start": 19.727,
+   "end": 19.901,
+   "line": 5
+  },
+  {
+   "w": "went.",
+   "start": 19.901,
+   "end": 20.283,
+   "line": 5
+  },
+  {
+   "w": "Seven",
+   "start": 20.443,
+   "end": 20.857,
+   "line": 6
+  },
+  {
+   "w": "hours.",
+   "start": 20.857,
+   "end": 21.312,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 21.312,
+   "end": 21.519,
+   "line": 6
+  },
+  {
+   "w": "didn't",
+   "start": 21.519,
+   "end": 21.726,
+   "line": 6
+  },
+  {
+   "w": "yet",
+   "start": 21.726,
+   "end": 21.932,
+   "line": 6
+  },
+  {
+   "w": "know",
+   "start": 21.932,
+   "end": 22.139,
+   "line": 6
+  },
+  {
+   "w": "why.",
+   "start": 22.139,
+   "end": 22.595,
+   "line": 6
+  }
+ ],
+ "title": "He's Been Haunted by This Case for Fifteen Years"
+}

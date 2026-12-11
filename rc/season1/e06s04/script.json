@@ -1,0 +1,54 @@
+{
+ "title": "She Told Me the Real Reason She Won't Go Home",
+ "ep": 6,
+ "part": 4,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 64,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:street",
+   "text": "Predawn. Tess walked beside me, carrying the duffel."
+  },
+  {
+   "id": "L2",
+   "who": "tess",
+   "shot": "face:tess:angry",
+   "text": "Home is a locked door and a man who yells."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "She didn't say more. She didn't have to."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:sad",
+   "text": "You could stay with Dina. Or..."
+  },
+  {
+   "id": "L5",
+   "who": "tess",
+   "shot": "face:tess:angry",
+   "text": "Don't. If you tell me to stay, I'll hate you. Rule three, right?"
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "She knew the rules. Not from Walt. From watching."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Tess:2 HOURS",
+   "text": "Two hours. I'd never wanted to break a rule so badly."
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "duration": 27.847,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The envelope was thin. I could see the shadow of the words.",
+   "start": 0.45,
+   "end": 3.714
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "Walt said never steer. He never said never read.",
+   "start": 3.874,
+   "end": 6.506
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "I held it to the light. One line showed through.",
+   "start": 6.666,
+   "end": 9.197
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "I was wrong about you.",
+   "start": 9.357,
+   "end": 10.878
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "She needed to know that. She needed it more than anything.",
+   "start": 11.888,
+   "end": 14.759
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "walt",
+   "text": "Whatever you're thinking. Don't.",
+   "start": 14.919,
+   "end": 16.547
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "noah",
+   "text": "She's not even going to the funeral.",
+   "start": 16.707,
+   "end": 18.673
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "walt",
+   "text": "That's her choice, not yours. Yours is the doorbell.",
+   "start": 18.833,
+   "end": 21.954
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "n",
+   "text": "Six hours. I picked up the letter and left.",
+   "start": 22.114,
+   "end": 24.487
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.638,
+   "line": 0
+  },
+  {
+   "w": "envelope",
+   "start": 0.638,
+   "end": 1.2,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 1.2,
+   "end": 1.388,
+   "line": 0
+  },
+  {
+   "w": "thin.",
+   "start": 1.388,
+   "end": 1.801,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 1.801,
+   "end": 1.988,
+   "line": 0
+  },
+  {
+   "w": "could",
+   "start": 1.988,
+   "end": 2.176,
+   "line": 0
+  },
+  {
+   "w": "see",
+   "start": 2.176,
+   "end": 2.364,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.364,
+   "end": 2.551,
+   "line": 0
+  },
+  {
+   "w": "shadow",
+   "start": 2.551,
+   "end": 2.926,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 2.926,
+   "end": 3.114,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.114,
+   "end": 3.302,
+   "line": 0
+  },
+  {
+   "w": "words.",
+   "start": 3.302,
+   "end": 3.714,
+   "line": 0
+  },
+  {
+   "w": "Walt",
+   "start": 3.874,
+   "end": 4.057,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 4.057,
+   "end": 4.24,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "start": 4.24,
+   "end": 4.605,
+   "line": 1
+  },
+  {
+   "w": "steer.",
+   "start": 4.605,
+   "end": 5.007,
+   "line": 1
+  },
+  {
+   "w": "He",
+   "start": 5.007,
+   "end": 5.19,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "start": 5.19,
+   "end": 5.556,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 5.556,
+   "end": 5.738,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "start": 5.738,
+   "end": 6.104,
+   "line": 1
+  },
+  {
+   "w": "read.",
+   "start": 6.104,
+   "end": 6.506,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 6.666,
+   "end": 6.842,
+   "line": 2
+  },
+  {
+   "w": "held",
+   "start": 6.842,
+   "end": 7.017,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "start": 7.017,
+   "end": 7.193,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "start": 7.193,
+   "end": 7.369,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 7.369,
+   "end": 7.545,
+   "line": 2
+  },
+  {
+   "w": "light.",
+   "start": 7.545,
+   "end": 7.931,
+   "line": 2
+  },
+  {
+   "w": "One",
+   "start": 7.931,
+   "end": 8.283,
+   "line": 2
+  },
+  {
+   "w": "line",
+   "start": 8.283,
+   "end": 8.459,
+   "line": 2
+  },
+  {
+   "w": "showed",
+   "start": 8.459,
+   "end": 8.81,
+   "line": 2
+  },
+  {
+   "w": "through.",
+   "start": 8.81,
+   "end": 9.197,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 9.357,
+   "end": 9.568,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 9.568,
+   "end": 9.779,
+   "line": 3
+  },
+  {
+   "w": "wrong",
+   "start": 9.779,
+   "end": 9.991,
+   "line": 3
+  },
+  {
+   "w": "about",
+   "start": 9.991,
+   "end": 10.413,
+   "line": 3
+  },
+  {
+   "w": "you.",
+   "start": 10.413,
+   "end": 10.878,
+   "line": 3
+  },
+  {
+   "w": "She",
+   "start": 11.888,
+   "end": 12.053,
+   "line": 4
+  },
+  {
+   "w": "needed",
+   "start": 12.053,
+   "end": 12.383,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 12.383,
+   "end": 12.548,
+   "line": 4
+  },
+  {
+   "w": "know",
+   "start": 12.548,
+   "end": 12.713,
+   "line": 4
+  },
+  {
+   "w": "that.",
+   "start": 12.713,
+   "end": 13.076,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 13.076,
+   "end": 13.241,
+   "line": 4
+  },
+  {
+   "w": "needed",
+   "start": 13.241,
+   "end": 13.571,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "start": 13.571,
+   "end": 13.736,
+   "line": 4
+  },
+  {
+   "w": "more",
+   "start": 13.736,
+   "end": 13.901,
+   "line": 4
+  },
+  {
+   "w": "than",
+   "start": 13.901,
+   "end": 14.066,
+   "line": 4
+  },
+  {
+   "w": "anything.",
+   "start": 14.066,
+   "end": 14.759,
+   "line": 4
+  },
+  {
+   "w": "Whatever",
+   "start": 14.919,
+   "end": 15.439,
+   "line": 5
+  },
+  {
+   "w": "you're",
+   "start": 15.439,
+   "end": 15.612,
+   "line": 5
+  },
+  {
+   "w": "thinking.",
+   "start": 15.612,
+   "end": 16.166,
+   "line": 5
+  },
+  {
+   "w": "Don't.",
+   "start": 16.166,
+   "end": 16.547,
+   "line": 5
+  },
+  {
+   "w": "She's",
+   "start": 16.707,
+   "end": 16.883,
+   "line": 6
+  },
+  {
+   "w": "not",
+   "start": 16.883,
+   "end": 17.058,
+   "line": 6
+  },
+  {
+   "w": "even",
+   "start": 17.058,
+   "end": 17.409,
+   "line": 6
+  },
+  {
+   "w": "going",
+   "start": 17.409,
+   "end": 17.585,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 17.585,
+   "end": 17.76,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 17.76,
+   "end": 17.936,
+   "line": 6
+  },
+  {
+   "w": "funeral.",
+   "start": 17.936,
+   "end": 18.673,
+   "line": 6
+  },
+  {
+   "w": "That's",
+   "start": 18.833,
+   "end": 19.063,
+   "line": 7
+  },
+  {
+   "w": "her",
+   "start": 19.063,
+   "end": 19.292,
+   "line": 7
+  },
+  {
+   "w": "choice,",
+   "start": 19.292,
+   "end": 19.797,
+   "line": 7
+  },
+  {
+   "w": "not",
+   "start": 19.797,
+   "end": 20.026,
+   "line": 7
+  },
+  {
+   "w": "yours.",
+   "start": 20.026,
+   "end": 20.531,
+   "line": 7
+  },
+  {
+   "w": "Yours",
+   "start": 20.531,
+   "end": 20.761,
+   "line": 7
+  },
+  {
+   "w": "is",
+   "start": 20.761,
+   "end": 20.99,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 20.99,
+   "end": 21.22,
+   "line": 7
+  },
+  {
+   "w": "doorbell.",
+   "start": 21.22,
+   "end": 21.954,
+   "line": 7
+  },
+  {
+   "w": "Six",
+   "start": 22.114,
+   "end": 22.291,
+   "line": 8
+  },
+  {
+   "w": "hours.",
+   "start": 22.291,
+   "end": 22.681,
+   "line": 8
+  },
+  {
+   "w": "I",
+   "start": 22.681,
+   "end": 22.858,
+   "line": 8
+  },
+  {
+   "w": "picked",
+   "start": 22.858,
+   "end": 23.212,
+   "line": 8
+  },
+  {
+   "w": "up",
+   "start": 23.212,
+   "end": 23.389,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 23.389,
+   "end": 23.566,
+   "line": 8
+  },
+  {
+   "w": "letter",
+   "start": 23.566,
+   "end": 23.92,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "start": 23.92,
+   "end": 24.097,
+   "line": 8
+  },
+  {
+   "w": "left.",
+   "start": 24.097,
+   "end": 24.487,
+   "line": 8
+  }
+ ],
+ "title": "The One Thing the Washing Machine Won't Let Me Do"
+}

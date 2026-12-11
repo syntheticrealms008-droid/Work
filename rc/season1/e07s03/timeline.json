@@ -1,0 +1,436 @@
+{
+ "duration": 23.046,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Briggs had a meeting at ten. The DA. If he asked, they'd reopen the case.",
+   "start": 0.45,
+   "end": 4.416
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "briggs",
+   "text": "Or I can retire next month and never think about her again.",
+   "start": 4.576,
+   "end": 7.732
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "You've thought about her every day.",
+   "start": 7.892,
+   "end": 9.797
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "briggs",
+   "text": "Every day.",
+   "start": 9.957,
+   "end": 10.842
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "n",
+   "text": "He wasn't a villain. He was a man who'd failed a seven-year-old boy.",
+   "start": 11.002,
+   "end": 14.651
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "briggs",
+   "text": "Listen to the tape with me.",
+   "start": 14.811,
+   "end": 16.419
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "I didn't want to. I pressed play anyway.",
+   "start": 17.429,
+   "end": 19.686
+  }
+ ],
+ "words": [
+  {
+   "w": "Briggs",
+   "start": 0.45,
+   "end": 0.624,
+   "line": 0
+  },
+  {
+   "w": "had",
+   "start": 0.624,
+   "end": 0.798,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 0.798,
+   "end": 0.972,
+   "line": 0
+  },
+  {
+   "w": "meeting",
+   "start": 0.972,
+   "end": 1.32,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "start": 1.32,
+   "end": 1.494,
+   "line": 0
+  },
+  {
+   "w": "ten.",
+   "start": 1.494,
+   "end": 1.876,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 1.876,
+   "end": 2.05,
+   "line": 0
+  },
+  {
+   "w": "DA.",
+   "start": 2.05,
+   "end": 2.433,
+   "line": 0
+  },
+  {
+   "w": "If",
+   "start": 2.433,
+   "end": 2.607,
+   "line": 0
+  },
+  {
+   "w": "he",
+   "start": 2.607,
+   "end": 2.781,
+   "line": 0
+  },
+  {
+   "w": "asked,",
+   "start": 2.781,
+   "end": 3.337,
+   "line": 0
+  },
+  {
+   "w": "they'd",
+   "start": 3.337,
+   "end": 3.511,
+   "line": 0
+  },
+  {
+   "w": "reopen",
+   "start": 3.511,
+   "end": 3.859,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.859,
+   "end": 4.033,
+   "line": 0
+  },
+  {
+   "w": "case.",
+   "start": 4.033,
+   "end": 4.416,
+   "line": 0
+  },
+  {
+   "w": "Or",
+   "start": 4.576,
+   "end": 4.759,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 4.759,
+   "end": 4.943,
+   "line": 1
+  },
+  {
+   "w": "can",
+   "start": 4.943,
+   "end": 5.126,
+   "line": 1
+  },
+  {
+   "w": "retire",
+   "start": 5.126,
+   "end": 5.493,
+   "line": 1
+  },
+  {
+   "w": "next",
+   "start": 5.493,
+   "end": 5.677,
+   "line": 1
+  },
+  {
+   "w": "month",
+   "start": 5.677,
+   "end": 5.86,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 5.86,
+   "end": 6.044,
+   "line": 1
+  },
+  {
+   "w": "never",
+   "start": 6.044,
+   "end": 6.411,
+   "line": 1
+  },
+  {
+   "w": "think",
+   "start": 6.411,
+   "end": 6.594,
+   "line": 1
+  },
+  {
+   "w": "about",
+   "start": 6.594,
+   "end": 6.961,
+   "line": 1
+  },
+  {
+   "w": "her",
+   "start": 6.961,
+   "end": 7.145,
+   "line": 1
+  },
+  {
+   "w": "again.",
+   "start": 7.145,
+   "end": 7.732,
+   "line": 1
+  },
+  {
+   "w": "You've",
+   "start": 7.892,
+   "end": 8.079,
+   "line": 2
+  },
+  {
+   "w": "thought",
+   "start": 8.079,
+   "end": 8.265,
+   "line": 2
+  },
+  {
+   "w": "about",
+   "start": 8.265,
+   "end": 8.639,
+   "line": 2
+  },
+  {
+   "w": "her",
+   "start": 8.639,
+   "end": 8.826,
+   "line": 2
+  },
+  {
+   "w": "every",
+   "start": 8.826,
+   "end": 9.386,
+   "line": 2
+  },
+  {
+   "w": "day.",
+   "start": 9.386,
+   "end": 9.797,
+   "line": 2
+  },
+  {
+   "w": "Every",
+   "start": 9.957,
+   "end": 10.467,
+   "line": 3
+  },
+  {
+   "w": "day.",
+   "start": 10.467,
+   "end": 10.842,
+   "line": 3
+  },
+  {
+   "w": "He",
+   "start": 11.002,
+   "end": 11.181,
+   "line": 4
+  },
+  {
+   "w": "wasn't",
+   "start": 11.181,
+   "end": 11.36,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 11.36,
+   "end": 11.539,
+   "line": 4
+  },
+  {
+   "w": "villain.",
+   "start": 11.539,
+   "end": 12.111,
+   "line": 4
+  },
+  {
+   "w": "He",
+   "start": 12.111,
+   "end": 12.29,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 12.29,
+   "end": 12.469,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 12.469,
+   "end": 12.648,
+   "line": 4
+  },
+  {
+   "w": "man",
+   "start": 12.648,
+   "end": 12.827,
+   "line": 4
+  },
+  {
+   "w": "who'd",
+   "start": 12.827,
+   "end": 13.006,
+   "line": 4
+  },
+  {
+   "w": "failed",
+   "start": 13.006,
+   "end": 13.363,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 13.363,
+   "end": 13.542,
+   "line": 4
+  },
+  {
+   "w": "seven-year-old",
+   "start": 13.542,
+   "end": 14.258,
+   "line": 4
+  },
+  {
+   "w": "boy.",
+   "start": 14.258,
+   "end": 14.651,
+   "line": 4
+  },
+  {
+   "w": "Listen",
+   "start": 14.811,
+   "end": 15.203,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "start": 15.203,
+   "end": 15.399,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 15.399,
+   "end": 15.595,
+   "line": 5
+  },
+  {
+   "w": "tape",
+   "start": 15.595,
+   "end": 15.791,
+   "line": 5
+  },
+  {
+   "w": "with",
+   "start": 15.791,
+   "end": 15.987,
+   "line": 5
+  },
+  {
+   "w": "me.",
+   "start": 15.987,
+   "end": 16.419,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 17.429,
+   "end": 17.597,
+   "line": 6
+  },
+  {
+   "w": "didn't",
+   "start": 17.597,
+   "end": 17.766,
+   "line": 6
+  },
+  {
+   "w": "want",
+   "start": 17.766,
+   "end": 17.934,
+   "line": 6
+  },
+  {
+   "w": "to.",
+   "start": 17.934,
+   "end": 18.305,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 18.305,
+   "end": 18.473,
+   "line": 6
+  },
+  {
+   "w": "pressed",
+   "start": 18.473,
+   "end": 18.81,
+   "line": 6
+  },
+  {
+   "w": "play",
+   "start": 18.81,
+   "end": 18.978,
+   "line": 6
+  },
+  {
+   "w": "anyway.",
+   "start": 18.978,
+   "end": 19.686,
+   "line": 6
+  }
+ ],
+ "title": "He Had Seven Hours to Reopen My Mother's Case"
+}

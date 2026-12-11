@@ -1,0 +1,60 @@
+{
+ "title": "The Washing Machine Isn't a Machine",
+ "ep": 8,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 83,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "walt",
+   "shot": "face:walt:stern",
+   "text": "It's a door, kid. Between the world and the place lost things go."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "drum:dim",
+   "text": "The drum was dark. For once, it looked like exactly what it was."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "same",
+   "text": "Things slip out of the world. People too. The door gives some of them back."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "People?"
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "face:walt:stern",
+   "text": "If someone stays at the door, they can decide which side things go to. A keeper."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:worried",
+   "text": "I thought of every name in the ledger."
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "Who was the keeper before me?"
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "title:THE/KEEPER",
+   "text": "Walt didn't answer."
+  }
+ ]
+}

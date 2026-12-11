@@ -1,0 +1,66 @@
+{
+ "title": "Dad's Last Chance Before a Three-Month Road Trip",
+ "ep": 3,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 33,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:cab",
+   "text": "Marcus Bell sat in his rig with the engine off, staring at a photograph taped to the dash."
+  },
+  {
+   "id": "L2",
+   "who": "marcus",
+   "shot": "face:marcus:tired",
+   "text": "You're the kid from the laundromat. What do you want?"
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:neutral",
+   "text": "This is yours."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:drawing:Daddy and Me",
+   "text": "I handed him the drawing."
+  },
+  {
+   "id": "L5",
+   "who": "marcus",
+   "shot": "face:marcus:shock",
+   "text": "Josie drew this? When?"
+  },
+  {
+   "id": "L6",
+   "who": "marcus",
+   "shot": "same",
+   "text": "She never gave it to me."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:marcus:sad",
+   "text": "He ran his thumb across the crayon. Slowly. Like it could smudge."
+  },
+  {
+   "id": "L8",
+   "who": "marcus",
+   "shot": "same",
+   "text": "I've missed so many birthdays."
+  },
+  {
+   "id": "L9",
+   "who": "n",
+   "shot": "obj:tag:Marcus:3 HOURS",
+   "text": "Three hours until the road."
+  }
+ ]
+}

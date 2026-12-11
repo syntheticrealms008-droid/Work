@@ -1,0 +1,382 @@
+{
+ "duration": 22.097,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Dina's thumb hovered over the screen for a full minute.",
+   "start": 0.45,
+   "end": 3.241
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "dina",
+   "text": "I haven't heard his voice in a year.",
+   "start": 3.401,
+   "end": 5.842
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "She pressed play.",
+   "start": 6.002,
+   "end": 7.183
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "rafael",
+   "text": "Hey, it's me. I'm running late. Save me a plate, okay?",
+   "start": 7.343,
+   "end": 10.518
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "rafael",
+   "text": "I love you, Dina. Always did. Always will.",
+   "start": 10.678,
+   "end": 13.658
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "She smiled and cried at the same time.",
+   "start": 14.668,
+   "end": 16.926
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Then he started to hum.",
+   "start": 17.086,
+   "end": 18.737
+  }
+ ],
+ "words": [
+  {
+   "w": "Dina's",
+   "start": 0.45,
+   "end": 0.795,
+   "line": 0
+  },
+  {
+   "w": "thumb",
+   "start": 0.795,
+   "end": 0.967,
+   "line": 0
+  },
+  {
+   "w": "hovered",
+   "start": 0.967,
+   "end": 1.484,
+   "line": 0
+  },
+  {
+   "w": "over",
+   "start": 1.484,
+   "end": 1.828,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.828,
+   "end": 2.001,
+   "line": 0
+  },
+  {
+   "w": "screen",
+   "start": 2.001,
+   "end": 2.173,
+   "line": 0
+  },
+  {
+   "w": "for",
+   "start": 2.173,
+   "end": 2.345,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 2.345,
+   "end": 2.518,
+   "line": 0
+  },
+  {
+   "w": "full",
+   "start": 2.518,
+   "end": 2.69,
+   "line": 0
+  },
+  {
+   "w": "minute.",
+   "start": 2.69,
+   "end": 3.241,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 3.401,
+   "end": 3.641,
+   "line": 1
+  },
+  {
+   "w": "haven't",
+   "start": 3.641,
+   "end": 4.119,
+   "line": 1
+  },
+  {
+   "w": "heard",
+   "start": 4.119,
+   "end": 4.359,
+   "line": 1
+  },
+  {
+   "w": "his",
+   "start": 4.359,
+   "end": 4.598,
+   "line": 1
+  },
+  {
+   "w": "voice",
+   "start": 4.598,
+   "end": 4.837,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 4.837,
+   "end": 5.077,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 5.077,
+   "end": 5.316,
+   "line": 1
+  },
+  {
+   "w": "year.",
+   "start": 5.316,
+   "end": 5.842,
+   "line": 1
+  },
+  {
+   "w": "She",
+   "start": 6.002,
+   "end": 6.229,
+   "line": 2
+  },
+  {
+   "w": "pressed",
+   "start": 6.229,
+   "end": 6.683,
+   "line": 2
+  },
+  {
+   "w": "play.",
+   "start": 6.683,
+   "end": 7.183,
+   "line": 2
+  },
+  {
+   "w": "Hey,",
+   "start": 7.343,
+   "end": 7.711,
+   "line": 3
+  },
+  {
+   "w": "it's",
+   "start": 7.711,
+   "end": 7.878,
+   "line": 3
+  },
+  {
+   "w": "me.",
+   "start": 7.878,
+   "end": 8.245,
+   "line": 3
+  },
+  {
+   "w": "I'm",
+   "start": 8.245,
+   "end": 8.412,
+   "line": 3
+  },
+  {
+   "w": "running",
+   "start": 8.412,
+   "end": 8.747,
+   "line": 3
+  },
+  {
+   "w": "late.",
+   "start": 8.747,
+   "end": 9.114,
+   "line": 3
+  },
+  {
+   "w": "Save",
+   "start": 9.114,
+   "end": 9.281,
+   "line": 3
+  },
+  {
+   "w": "me",
+   "start": 9.281,
+   "end": 9.448,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 9.448,
+   "end": 9.616,
+   "line": 3
+  },
+  {
+   "w": "plate,",
+   "start": 9.616,
+   "end": 9.983,
+   "line": 3
+  },
+  {
+   "w": "okay?",
+   "start": 9.983,
+   "end": 10.518,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 10.678,
+   "end": 10.867,
+   "line": 4
+  },
+  {
+   "w": "love",
+   "start": 10.867,
+   "end": 11.055,
+   "line": 4
+  },
+  {
+   "w": "you,",
+   "start": 11.055,
+   "end": 11.47,
+   "line": 4
+  },
+  {
+   "w": "Dina.",
+   "start": 11.47,
+   "end": 12.074,
+   "line": 4
+  },
+  {
+   "w": "Always",
+   "start": 12.074,
+   "end": 12.451,
+   "line": 4
+  },
+  {
+   "w": "did.",
+   "start": 12.451,
+   "end": 12.866,
+   "line": 4
+  },
+  {
+   "w": "Always",
+   "start": 12.866,
+   "end": 13.243,
+   "line": 4
+  },
+  {
+   "w": "will.",
+   "start": 13.243,
+   "end": 13.658,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 14.668,
+   "end": 14.89,
+   "line": 5
+  },
+  {
+   "w": "smiled",
+   "start": 14.89,
+   "end": 15.332,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "start": 15.332,
+   "end": 15.554,
+   "line": 5
+  },
+  {
+   "w": "cried",
+   "start": 15.554,
+   "end": 15.775,
+   "line": 5
+  },
+  {
+   "w": "at",
+   "start": 15.775,
+   "end": 15.996,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 15.996,
+   "end": 16.218,
+   "line": 5
+  },
+  {
+   "w": "same",
+   "start": 16.218,
+   "end": 16.439,
+   "line": 5
+  },
+  {
+   "w": "time.",
+   "start": 16.439,
+   "end": 16.926,
+   "line": 5
+  },
+  {
+   "w": "Then",
+   "start": 17.086,
+   "end": 17.315,
+   "line": 6
+  },
+  {
+   "w": "he",
+   "start": 17.315,
+   "end": 17.544,
+   "line": 6
+  },
+  {
+   "w": "started",
+   "start": 17.544,
+   "end": 18.003,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 18.003,
+   "end": 18.232,
+   "line": 6
+  },
+  {
+   "w": "hum.",
+   "start": 18.232,
+   "end": 18.737,
+   "line": 6
+  }
+ ],
+ "title": "She Pressed Play. Her Husband's Voice Was Still There."
+}

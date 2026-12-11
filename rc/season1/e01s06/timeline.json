@@ -1,0 +1,432 @@
+{
+ "duration": 24.989,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The next night, I was early. 2:16 a.m.",
+   "start": 0.45,
+   "end": 3.204
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "Washer Seven was silent. Walt stood beside me with his arms crossed.",
+   "start": 3.364,
+   "end": 7.374
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "n",
+   "text": "Then the drum began to glow. A full minute early.",
+   "start": 7.534,
+   "end": 10.467
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "walt",
+   "text": "In forty years, it has never done that.",
+   "start": 10.627,
+   "end": 12.913
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "noah",
+   "text": "What's changing?",
+   "start": 13.923,
+   "end": 15.166
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "walt",
+   "text": "Something. Someone. Get ready, kid.",
+   "start": 15.326,
+   "end": 17.133
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "Inside the drum, a sealed letter.",
+   "start": 17.293,
+   "end": 19.313
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "And a tag. A new name. A new clock.",
+   "start": 19.473,
+   "end": 21.629
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.639,
+   "line": 0
+  },
+  {
+   "w": "next",
+   "start": 0.639,
+   "end": 0.827,
+   "line": 0
+  },
+  {
+   "w": "night,",
+   "start": 0.827,
+   "end": 1.242,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 1.242,
+   "end": 1.431,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 1.431,
+   "end": 1.62,
+   "line": 0
+  },
+  {
+   "w": "early.",
+   "start": 1.62,
+   "end": 2.223,
+   "line": 0
+  },
+  {
+   "w": "2:16",
+   "start": 2.223,
+   "end": 2.789,
+   "line": 0
+  },
+  {
+   "w": "a.m.",
+   "start": 2.789,
+   "end": 3.204,
+   "line": 0
+  },
+  {
+   "w": "Washer",
+   "start": 3.364,
+   "end": 3.777,
+   "line": 1
+  },
+  {
+   "w": "Seven",
+   "start": 3.777,
+   "end": 4.191,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 4.191,
+   "end": 4.397,
+   "line": 1
+  },
+  {
+   "w": "silent.",
+   "start": 4.397,
+   "end": 5.059,
+   "line": 1
+  },
+  {
+   "w": "Walt",
+   "start": 5.059,
+   "end": 5.265,
+   "line": 1
+  },
+  {
+   "w": "stood",
+   "start": 5.265,
+   "end": 5.472,
+   "line": 1
+  },
+  {
+   "w": "beside",
+   "start": 5.472,
+   "end": 5.885,
+   "line": 1
+  },
+  {
+   "w": "me",
+   "start": 5.885,
+   "end": 6.092,
+   "line": 1
+  },
+  {
+   "w": "with",
+   "start": 6.092,
+   "end": 6.299,
+   "line": 1
+  },
+  {
+   "w": "his",
+   "start": 6.299,
+   "end": 6.506,
+   "line": 1
+  },
+  {
+   "w": "arms",
+   "start": 6.506,
+   "end": 6.712,
+   "line": 1
+  },
+  {
+   "w": "crossed.",
+   "start": 6.712,
+   "end": 7.374,
+   "line": 1
+  },
+  {
+   "w": "Then",
+   "start": 7.534,
+   "end": 7.724,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 7.724,
+   "end": 7.914,
+   "line": 2
+  },
+  {
+   "w": "drum",
+   "start": 7.914,
+   "end": 8.105,
+   "line": 2
+  },
+  {
+   "w": "began",
+   "start": 8.105,
+   "end": 8.486,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "start": 8.486,
+   "end": 8.676,
+   "line": 2
+  },
+  {
+   "w": "glow.",
+   "start": 8.676,
+   "end": 9.095,
+   "line": 2
+  },
+  {
+   "w": "A",
+   "start": 9.095,
+   "end": 9.286,
+   "line": 2
+  },
+  {
+   "w": "full",
+   "start": 9.286,
+   "end": 9.476,
+   "line": 2
+  },
+  {
+   "w": "minute",
+   "start": 9.476,
+   "end": 9.857,
+   "line": 2
+  },
+  {
+   "w": "early.",
+   "start": 9.857,
+   "end": 10.467,
+   "line": 2
+  },
+  {
+   "w": "In",
+   "start": 10.627,
+   "end": 10.811,
+   "line": 3
+  },
+  {
+   "w": "forty",
+   "start": 10.811,
+   "end": 11.18,
+   "line": 3
+  },
+  {
+   "w": "years,",
+   "start": 11.18,
+   "end": 11.586,
+   "line": 3
+  },
+  {
+   "w": "it",
+   "start": 11.586,
+   "end": 11.77,
+   "line": 3
+  },
+  {
+   "w": "has",
+   "start": 11.77,
+   "end": 11.955,
+   "line": 3
+  },
+  {
+   "w": "never",
+   "start": 11.955,
+   "end": 12.323,
+   "line": 3
+  },
+  {
+   "w": "done",
+   "start": 12.323,
+   "end": 12.508,
+   "line": 3
+  },
+  {
+   "w": "that.",
+   "start": 12.508,
+   "end": 12.913,
+   "line": 3
+  },
+  {
+   "w": "What's",
+   "start": 13.923,
+   "end": 14.219,
+   "line": 4
+  },
+  {
+   "w": "changing?",
+   "start": 14.219,
+   "end": 15.166,
+   "line": 4
+  },
+  {
+   "w": "Something.",
+   "start": 15.326,
+   "end": 15.876,
+   "line": 5
+  },
+  {
+   "w": "Someone.",
+   "start": 15.876,
+   "end": 16.295,
+   "line": 5
+  },
+  {
+   "w": "Get",
+   "start": 16.295,
+   "end": 16.426,
+   "line": 5
+  },
+  {
+   "w": "ready,",
+   "start": 16.426,
+   "end": 16.845,
+   "line": 5
+  },
+  {
+   "w": "kid.",
+   "start": 16.845,
+   "end": 17.133,
+   "line": 5
+  },
+  {
+   "w": "Inside",
+   "start": 17.293,
+   "end": 17.647,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 17.647,
+   "end": 17.824,
+   "line": 6
+  },
+  {
+   "w": "drum,",
+   "start": 17.824,
+   "end": 18.214,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "start": 18.214,
+   "end": 18.392,
+   "line": 6
+  },
+  {
+   "w": "sealed",
+   "start": 18.392,
+   "end": 18.746,
+   "line": 6
+  },
+  {
+   "w": "letter.",
+   "start": 18.746,
+   "end": 19.313,
+   "line": 6
+  },
+  {
+   "w": "And",
+   "start": 19.473,
+   "end": 19.644,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "start": 19.644,
+   "end": 19.815,
+   "line": 7
+  },
+  {
+   "w": "tag.",
+   "start": 19.815,
+   "end": 20.192,
+   "line": 7
+  },
+  {
+   "w": "A",
+   "start": 20.192,
+   "end": 20.363,
+   "line": 7
+  },
+  {
+   "w": "new",
+   "start": 20.363,
+   "end": 20.534,
+   "line": 7
+  },
+  {
+   "w": "name.",
+   "start": 20.534,
+   "end": 20.91,
+   "line": 7
+  },
+  {
+   "w": "A",
+   "start": 20.91,
+   "end": 21.081,
+   "line": 7
+  },
+  {
+   "w": "new",
+   "start": 21.081,
+   "end": 21.252,
+   "line": 7
+  },
+  {
+   "w": "clock.",
+   "start": 21.252,
+   "end": 21.629,
+   "line": 7
+  }
+ ],
+ "title": "The Washing Machine Turned On a Minute Early"
+}

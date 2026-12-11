@@ -1,0 +1,438 @@
+{
+ "duration": 23.534,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "I didn't tell Walt about the back of the tag.",
+   "start": 0.45,
+   "end": 2.831
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "walt",
+   "text": "Three rules, kid. One thing a night. The tag is the clock.",
+   "start": 2.991,
+   "end": 6.567
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "walt",
+   "text": "And rule three: you return it. You never steer.",
+   "start": 6.727,
+   "end": 9.338
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "And if I do?",
+   "start": 9.498,
+   "end": 10.821
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "walt",
+   "text": "Then it takes something from you.",
+   "start": 10.981,
+   "end": 12.588
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "noah",
+   "text": "Takes what?",
+   "start": 13.598,
+   "end": 14.536
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "walt",
+   "text": "Go find Daniel. Four hours and forty minutes.",
+   "start": 14.696,
+   "end": 17.694
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "I looked at the ink again. It was still wet.",
+   "start": 17.854,
+   "end": 20.174
+  }
+ ],
+ "words": [
+  {
+   "w": "I",
+   "start": 0.45,
+   "end": 0.645,
+   "line": 0
+  },
+  {
+   "w": "didn't",
+   "start": 0.645,
+   "end": 0.84,
+   "line": 0
+  },
+  {
+   "w": "tell",
+   "start": 0.84,
+   "end": 1.036,
+   "line": 0
+  },
+  {
+   "w": "Walt",
+   "start": 1.036,
+   "end": 1.231,
+   "line": 0
+  },
+  {
+   "w": "about",
+   "start": 1.231,
+   "end": 1.621,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.621,
+   "end": 1.816,
+   "line": 0
+  },
+  {
+   "w": "back",
+   "start": 1.816,
+   "end": 2.011,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 2.011,
+   "end": 2.207,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.207,
+   "end": 2.402,
+   "line": 0
+  },
+  {
+   "w": "tag.",
+   "start": 2.402,
+   "end": 2.831,
+   "line": 0
+  },
+  {
+   "w": "Three",
+   "start": 2.991,
+   "end": 3.181,
+   "line": 1
+  },
+  {
+   "w": "rules,",
+   "start": 3.181,
+   "end": 3.79,
+   "line": 1
+  },
+  {
+   "w": "kid.",
+   "start": 3.79,
+   "end": 4.208,
+   "line": 1
+  },
+  {
+   "w": "One",
+   "start": 4.208,
+   "end": 4.589,
+   "line": 1
+  },
+  {
+   "w": "thing",
+   "start": 4.589,
+   "end": 4.779,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 4.779,
+   "end": 4.969,
+   "line": 1
+  },
+  {
+   "w": "night.",
+   "start": 4.969,
+   "end": 5.388,
+   "line": 1
+  },
+  {
+   "w": "The",
+   "start": 5.388,
+   "end": 5.578,
+   "line": 1
+  },
+  {
+   "w": "tag",
+   "start": 5.578,
+   "end": 5.768,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "start": 5.768,
+   "end": 5.958,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 5.958,
+   "end": 6.148,
+   "line": 1
+  },
+  {
+   "w": "clock.",
+   "start": 6.148,
+   "end": 6.567,
+   "line": 1
+  },
+  {
+   "w": "And",
+   "start": 6.727,
+   "end": 6.922,
+   "line": 2
+  },
+  {
+   "w": "rule",
+   "start": 6.922,
+   "end": 7.117,
+   "line": 2
+  },
+  {
+   "w": "three:",
+   "start": 7.117,
+   "end": 7.311,
+   "line": 2
+  },
+  {
+   "w": "you",
+   "start": 7.311,
+   "end": 7.506,
+   "line": 2
+  },
+  {
+   "w": "return",
+   "start": 7.506,
+   "end": 7.896,
+   "line": 2
+  },
+  {
+   "w": "it.",
+   "start": 7.896,
+   "end": 8.325,
+   "line": 2
+  },
+  {
+   "w": "You",
+   "start": 8.325,
+   "end": 8.52,
+   "line": 2
+  },
+  {
+   "w": "never",
+   "start": 8.52,
+   "end": 8.909,
+   "line": 2
+  },
+  {
+   "w": "steer.",
+   "start": 8.909,
+   "end": 9.338,
+   "line": 2
+  },
+  {
+   "w": "And",
+   "start": 9.498,
+   "end": 9.752,
+   "line": 3
+  },
+  {
+   "w": "if",
+   "start": 9.752,
+   "end": 10.007,
+   "line": 3
+  },
+  {
+   "w": "I",
+   "start": 10.007,
+   "end": 10.261,
+   "line": 3
+  },
+  {
+   "w": "do?",
+   "start": 10.261,
+   "end": 10.821,
+   "line": 3
+  },
+  {
+   "w": "Then",
+   "start": 10.981,
+   "end": 11.139,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "start": 11.139,
+   "end": 11.296,
+   "line": 4
+  },
+  {
+   "w": "takes",
+   "start": 11.296,
+   "end": 11.611,
+   "line": 4
+  },
+  {
+   "w": "something",
+   "start": 11.611,
+   "end": 12.084,
+   "line": 4
+  },
+  {
+   "w": "from",
+   "start": 12.084,
+   "end": 12.241,
+   "line": 4
+  },
+  {
+   "w": "you.",
+   "start": 12.241,
+   "end": 12.588,
+   "line": 4
+  },
+  {
+   "w": "Takes",
+   "start": 13.598,
+   "end": 14.045,
+   "line": 5
+  },
+  {
+   "w": "what?",
+   "start": 14.045,
+   "end": 14.536,
+   "line": 5
+  },
+  {
+   "w": "Go",
+   "start": 14.696,
+   "end": 14.904,
+   "line": 6
+  },
+  {
+   "w": "find",
+   "start": 14.904,
+   "end": 15.112,
+   "line": 6
+  },
+  {
+   "w": "Daniel.",
+   "start": 15.112,
+   "end": 15.779,
+   "line": 6
+  },
+  {
+   "w": "Four",
+   "start": 15.779,
+   "end": 15.987,
+   "line": 6
+  },
+  {
+   "w": "hours",
+   "start": 15.987,
+   "end": 16.195,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "start": 16.195,
+   "end": 16.403,
+   "line": 6
+  },
+  {
+   "w": "forty",
+   "start": 16.403,
+   "end": 16.82,
+   "line": 6
+  },
+  {
+   "w": "minutes.",
+   "start": 16.82,
+   "end": 17.694,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 17.854,
+   "end": 18.015,
+   "line": 7
+  },
+  {
+   "w": "looked",
+   "start": 18.015,
+   "end": 18.338,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "start": 18.338,
+   "end": 18.499,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 18.499,
+   "end": 18.66,
+   "line": 7
+  },
+  {
+   "w": "ink",
+   "start": 18.66,
+   "end": 18.821,
+   "line": 7
+  },
+  {
+   "w": "again.",
+   "start": 18.821,
+   "end": 19.336,
+   "line": 7
+  },
+  {
+   "w": "It",
+   "start": 19.336,
+   "end": 19.497,
+   "line": 7
+  },
+  {
+   "w": "was",
+   "start": 19.497,
+   "end": 19.658,
+   "line": 7
+  },
+  {
+   "w": "still",
+   "start": 19.658,
+   "end": 19.819,
+   "line": 7
+  },
+  {
+   "w": "wet.",
+   "start": 19.819,
+   "end": 20.174,
+   "line": 7
+  }
+ ],
+ "title": "The One Rule You Can't Break (Rule 3 Costs You)"
+}

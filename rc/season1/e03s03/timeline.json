@@ -1,0 +1,488 @@
+{
+ "duration": 26.955,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Marcus Bell sat in his rig with the engine off, staring at a photograph taped to the dash.",
+   "start": 0.45,
+   "end": 5.419
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "marcus",
+   "text": "You're the kid from the laundromat. What do you want?",
+   "start": 5.579,
+   "end": 8.351
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "noah",
+   "text": "This is yours.",
+   "start": 8.511,
+   "end": 9.828
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "I handed him the drawing.",
+   "start": 9.988,
+   "end": 11.714
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "marcus",
+   "text": "Josie drew this? When?",
+   "start": 12.724,
+   "end": 14.263
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "marcus",
+   "text": "She never gave it to me.",
+   "start": 14.423,
+   "end": 15.844
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "He ran his thumb across the crayon. Slowly. Like it could smudge.",
+   "start": 16.004,
+   "end": 19.74
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "marcus",
+   "text": "I've missed so many birthdays.",
+   "start": 19.9,
+   "end": 21.525
+  },
+  {
+   "i": 8,
+   "id": "L9",
+   "who": "n",
+   "text": "Three hours until the road.",
+   "start": 21.685,
+   "end": 23.595
+  }
+ ],
+ "words": [
+  {
+   "w": "Marcus",
+   "start": 0.45,
+   "end": 0.826,
+   "line": 0
+  },
+  {
+   "w": "Bell",
+   "start": 0.826,
+   "end": 1.015,
+   "line": 0
+  },
+  {
+   "w": "sat",
+   "start": 1.015,
+   "end": 1.203,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 1.203,
+   "end": 1.391,
+   "line": 0
+  },
+  {
+   "w": "his",
+   "start": 1.391,
+   "end": 1.579,
+   "line": 0
+  },
+  {
+   "w": "rig",
+   "start": 1.579,
+   "end": 1.768,
+   "line": 0
+  },
+  {
+   "w": "with",
+   "start": 1.768,
+   "end": 1.956,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.956,
+   "end": 2.144,
+   "line": 0
+  },
+  {
+   "w": "engine",
+   "start": 2.144,
+   "end": 2.521,
+   "line": 0
+  },
+  {
+   "w": "off,",
+   "start": 2.521,
+   "end": 2.935,
+   "line": 0
+  },
+  {
+   "w": "staring",
+   "start": 2.935,
+   "end": 3.311,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "start": 3.311,
+   "end": 3.499,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 3.499,
+   "end": 3.688,
+   "line": 0
+  },
+  {
+   "w": "photograph",
+   "start": 3.688,
+   "end": 4.252,
+   "line": 0
+  },
+  {
+   "w": "taped",
+   "start": 4.252,
+   "end": 4.629,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "start": 4.629,
+   "end": 4.817,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 4.817,
+   "end": 5.005,
+   "line": 0
+  },
+  {
+   "w": "dash.",
+   "start": 5.005,
+   "end": 5.419,
+   "line": 0
+  },
+  {
+   "w": "You're",
+   "start": 5.579,
+   "end": 5.772,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 5.772,
+   "end": 5.964,
+   "line": 1
+  },
+  {
+   "w": "kid",
+   "start": 5.964,
+   "end": 6.157,
+   "line": 1
+  },
+  {
+   "w": "from",
+   "start": 6.157,
+   "end": 6.349,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 6.349,
+   "end": 6.542,
+   "line": 1
+  },
+  {
+   "w": "laundromat.",
+   "start": 6.542,
+   "end": 7.35,
+   "line": 1
+  },
+  {
+   "w": "What",
+   "start": 7.35,
+   "end": 7.543,
+   "line": 1
+  },
+  {
+   "w": "do",
+   "start": 7.543,
+   "end": 7.735,
+   "line": 1
+  },
+  {
+   "w": "you",
+   "start": 7.735,
+   "end": 7.928,
+   "line": 1
+  },
+  {
+   "w": "want?",
+   "start": 7.928,
+   "end": 8.351,
+   "line": 1
+  },
+  {
+   "w": "This",
+   "start": 8.511,
+   "end": 8.825,
+   "line": 2
+  },
+  {
+   "w": "is",
+   "start": 8.825,
+   "end": 9.138,
+   "line": 2
+  },
+  {
+   "w": "yours.",
+   "start": 9.138,
+   "end": 9.828,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 9.988,
+   "end": 10.198,
+   "line": 3
+  },
+  {
+   "w": "handed",
+   "start": 10.198,
+   "end": 10.619,
+   "line": 3
+  },
+  {
+   "w": "him",
+   "start": 10.619,
+   "end": 10.83,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 10.83,
+   "end": 11.04,
+   "line": 3
+  },
+  {
+   "w": "drawing.",
+   "start": 11.04,
+   "end": 11.714,
+   "line": 3
+  },
+  {
+   "w": "Josie",
+   "start": 12.724,
+   "end": 12.965,
+   "line": 4
+  },
+  {
+   "w": "drew",
+   "start": 12.965,
+   "end": 13.205,
+   "line": 4
+  },
+  {
+   "w": "this?",
+   "start": 13.205,
+   "end": 13.734,
+   "line": 4
+  },
+  {
+   "w": "When?",
+   "start": 13.734,
+   "end": 14.263,
+   "line": 4
+  },
+  {
+   "w": "She",
+   "start": 14.423,
+   "end": 14.596,
+   "line": 5
+  },
+  {
+   "w": "never",
+   "start": 14.596,
+   "end": 14.943,
+   "line": 5
+  },
+  {
+   "w": "gave",
+   "start": 14.943,
+   "end": 15.116,
+   "line": 5
+  },
+  {
+   "w": "it",
+   "start": 15.116,
+   "end": 15.289,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "start": 15.289,
+   "end": 15.462,
+   "line": 5
+  },
+  {
+   "w": "me.",
+   "start": 15.462,
+   "end": 15.844,
+   "line": 5
+  },
+  {
+   "w": "He",
+   "start": 16.004,
+   "end": 16.216,
+   "line": 6
+  },
+  {
+   "w": "ran",
+   "start": 16.216,
+   "end": 16.428,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 16.428,
+   "end": 16.64,
+   "line": 6
+  },
+  {
+   "w": "thumb",
+   "start": 16.64,
+   "end": 16.853,
+   "line": 6
+  },
+  {
+   "w": "across",
+   "start": 16.853,
+   "end": 17.277,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 17.277,
+   "end": 17.49,
+   "line": 6
+  },
+  {
+   "w": "crayon.",
+   "start": 17.49,
+   "end": 17.957,
+   "line": 6
+  },
+  {
+   "w": "Slowly.",
+   "start": 17.957,
+   "end": 18.636,
+   "line": 6
+  },
+  {
+   "w": "Like",
+   "start": 18.636,
+   "end": 18.848,
+   "line": 6
+  },
+  {
+   "w": "it",
+   "start": 18.848,
+   "end": 19.06,
+   "line": 6
+  },
+  {
+   "w": "could",
+   "start": 19.06,
+   "end": 19.273,
+   "line": 6
+  },
+  {
+   "w": "smudge.",
+   "start": 19.273,
+   "end": 19.74,
+   "line": 6
+  },
+  {
+   "w": "I've",
+   "start": 19.9,
+   "end": 20.218,
+   "line": 7
+  },
+  {
+   "w": "missed",
+   "start": 20.218,
+   "end": 20.537,
+   "line": 7
+  },
+  {
+   "w": "so",
+   "start": 20.537,
+   "end": 20.696,
+   "line": 7
+  },
+  {
+   "w": "many",
+   "start": 20.696,
+   "end": 21.015,
+   "line": 7
+  },
+  {
+   "w": "birthdays.",
+   "start": 21.015,
+   "end": 21.525,
+   "line": 7
+  },
+  {
+   "w": "Three",
+   "start": 21.685,
+   "end": 21.951,
+   "line": 8
+  },
+  {
+   "w": "hours",
+   "start": 21.951,
+   "end": 22.216,
+   "line": 8
+  },
+  {
+   "w": "until",
+   "start": 22.216,
+   "end": 22.746,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 22.746,
+   "end": 23.011,
+   "line": 8
+  },
+  {
+   "w": "road.",
+   "start": 23.011,
+   "end": 23.595,
+   "line": 8
+  }
+ ],
+ "title": "Dad's Last Chance Before a Three-Month Road Trip"
+}

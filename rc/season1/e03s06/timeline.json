@@ -1,0 +1,354 @@
+{
+ "duration": 22.325,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The next night. 2:17.",
+   "start": 0.45,
+   "end": 2.322
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "Washer Seven hummed. The drum glowed. And then it stopped.",
+   "start": 2.482,
+   "end": 5.403
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "walt",
+   "text": "It's done. It has never run twice in one night.",
+   "start": 5.563,
+   "end": 8.349
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "Then it started again.",
+   "start": 8.509,
+   "end": 10.051
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "noah",
+   "text": "Walt...",
+   "start": 11.061,
+   "end": 11.762
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "Inside the drum, a photograph.",
+   "start": 11.922,
+   "end": 13.966
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "It was me. Seven years old.",
+   "start": 14.126,
+   "end": 15.923
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "Holding a laundry basket. In this laundromat.",
+   "start": 16.083,
+   "end": 18.965
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.673,
+   "line": 0
+  },
+  {
+   "w": "next",
+   "start": 0.673,
+   "end": 0.896,
+   "line": 0
+  },
+  {
+   "w": "night.",
+   "start": 0.896,
+   "end": 1.386,
+   "line": 0
+  },
+  {
+   "w": "2:17.",
+   "start": 1.386,
+   "end": 2.322,
+   "line": 0
+  },
+  {
+   "w": "Washer",
+   "start": 2.482,
+   "end": 2.796,
+   "line": 1
+  },
+  {
+   "w": "Seven",
+   "start": 2.796,
+   "end": 3.11,
+   "line": 1
+  },
+  {
+   "w": "hummed.",
+   "start": 3.11,
+   "end": 3.613,
+   "line": 1
+  },
+  {
+   "w": "The",
+   "start": 3.613,
+   "end": 3.77,
+   "line": 1
+  },
+  {
+   "w": "drum",
+   "start": 3.77,
+   "end": 3.927,
+   "line": 1
+  },
+  {
+   "w": "glowed.",
+   "start": 3.927,
+   "end": 4.429,
+   "line": 1
+  },
+  {
+   "w": "And",
+   "start": 4.429,
+   "end": 4.586,
+   "line": 1
+  },
+  {
+   "w": "then",
+   "start": 4.586,
+   "end": 4.743,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "start": 4.743,
+   "end": 4.9,
+   "line": 1
+  },
+  {
+   "w": "stopped.",
+   "start": 4.9,
+   "end": 5.403,
+   "line": 1
+  },
+  {
+   "w": "It's",
+   "start": 5.563,
+   "end": 5.756,
+   "line": 2
+  },
+  {
+   "w": "done.",
+   "start": 5.756,
+   "end": 6.182,
+   "line": 2
+  },
+  {
+   "w": "It",
+   "start": 6.182,
+   "end": 6.376,
+   "line": 2
+  },
+  {
+   "w": "has",
+   "start": 6.376,
+   "end": 6.569,
+   "line": 2
+  },
+  {
+   "w": "never",
+   "start": 6.569,
+   "end": 6.956,
+   "line": 2
+  },
+  {
+   "w": "run",
+   "start": 6.956,
+   "end": 7.15,
+   "line": 2
+  },
+  {
+   "w": "twice",
+   "start": 7.15,
+   "end": 7.343,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 7.343,
+   "end": 7.537,
+   "line": 2
+  },
+  {
+   "w": "one",
+   "start": 7.537,
+   "end": 7.924,
+   "line": 2
+  },
+  {
+   "w": "night.",
+   "start": 7.924,
+   "end": 8.349,
+   "line": 2
+  },
+  {
+   "w": "Then",
+   "start": 8.509,
+   "end": 8.723,
+   "line": 3
+  },
+  {
+   "w": "it",
+   "start": 8.723,
+   "end": 8.937,
+   "line": 3
+  },
+  {
+   "w": "started",
+   "start": 8.937,
+   "end": 9.366,
+   "line": 3
+  },
+  {
+   "w": "again.",
+   "start": 9.366,
+   "end": 10.051,
+   "line": 3
+  },
+  {
+   "w": "Walt...",
+   "start": 11.061,
+   "end": 11.762,
+   "line": 4
+  },
+  {
+   "w": "Inside",
+   "start": 11.922,
+   "end": 12.315,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 12.315,
+   "end": 12.512,
+   "line": 5
+  },
+  {
+   "w": "drum,",
+   "start": 12.512,
+   "end": 12.944,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 12.944,
+   "end": 13.14,
+   "line": 5
+  },
+  {
+   "w": "photograph.",
+   "start": 13.14,
+   "end": 13.966,
+   "line": 5
+  },
+  {
+   "w": "It",
+   "start": 14.126,
+   "end": 14.317,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 14.317,
+   "end": 14.508,
+   "line": 6
+  },
+  {
+   "w": "me.",
+   "start": 14.508,
+   "end": 14.929,
+   "line": 6
+  },
+  {
+   "w": "Seven",
+   "start": 14.929,
+   "end": 15.311,
+   "line": 6
+  },
+  {
+   "w": "years",
+   "start": 15.311,
+   "end": 15.502,
+   "line": 6
+  },
+  {
+   "w": "old.",
+   "start": 15.502,
+   "end": 15.923,
+   "line": 6
+  },
+  {
+   "w": "Holding",
+   "start": 16.083,
+   "end": 16.483,
+   "line": 7
+  },
+  {
+   "w": "a",
+   "start": 16.483,
+   "end": 16.683,
+   "line": 7
+  },
+  {
+   "w": "laundry",
+   "start": 16.683,
+   "end": 17.084,
+   "line": 7
+  },
+  {
+   "w": "basket.",
+   "start": 17.084,
+   "end": 17.724,
+   "line": 7
+  },
+  {
+   "w": "In",
+   "start": 17.724,
+   "end": 17.924,
+   "line": 7
+  },
+  {
+   "w": "this",
+   "start": 17.924,
+   "end": 18.124,
+   "line": 7
+  },
+  {
+   "w": "laundromat.",
+   "start": 18.124,
+   "end": 18.965,
+   "line": 7
+  }
+ ],
+ "title": "The Washing Machine Turned On Twice in One Night"
+}

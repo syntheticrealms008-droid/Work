@@ -1,0 +1,54 @@
+{
+ "title": "Nobody Said It, But Everyone Knew I Was Falling Apart",
+ "ep": 9,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 92,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:booth",
+   "text": "Tess brought me coffee. Dina brought me soup. Briggs left a case file on the counter."
+  },
+  {
+   "id": "L2",
+   "who": "tess",
+   "shot": "face:tess:smirk",
+   "text": "You look like garbage."
+  },
+  {
+   "id": "L3",
+   "who": "dina",
+   "shot": "face:dina:worried",
+   "text": "Eat something, Noah."
+  },
+  {
+   "id": "L4",
+   "who": "briggs",
+   "shot": "face:briggs:neutral",
+   "text": "I'm here if you need me. Don't tell your boss."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "I had spent fifteen years believing I was alone."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:hope",
+   "text": "I had been wrong."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Noah:4 DAYS",
+   "text": "Four days. And I had never felt less alone."
+  }
+ ]
+}

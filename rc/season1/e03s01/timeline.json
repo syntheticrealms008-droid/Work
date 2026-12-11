@@ -1,0 +1,480 @@
+{
+ "duration": 27.998,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "The machine returned a child's drawing. Crayon. Dry. Warm.",
+   "start": 0.45,
+   "end": 4.053
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The tag said six hours.",
+   "start": 4.213,
+   "end": 6.042
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "walt",
+   "text": "Marcus Bell. Trucker. He leaves for Arizona at eight. Three months on the road.",
+   "start": 6.202,
+   "end": 11.155
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "And the drawing?",
+   "start": 11.315,
+   "end": 12.471
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "walt",
+   "text": "His daughter made it. He's never seen it.",
+   "start": 12.631,
+   "end": 14.776
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "Two stick figures holding hands next to a very red truck.",
+   "start": 15.786,
+   "end": 18.986
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "My mother used to draw me pictures like that.",
+   "start": 19.146,
+   "end": 21.62
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "I grabbed my jacket. The clock was already running.",
+   "start": 21.78,
+   "end": 24.638
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.45,
+   "end": 0.652,
+   "line": 0
+  },
+  {
+   "w": "machine",
+   "start": 0.652,
+   "end": 1.057,
+   "line": 0
+  },
+  {
+   "w": "returned",
+   "start": 1.057,
+   "end": 1.664,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.664,
+   "end": 1.867,
+   "line": 0
+  },
+  {
+   "w": "child's",
+   "start": 1.867,
+   "end": 2.069,
+   "line": 0
+  },
+  {
+   "w": "drawing.",
+   "start": 2.069,
+   "end": 2.717,
+   "line": 0
+  },
+  {
+   "w": "Crayon.",
+   "start": 2.717,
+   "end": 3.162,
+   "line": 0
+  },
+  {
+   "w": "Dry.",
+   "start": 3.162,
+   "end": 3.607,
+   "line": 0
+  },
+  {
+   "w": "Warm.",
+   "start": 3.607,
+   "end": 4.053,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 4.213,
+   "end": 4.508,
+   "line": 1
+  },
+  {
+   "w": "tag",
+   "start": 4.508,
+   "end": 4.803,
+   "line": 1
+  },
+  {
+   "w": "said",
+   "start": 4.803,
+   "end": 5.098,
+   "line": 1
+  },
+  {
+   "w": "six",
+   "start": 5.098,
+   "end": 5.393,
+   "line": 1
+  },
+  {
+   "w": "hours.",
+   "start": 5.393,
+   "end": 6.042,
+   "line": 1
+  },
+  {
+   "w": "Marcus",
+   "start": 6.202,
+   "end": 6.601,
+   "line": 2
+  },
+  {
+   "w": "Bell.",
+   "start": 6.601,
+   "end": 7.04,
+   "line": 2
+  },
+  {
+   "w": "Trucker.",
+   "start": 7.04,
+   "end": 7.679,
+   "line": 2
+  },
+  {
+   "w": "He",
+   "start": 7.679,
+   "end": 7.879,
+   "line": 2
+  },
+  {
+   "w": "leaves",
+   "start": 7.879,
+   "end": 8.279,
+   "line": 2
+  },
+  {
+   "w": "for",
+   "start": 8.279,
+   "end": 8.478,
+   "line": 2
+  },
+  {
+   "w": "Arizona",
+   "start": 8.478,
+   "end": 9.277,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "start": 9.277,
+   "end": 9.477,
+   "line": 2
+  },
+  {
+   "w": "eight.",
+   "start": 9.477,
+   "end": 9.916,
+   "line": 2
+  },
+  {
+   "w": "Three",
+   "start": 9.916,
+   "end": 10.116,
+   "line": 2
+  },
+  {
+   "w": "months",
+   "start": 10.116,
+   "end": 10.316,
+   "line": 2
+  },
+  {
+   "w": "on",
+   "start": 10.316,
+   "end": 10.516,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 10.516,
+   "end": 10.715,
+   "line": 2
+  },
+  {
+   "w": "road.",
+   "start": 10.715,
+   "end": 11.155,
+   "line": 2
+  },
+  {
+   "w": "And",
+   "start": 11.315,
+   "end": 11.537,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 11.537,
+   "end": 11.76,
+   "line": 3
+  },
+  {
+   "w": "drawing?",
+   "start": 11.76,
+   "end": 12.471,
+   "line": 3
+  },
+  {
+   "w": "His",
+   "start": 12.631,
+   "end": 12.804,
+   "line": 4
+  },
+  {
+   "w": "daughter",
+   "start": 12.804,
+   "end": 13.15,
+   "line": 4
+  },
+  {
+   "w": "made",
+   "start": 13.15,
+   "end": 13.323,
+   "line": 4
+  },
+  {
+   "w": "it.",
+   "start": 13.323,
+   "end": 13.704,
+   "line": 4
+  },
+  {
+   "w": "He's",
+   "start": 13.704,
+   "end": 13.877,
+   "line": 4
+  },
+  {
+   "w": "never",
+   "start": 13.877,
+   "end": 14.223,
+   "line": 4
+  },
+  {
+   "w": "seen",
+   "start": 14.223,
+   "end": 14.395,
+   "line": 4
+  },
+  {
+   "w": "it.",
+   "start": 14.395,
+   "end": 14.776,
+   "line": 4
+  },
+  {
+   "w": "Two",
+   "start": 15.786,
+   "end": 15.984,
+   "line": 5
+  },
+  {
+   "w": "stick",
+   "start": 15.984,
+   "end": 16.181,
+   "line": 5
+  },
+  {
+   "w": "figures",
+   "start": 16.181,
+   "end": 16.774,
+   "line": 5
+  },
+  {
+   "w": "holding",
+   "start": 16.774,
+   "end": 17.169,
+   "line": 5
+  },
+  {
+   "w": "hands",
+   "start": 17.169,
+   "end": 17.366,
+   "line": 5
+  },
+  {
+   "w": "next",
+   "start": 17.366,
+   "end": 17.564,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "start": 17.564,
+   "end": 17.761,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 17.761,
+   "end": 17.959,
+   "line": 5
+  },
+  {
+   "w": "very",
+   "start": 17.959,
+   "end": 18.354,
+   "line": 5
+  },
+  {
+   "w": "red",
+   "start": 18.354,
+   "end": 18.552,
+   "line": 5
+  },
+  {
+   "w": "truck.",
+   "start": 18.552,
+   "end": 18.986,
+   "line": 5
+  },
+  {
+   "w": "My",
+   "start": 19.146,
+   "end": 19.32,
+   "line": 6
+  },
+  {
+   "w": "mother",
+   "start": 19.32,
+   "end": 19.669,
+   "line": 6
+  },
+  {
+   "w": "used",
+   "start": 19.669,
+   "end": 20.017,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 20.017,
+   "end": 20.192,
+   "line": 6
+  },
+  {
+   "w": "draw",
+   "start": 20.192,
+   "end": 20.366,
+   "line": 6
+  },
+  {
+   "w": "me",
+   "start": 20.366,
+   "end": 20.54,
+   "line": 6
+  },
+  {
+   "w": "pictures",
+   "start": 20.54,
+   "end": 21.063,
+   "line": 6
+  },
+  {
+   "w": "like",
+   "start": 21.063,
+   "end": 21.237,
+   "line": 6
+  },
+  {
+   "w": "that.",
+   "start": 21.237,
+   "end": 21.62,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 21.78,
+   "end": 21.954,
+   "line": 7
+  },
+  {
+   "w": "grabbed",
+   "start": 21.954,
+   "end": 22.303,
+   "line": 7
+  },
+  {
+   "w": "my",
+   "start": 22.303,
+   "end": 22.477,
+   "line": 7
+  },
+  {
+   "w": "jacket.",
+   "start": 22.477,
+   "end": 23.035,
+   "line": 7
+  },
+  {
+   "w": "The",
+   "start": 23.035,
+   "end": 23.209,
+   "line": 7
+  },
+  {
+   "w": "clock",
+   "start": 23.209,
+   "end": 23.383,
+   "line": 7
+  },
+  {
+   "w": "was",
+   "start": 23.383,
+   "end": 23.557,
+   "line": 7
+  },
+  {
+   "w": "already",
+   "start": 23.557,
+   "end": 24.08,
+   "line": 7
+  },
+  {
+   "w": "running.",
+   "start": 24.08,
+   "end": 24.638,
+   "line": 7
+  }
+ ],
+ "title": "A Child's Drawing Came Out of the Washing Machine"
+}

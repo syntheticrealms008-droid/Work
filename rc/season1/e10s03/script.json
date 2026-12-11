@@ -1,0 +1,54 @@
+{
+ "title": "He Walked Toward the Washing Machine. I Said Stop.",
+ "ep": 10,
+ "part": 3,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 103,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "clock:2:16",
+   "text": "2:16 a.m. Sloane stood from the counter."
+  },
+  {
+   "id": "L2",
+   "who": "sloane",
+   "shot": "face:sloane:hope",
+   "text": "I only want to see her. One last time."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "drum:hum",
+   "text": "The drum began to glow. A minute early."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "Don't go near it."
+  },
+  {
+   "id": "L5",
+   "who": "sloane",
+   "shot": "face:sloane:angry",
+   "text": "You can't stop a father, Mr. Calder."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "sil:sloane",
+   "text": "He walked to the machine. He opened the door."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:afraid!",
+   "text": "My mother's note flashed in my head. Don't let him near the machine."
+  }
+ ]
+}

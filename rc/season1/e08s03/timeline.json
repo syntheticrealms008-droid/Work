@@ -1,0 +1,522 @@
+{
+ "duration": 28.804,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "walt",
+   "text": "It's a door, kid. Between the world and the place lost things go.",
+   "start": 0.45,
+   "end": 4.36
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The drum was dark. For once, it looked like exactly what it was.",
+   "start": 4.52,
+   "end": 8.212
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "walt",
+   "text": "Things slip out of the world. People too. The door gives some of them back.",
+   "start": 8.372,
+   "end": 12.605
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "People?",
+   "start": 12.765,
+   "end": 13.463
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "walt",
+   "text": "If someone stays at the door, they can decide which side things go to. A keeper.",
+   "start": 13.623,
+   "end": 18.854
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "n",
+   "text": "I thought of every name in the ledger.",
+   "start": 19.864,
+   "end": 21.882
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "noah",
+   "text": "Who was the keeper before me?",
+   "start": 22.042,
+   "end": 23.878
+  },
+  {
+   "i": 7,
+   "id": "L8",
+   "who": "n",
+   "text": "Walt didn't answer.",
+   "start": 24.038,
+   "end": 25.444
+  }
+ ],
+ "words": [
+  {
+   "w": "It's",
+   "start": 0.45,
+   "end": 0.672,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 0.672,
+   "end": 0.894,
+   "line": 0
+  },
+  {
+   "w": "door,",
+   "start": 0.894,
+   "end": 1.383,
+   "line": 0
+  },
+  {
+   "w": "kid.",
+   "start": 1.383,
+   "end": 1.872,
+   "line": 0
+  },
+  {
+   "w": "Between",
+   "start": 1.872,
+   "end": 2.316,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.316,
+   "end": 2.538,
+   "line": 0
+  },
+  {
+   "w": "world",
+   "start": 2.538,
+   "end": 2.761,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "start": 2.761,
+   "end": 2.983,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.983,
+   "end": 3.205,
+   "line": 0
+  },
+  {
+   "w": "place",
+   "start": 3.205,
+   "end": 3.427,
+   "line": 0
+  },
+  {
+   "w": "lost",
+   "start": 3.427,
+   "end": 3.649,
+   "line": 0
+  },
+  {
+   "w": "things",
+   "start": 3.649,
+   "end": 3.872,
+   "line": 0
+  },
+  {
+   "w": "go.",
+   "start": 3.872,
+   "end": 4.36,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 4.52,
+   "end": 4.709,
+   "line": 1
+  },
+  {
+   "w": "drum",
+   "start": 4.709,
+   "end": 4.897,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 4.897,
+   "end": 5.085,
+   "line": 1
+  },
+  {
+   "w": "dark.",
+   "start": 5.085,
+   "end": 5.5,
+   "line": 1
+  },
+  {
+   "w": "For",
+   "start": 5.5,
+   "end": 5.688,
+   "line": 1
+  },
+  {
+   "w": "once,",
+   "start": 5.688,
+   "end": 6.103,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "start": 6.103,
+   "end": 6.291,
+   "line": 1
+  },
+  {
+   "w": "looked",
+   "start": 6.291,
+   "end": 6.668,
+   "line": 1
+  },
+  {
+   "w": "like",
+   "start": 6.668,
+   "end": 6.856,
+   "line": 1
+  },
+  {
+   "w": "exactly",
+   "start": 6.856,
+   "end": 7.421,
+   "line": 1
+  },
+  {
+   "w": "what",
+   "start": 7.421,
+   "end": 7.609,
+   "line": 1
+  },
+  {
+   "w": "it",
+   "start": 7.609,
+   "end": 7.798,
+   "line": 1
+  },
+  {
+   "w": "was.",
+   "start": 7.798,
+   "end": 8.212,
+   "line": 1
+  },
+  {
+   "w": "Things",
+   "start": 8.372,
+   "end": 8.588,
+   "line": 2
+  },
+  {
+   "w": "slip",
+   "start": 8.588,
+   "end": 8.804,
+   "line": 2
+  },
+  {
+   "w": "out",
+   "start": 8.804,
+   "end": 9.02,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 9.02,
+   "end": 9.236,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 9.236,
+   "end": 9.452,
+   "line": 2
+  },
+  {
+   "w": "world.",
+   "start": 9.452,
+   "end": 9.927,
+   "line": 2
+  },
+  {
+   "w": "People",
+   "start": 9.927,
+   "end": 10.143,
+   "line": 2
+  },
+  {
+   "w": "too.",
+   "start": 10.143,
+   "end": 10.618,
+   "line": 2
+  },
+  {
+   "w": "The",
+   "start": 10.618,
+   "end": 10.834,
+   "line": 2
+  },
+  {
+   "w": "door",
+   "start": 10.834,
+   "end": 11.05,
+   "line": 2
+  },
+  {
+   "w": "gives",
+   "start": 11.05,
+   "end": 11.482,
+   "line": 2
+  },
+  {
+   "w": "some",
+   "start": 11.482,
+   "end": 11.698,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 11.698,
+   "end": 11.914,
+   "line": 2
+  },
+  {
+   "w": "them",
+   "start": 11.914,
+   "end": 12.13,
+   "line": 2
+  },
+  {
+   "w": "back.",
+   "start": 12.13,
+   "end": 12.605,
+   "line": 2
+  },
+  {
+   "w": "People?",
+   "start": 12.765,
+   "end": 13.463,
+   "line": 3
+  },
+  {
+   "w": "If",
+   "start": 13.623,
+   "end": 13.854,
+   "line": 4
+  },
+  {
+   "w": "someone",
+   "start": 13.854,
+   "end": 14.317,
+   "line": 4
+  },
+  {
+   "w": "stays",
+   "start": 14.317,
+   "end": 14.549,
+   "line": 4
+  },
+  {
+   "w": "at",
+   "start": 14.549,
+   "end": 14.78,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 14.78,
+   "end": 15.012,
+   "line": 4
+  },
+  {
+   "w": "door,",
+   "start": 15.012,
+   "end": 15.521,
+   "line": 4
+  },
+  {
+   "w": "they",
+   "start": 15.521,
+   "end": 15.752,
+   "line": 4
+  },
+  {
+   "w": "can",
+   "start": 15.752,
+   "end": 15.984,
+   "line": 4
+  },
+  {
+   "w": "decide",
+   "start": 15.984,
+   "end": 16.447,
+   "line": 4
+  },
+  {
+   "w": "which",
+   "start": 16.447,
+   "end": 16.678,
+   "line": 4
+  },
+  {
+   "w": "side",
+   "start": 16.678,
+   "end": 16.91,
+   "line": 4
+  },
+  {
+   "w": "things",
+   "start": 16.91,
+   "end": 17.141,
+   "line": 4
+  },
+  {
+   "w": "go",
+   "start": 17.141,
+   "end": 17.372,
+   "line": 4
+  },
+  {
+   "w": "to.",
+   "start": 17.372,
+   "end": 17.882,
+   "line": 4
+  },
+  {
+   "w": "A",
+   "start": 17.882,
+   "end": 18.113,
+   "line": 4
+  },
+  {
+   "w": "keeper.",
+   "start": 18.113,
+   "end": 18.854,
+   "line": 4
+  },
+  {
+   "w": "I",
+   "start": 19.864,
+   "end": 20.029,
+   "line": 5
+  },
+  {
+   "w": "thought",
+   "start": 20.029,
+   "end": 20.195,
+   "line": 5
+  },
+  {
+   "w": "of",
+   "start": 20.195,
+   "end": 20.36,
+   "line": 5
+  },
+  {
+   "w": "every",
+   "start": 20.36,
+   "end": 20.856,
+   "line": 5
+  },
+  {
+   "w": "name",
+   "start": 20.856,
+   "end": 21.022,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 21.022,
+   "end": 21.187,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 21.187,
+   "end": 21.353,
+   "line": 5
+  },
+  {
+   "w": "ledger.",
+   "start": 21.353,
+   "end": 21.882,
+   "line": 5
+  },
+  {
+   "w": "Who",
+   "start": 22.042,
+   "end": 22.242,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 22.242,
+   "end": 22.441,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 22.441,
+   "end": 22.641,
+   "line": 6
+  },
+  {
+   "w": "keeper",
+   "start": 22.641,
+   "end": 23.04,
+   "line": 6
+  },
+  {
+   "w": "before",
+   "start": 23.04,
+   "end": 23.439,
+   "line": 6
+  },
+  {
+   "w": "me?",
+   "start": 23.439,
+   "end": 23.878,
+   "line": 6
+  },
+  {
+   "w": "Walt",
+   "start": 24.038,
+   "end": 24.309,
+   "line": 7
+  },
+  {
+   "w": "didn't",
+   "start": 24.309,
+   "end": 24.579,
+   "line": 7
+  },
+  {
+   "w": "answer.",
+   "start": 24.579,
+   "end": 25.444,
+   "line": 7
+  }
+ ],
+ "title": "The Washing Machine Isn't a Machine"
+}

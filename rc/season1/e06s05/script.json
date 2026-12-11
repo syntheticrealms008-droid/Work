@@ -1,0 +1,60 @@
+{
+ "title": "At the Bus Stop, She Told Me She Might Disappear Like My Mom",
+ "ep": 6,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 65,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:street",
+   "text": "The bus stop on Main. A bench. A single light."
+  },
+  {
+   "id": "L2",
+   "who": "tess",
+   "shot": "face:tess:worried",
+   "text": "If I get on that bus, I'm gone. Like your mom."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "It was the first time anyone had said it out loud."
+  },
+  {
+   "id": "L4",
+   "who": "tess",
+   "shot": "same",
+   "text": "She didn't tell you she was leaving either, did she?"
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "face:noah:tired",
+   "text": "No."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "obj:key:217",
+   "text": "She turned the key over in her hand."
+  },
+  {
+   "id": "L7",
+   "who": "tess",
+   "shot": "face:tess:hope",
+   "text": "I'm going to call my aunt in Columbus. Before I run, I'm going to ask."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:tag:Tess:0 HOURS",
+   "text": "The tag went blank. Nobody had steered. Nobody had needed to."
+  }
+ ]
+}

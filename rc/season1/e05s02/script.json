@@ -1,0 +1,60 @@
+{
+ "title": "She Was Selling the House Today. Then She Saw the Phone.",
+ "ep": 5,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 52,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "place:booth",
+   "text": "Dina came in at ten past three, still in her scrubs."
+  },
+  {
+   "id": "L2",
+   "who": "dina",
+   "shot": "face:dina:tired",
+   "text": "Long shift. Don't ask."
+  },
+  {
+   "id": "L3",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "Dina, I have something of Rafael's."
+  },
+  {
+   "id": "L4",
+   "who": "dina",
+   "shot": "face:dina:shock!",
+   "text": "Don't joke about him."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "obj:phone:1 NEW VOICEMAIL",
+   "text": "I put the phone on the table. She stopped breathing for a second."
+  },
+  {
+   "id": "L6",
+   "who": "dina",
+   "shot": "face:dina:afraid",
+   "text": "That's his phone. It was in the car. They told me it was destroyed."
+  },
+  {
+   "id": "L7",
+   "who": "noah",
+   "shot": "two:noah:dina:worried:afraid",
+   "text": "It has one voicemail."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:tag:Dina:9 HOURS",
+   "text": "Nine hours. The closing on her house was at noon."
+  }
+ ]
+}

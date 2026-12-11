@@ -1,0 +1,484 @@
+{
+ "duration": 27.055,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Walt sat on the counter with the card in his lap.",
+   "start": 0.45,
+   "end": 3.022
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "walt",
+   "text": "Forty years ago, my wife June lost her wedding ring in Washer Seven.",
+   "start": 3.182,
+   "end": 7.597
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "walt",
+   "text": "I took that machine apart. Every screw. It was gone.",
+   "start": 7.757,
+   "end": 10.823
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "n",
+   "text": "The night after she died, the ring came back.",
+   "start": 10.983,
+   "end": 13.447
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "walt",
+   "text": "Warm. Dry. Smelling like lavender. That was the first return.",
+   "start": 13.607,
+   "end": 17.433
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "noah",
+   "text": "Why didn't you tell me?",
+   "start": 18.443,
+   "end": 19.794
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "walt",
+   "text": "Because every night since, I've been trying not to be late again.",
+   "start": 19.954,
+   "end": 23.695
+  }
+ ],
+ "words": [
+  {
+   "w": "Walt",
+   "start": 0.45,
+   "end": 0.645,
+   "line": 0
+  },
+  {
+   "w": "sat",
+   "start": 0.645,
+   "end": 0.84,
+   "line": 0
+  },
+  {
+   "w": "on",
+   "start": 0.84,
+   "end": 1.034,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.034,
+   "end": 1.229,
+   "line": 0
+  },
+  {
+   "w": "counter",
+   "start": 1.229,
+   "end": 1.619,
+   "line": 0
+  },
+  {
+   "w": "with",
+   "start": 1.619,
+   "end": 1.814,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.814,
+   "end": 2.008,
+   "line": 0
+  },
+  {
+   "w": "card",
+   "start": 2.008,
+   "end": 2.203,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.203,
+   "end": 2.398,
+   "line": 0
+  },
+  {
+   "w": "his",
+   "start": 2.398,
+   "end": 2.593,
+   "line": 0
+  },
+  {
+   "w": "lap.",
+   "start": 2.593,
+   "end": 3.022,
+   "line": 0
+  },
+  {
+   "w": "Forty",
+   "start": 3.182,
+   "end": 3.614,
+   "line": 1
+  },
+  {
+   "w": "years",
+   "start": 3.614,
+   "end": 3.831,
+   "line": 1
+  },
+  {
+   "w": "ago,",
+   "start": 3.831,
+   "end": 4.523,
+   "line": 1
+  },
+  {
+   "w": "my",
+   "start": 4.523,
+   "end": 4.74,
+   "line": 1
+  },
+  {
+   "w": "wife",
+   "start": 4.74,
+   "end": 4.956,
+   "line": 1
+  },
+  {
+   "w": "June",
+   "start": 4.956,
+   "end": 5.173,
+   "line": 1
+  },
+  {
+   "w": "lost",
+   "start": 5.173,
+   "end": 5.389,
+   "line": 1
+  },
+  {
+   "w": "her",
+   "start": 5.389,
+   "end": 5.606,
+   "line": 1
+  },
+  {
+   "w": "wedding",
+   "start": 5.606,
+   "end": 6.039,
+   "line": 1
+  },
+  {
+   "w": "ring",
+   "start": 6.039,
+   "end": 6.255,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 6.255,
+   "end": 6.471,
+   "line": 1
+  },
+  {
+   "w": "Washer",
+   "start": 6.471,
+   "end": 6.904,
+   "line": 1
+  },
+  {
+   "w": "Seven.",
+   "start": 6.904,
+   "end": 7.597,
+   "line": 1
+  },
+  {
+   "w": "I",
+   "start": 7.757,
+   "end": 7.931,
+   "line": 2
+  },
+  {
+   "w": "took",
+   "start": 7.931,
+   "end": 8.105,
+   "line": 2
+  },
+  {
+   "w": "that",
+   "start": 8.105,
+   "end": 8.28,
+   "line": 2
+  },
+  {
+   "w": "machine",
+   "start": 8.28,
+   "end": 8.628,
+   "line": 2
+  },
+  {
+   "w": "apart.",
+   "start": 8.628,
+   "end": 9.186,
+   "line": 2
+  },
+  {
+   "w": "Every",
+   "start": 9.186,
+   "end": 9.708,
+   "line": 2
+  },
+  {
+   "w": "screw.",
+   "start": 9.708,
+   "end": 10.092,
+   "line": 2
+  },
+  {
+   "w": "It",
+   "start": 10.092,
+   "end": 10.266,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "start": 10.266,
+   "end": 10.44,
+   "line": 2
+  },
+  {
+   "w": "gone.",
+   "start": 10.44,
+   "end": 10.823,
+   "line": 2
+  },
+  {
+   "w": "The",
+   "start": 10.983,
+   "end": 11.182,
+   "line": 3
+  },
+  {
+   "w": "night",
+   "start": 11.182,
+   "end": 11.381,
+   "line": 3
+  },
+  {
+   "w": "after",
+   "start": 11.381,
+   "end": 11.778,
+   "line": 3
+  },
+  {
+   "w": "she",
+   "start": 11.778,
+   "end": 11.977,
+   "line": 3
+  },
+  {
+   "w": "died,",
+   "start": 11.977,
+   "end": 12.414,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 12.414,
+   "end": 12.613,
+   "line": 3
+  },
+  {
+   "w": "ring",
+   "start": 12.613,
+   "end": 12.811,
+   "line": 3
+  },
+  {
+   "w": "came",
+   "start": 12.811,
+   "end": 13.01,
+   "line": 3
+  },
+  {
+   "w": "back.",
+   "start": 13.01,
+   "end": 13.447,
+   "line": 3
+  },
+  {
+   "w": "Warm.",
+   "start": 13.607,
+   "end": 14.055,
+   "line": 4
+  },
+  {
+   "w": "Dry.",
+   "start": 14.055,
+   "end": 14.502,
+   "line": 4
+  },
+  {
+   "w": "Smelling",
+   "start": 14.502,
+   "end": 14.909,
+   "line": 4
+  },
+  {
+   "w": "like",
+   "start": 14.909,
+   "end": 15.113,
+   "line": 4
+  },
+  {
+   "w": "lavender.",
+   "start": 15.113,
+   "end": 15.968,
+   "line": 4
+  },
+  {
+   "w": "That",
+   "start": 15.968,
+   "end": 16.171,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 16.171,
+   "end": 16.375,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 16.375,
+   "end": 16.578,
+   "line": 4
+  },
+  {
+   "w": "first",
+   "start": 16.578,
+   "end": 16.782,
+   "line": 4
+  },
+  {
+   "w": "return.",
+   "start": 16.782,
+   "end": 17.433,
+   "line": 4
+  },
+  {
+   "w": "Why",
+   "start": 18.443,
+   "end": 18.661,
+   "line": 5
+  },
+  {
+   "w": "didn't",
+   "start": 18.661,
+   "end": 18.879,
+   "line": 5
+  },
+  {
+   "w": "you",
+   "start": 18.879,
+   "end": 19.097,
+   "line": 5
+  },
+  {
+   "w": "tell",
+   "start": 19.097,
+   "end": 19.315,
+   "line": 5
+  },
+  {
+   "w": "me?",
+   "start": 19.315,
+   "end": 19.794,
+   "line": 5
+  },
+  {
+   "w": "Because",
+   "start": 19.954,
+   "end": 20.34,
+   "line": 6
+  },
+  {
+   "w": "every",
+   "start": 20.34,
+   "end": 20.918,
+   "line": 6
+  },
+  {
+   "w": "night",
+   "start": 20.918,
+   "end": 21.111,
+   "line": 6
+  },
+  {
+   "w": "since,",
+   "start": 21.111,
+   "end": 21.536,
+   "line": 6
+  },
+  {
+   "w": "I've",
+   "start": 21.536,
+   "end": 21.921,
+   "line": 6
+  },
+  {
+   "w": "been",
+   "start": 21.921,
+   "end": 22.114,
+   "line": 6
+  },
+  {
+   "w": "trying",
+   "start": 22.114,
+   "end": 22.307,
+   "line": 6
+  },
+  {
+   "w": "not",
+   "start": 22.307,
+   "end": 22.5,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 22.5,
+   "end": 22.692,
+   "line": 6
+  },
+  {
+   "w": "be",
+   "start": 22.692,
+   "end": 22.885,
+   "line": 6
+  },
+  {
+   "w": "late",
+   "start": 22.885,
+   "end": 23.078,
+   "line": 6
+  },
+  {
+   "w": "again.",
+   "start": 23.078,
+   "end": 23.695,
+   "line": 6
+  }
+ ],
+ "title": "My Boss Was About to Tell Me What the Machine Really Is"
+}

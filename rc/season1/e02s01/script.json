@@ -1,0 +1,60 @@
+{
+ "title": "A Dead Man's Letter Came Out of the Washing Machine",
+ "ep": 2,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 21,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:letter:To Lena:read after I'm gone",
+   "text": "The machine returned a letter. Sealed. Dry. Warm."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "obj:tag:Lena:9 HOURS",
+   "text": "The tag said nine hours."
+  },
+  {
+   "id": "L3",
+   "who": "walt",
+   "shot": "face:walt:tired",
+   "text": "Sal Moretti died yesterday. His funeral is at noon."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "And Lena?"
+  },
+  {
+   "id": "L5",
+   "who": "walt",
+   "shot": "same",
+   "text": "His daughter. She hasn't spoken to him in six years."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "two:noah:walt:worried:stern",
+   "text": "Does she even want to go?"
+  },
+  {
+   "id": "L7",
+   "who": "walt",
+   "shot": "same",
+   "text": "That's not your question, kid. Just deliver it."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:letter:To Lena:read after I'm gone",
+   "text": "But I couldn't stop looking at the envelope."
+  }
+ ]
+}

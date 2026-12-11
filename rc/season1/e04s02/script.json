@@ -1,0 +1,54 @@
+{
+ "title": "The Note on the Back Was in My Mother's Handwriting",
+ "ep": 4,
+ "part": 2,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 42,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:photoback:Sorry I never came home.",
+   "text": "On the back, in her handwriting, one sentence."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "I'm sorry I never came home."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "mem:mari",
+   "text": "I was seven the night she disappeared. I'd been asleep in the back booth."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:noah:sad",
+   "text": "I remember a hum. I remember warm light. I remember nothing else."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "obj:photoback:Sorry I never came home.",
+   "text": "Fifteen years. And now an apology. Not a goodbye."
+  },
+  {
+   "id": "L6",
+   "who": "noah",
+   "shot": "face:noah:afraid",
+   "text": "If she's sorry, she's somewhere."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Noah:7 DAYS",
+   "text": "Then I saw the tag clipped to the photo."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+EP, NAME = 8, "The Birthday Card"
+BLURB = "A birthday card June Hadley never mailed comes back to Walt. At last he tells Noah the truth: the machine is a door, a keeper stands at it, and Noah's mother was the keeper before him."
+SHORTS = [
+ dict(ep=8, part=1, title="The Washing Machine Returned a Birthday Card From Forty Years Ago", log="A yellowed, never-mailed card and a tag that says Walt.", lines=[
+  "n|obj:card:Happy Birthday, Walt|A birthday card. Yellowed. Never mailed.",
+  "n|obj:tag:Walt:5 HOURS|The tag said Walt.",
+  "n|face:walt:shock|Walt took the card in both hands like it was made of glass.",
+  "walt|same|That's June's handwriting.",
+  "n|face:walt:sad|His wife. Gone forty years.",
+  "walt|same|She wrote this the week she died.",
+  "noah|face:noah:worried|Walt, the tag.",
+  "walt|face:walt:afraid|I know what it means. It means I have five hours to decide."]),
+ dict(ep=8, part=2, title="My Boss Finally Told Me the Truth About the Machine", log="Walt tells the story of the first return: June, her ring, and a night forty years ago.", lines=[
+  "n|place:laundromat|Walt sat on the counter with the card in his lap.",
+  "walt|face:walt:sad|Forty years ago, my wife June lost her wedding ring in Washer Seven.",
+  "walt|same|I took that machine apart. Every screw. It was gone.",
+  "n|obj:ring|The night after she died, the ring came back.",
+  "walt|face:walt:sad|Warm. Dry. Smelling like lavender. That was the first return.",
+  "noah|face:noah:shock|Why didn't you tell me?",
+  "walt|same|Because every night since, I've been trying not to be late again."]),
+ dict(ep=8, part=3, title="The Washing Machine Isn't a Machine", log="Walt explains what Washer 7 really is: a door, and a keeper who decides which way things go.", lines=[
+  "walt|face:walt:stern|It's a door, kid. Between the world and the place lost things go.",
+  "n|drum:dim|The drum was dark. For once, it looked like exactly what it was.",
+  "walt|same|Things slip out of the world. People too. The door gives some of them back.",
+  "noah|face:noah:afraid|People?",
+  "walt|face:walt:stern|If someone stays at the door, they can decide which side things go to. A keeper.",
+  "n|face:noah:worried|I thought of every name in the ledger.",
+  "noah|face:noah:afraid|Who was the keeper before me?",
+  "n|title:THE/KEEPER|Walt didn't answer."]),
+ dict(ep=8, part=4, title="Walt Said the Keeper Before Me Was My Mother", log="The truth: Marianne was the keeper. She broke the rule once to save a stranger, and the machine took her in exchange.", lines=[
+  "walt|face:walt:sad|Marianne was the keeper, Noah.",
+  "n|face:noah:shock!|The floor tilted.",
+  "walt|face:walt:sad|She worked my nights. She found the machine's secret before I did.",
+  "n|mem:mari|Fifteen years ago, a stranger was about to do something terrible.",
+  "walt|face:walt:sad|She broke the rule. She steered him. She saved him.",
+  "noah|face:noah:afraid|And the machine?",
+  "walt|face:walt:afraid|It took her. In exchange.",
+  "n|title:IN/EXCHANGE|My mother hadn't left me. She had been taken."]),
+ dict(ep=8, part=5, title="The Offer to Buy the Laundromat Closes at Noon", log="Sloane's offer sits on the counter. If Walt sells, the building is torn down and the door closes for good.", lines=[
+  "n|obj:papers:OFFER TO PURCHASE|Sloane's offer sat on the counter. A fair price. A short fuse.",
+  "walt|face:walt:tired|If I sell, this building comes down. The door closes. For good.",
+  "noah|two:noah:walt:worried:tired|And if the door closes?",
+  "walt|same|Then nobody goes in. Nobody comes back. Nobody's lost or found.",
+  "n|face:noah:afraid|And my mother stays wherever she is.",
+  "walt|face:walt:sad|I have until noon to decide. And I'm tired, kid.",
+  "n|obj:tag:Walt:1 HOUR|One hour. He picked up the pen."]),
+ dict(ep=8, part=6, title="There's One More Thing About Your Mother", log="Walt puts down the pen unsigned, then says the one sentence he's been holding back for fifteen years.", lines=[
+  "n|obj:papers:OFFER TO PURCHASE|Walt put the pen down. He hadn't signed.",
+  "walt|face:walt:tired|I'll tell them noon. But I'm not selling today.",
+  "n|face:noah:hope|The relief was so strong my knees shook.",
+  "walt|face:walt:afraid|Noah. There's one more thing about your mother.",
+  "n|face:walt:afraid|Walt had never looked so old.",
+  "walt|same|The reason she can't come home.",
+  "n|title:THE REASON/SHE CAN'T/COME HOME|He wouldn't say another word."], next="Episode 9: Reply"),
+]

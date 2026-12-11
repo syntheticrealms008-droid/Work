@@ -1,0 +1,54 @@
+{
+ "title": "What Seven-Year-Old Me Told the Police That Night",
+ "ep": 7,
+ "part": 5,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 75,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "kid",
+   "shot": "face:kid:afraid",
+   "text": "She was folding towels. And then the washer lit up."
+  },
+  {
+   "id": "L2",
+   "who": "briggs",
+   "shot": "face:briggs:neutral",
+   "text": "What did the washer do, Noah?"
+  },
+  {
+   "id": "L3",
+   "who": "kid",
+   "shot": "face:kid:afraid",
+   "text": "It hummed. Mommy hummed too. Then she walked to it."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "obj:cassette:PLAY",
+   "text": "I had told them. I had told them everything."
+  },
+  {
+   "id": "L5",
+   "who": "briggs",
+   "shot": "face:briggs:sad",
+   "text": "I wrote it down. My captain said a child can't tell a dream from a washing machine."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:briggs:angry",
+   "text": "Then they took that page out of the file."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:tag:Briggs:4 HOURS",
+   "text": "Four hours. The meeting with the DA was getting closer."
+  }
+ ]
+}

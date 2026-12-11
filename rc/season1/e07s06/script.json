@@ -1,0 +1,60 @@
+{
+ "title": "She Went Into the Washer",
+ "ep": 7,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 8: The Birthday Card",
+ "seed": 76,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:cassette:PLAY",
+   "text": "The tape had one more line."
+  },
+  {
+   "id": "L2",
+   "who": "kid",
+   "shot": "face:kid:afraid",
+   "text": "Mommy said she'd be right back."
+  },
+  {
+   "id": "L3",
+   "who": "kid",
+   "shot": "same",
+   "text": "She went into the washer."
+  },
+  {
+   "id": "L4",
+   "who": "n",
+   "shot": "face:briggs:shock!",
+   "text": "Briggs stopped the tape. Neither of us spoke."
+  },
+  {
+   "id": "L5",
+   "who": "briggs",
+   "shot": "face:briggs:afraid",
+   "text": "Noah, I believe you. I always did."
+  },
+  {
+   "id": "L6",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "It was the first time anyone had said it."
+  },
+  {
+   "id": "L7",
+   "who": "briggs",
+   "shot": "two:briggs:noah:afraid:worried",
+   "text": "I'm reopening the case."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "title:SHE WENT/INTO THE WASHER",
+   "text": "But some doors, once opened, don't close."
+  }
+ ]
+}

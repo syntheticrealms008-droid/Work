@@ -1,0 +1,60 @@
+{
+ "title": "The Washing Machine Turned On a Minute Early",
+ "ep": 1,
+ "part": 6,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Episode 2: The Letter",
+ "seed": 16,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "clock:2:16",
+   "text": "The next night, I was early. 2:16 a.m."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "Washer Seven was silent. Walt stood beside me with his arms crossed."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "drum:hum",
+   "text": "Then the drum began to glow. A full minute early."
+  },
+  {
+   "id": "L4",
+   "who": "walt",
+   "shot": "face:walt:afraid!",
+   "text": "In forty years, it has never done that."
+  },
+  {
+   "id": "L5",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "What's changing?"
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "face:walt:stern",
+   "text": "Something. Someone. Get ready, kid."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "obj:letter:To Lena:read after I'm gone",
+   "text": "Inside the drum, a sealed letter."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:tag:Lena:9 HOURS",
+   "text": "And a tag. A new name. A new clock."
+  }
+ ]
+}

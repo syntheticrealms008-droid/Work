@@ -1,0 +1,60 @@
+{
+ "title": "The Washing Machine Returned a Photo of Me as a Kid",
+ "ep": 4,
+ "part": 1,
+ "lead": 0.45,
+ "tail": 3.2,
+ "lullaby": false,
+ "next": "Next night at 2:17",
+ "seed": 41,
+ "lines": [
+  {
+   "id": "L1",
+   "who": "n",
+   "shot": "obj:photo:",
+   "text": "A photograph. Warm. Dry. Smelling like lavender."
+  },
+  {
+   "id": "L2",
+   "who": "n",
+   "shot": "face:noah:shock",
+   "text": "I was seven. Holding a laundry basket almost as big as me."
+  },
+  {
+   "id": "L3",
+   "who": "n",
+   "shot": "place:laundromat",
+   "text": "Behind me: these exact machines. This exact floor."
+  },
+  {
+   "id": "L4",
+   "who": "noah",
+   "shot": "face:noah:worried",
+   "text": "I don't remember anyone taking this picture."
+  },
+  {
+   "id": "L5",
+   "who": "n",
+   "shot": "face:walt:afraid",
+   "text": "Walt looked at it for exactly one second. Then he looked away."
+  },
+  {
+   "id": "L6",
+   "who": "walt",
+   "shot": "same",
+   "text": "Probably a coincidence."
+  },
+  {
+   "id": "L7",
+   "who": "n",
+   "shot": "face:noah:suspicious",
+   "text": "Walt had never lied to me before. I could tell because his hands were shaking."
+  },
+  {
+   "id": "L8",
+   "who": "n",
+   "shot": "obj:photo:",
+   "text": "I turned the photograph over."
+  }
+ ]
+}

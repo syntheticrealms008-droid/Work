@@ -1,0 +1,490 @@
+{
+ "duration": 27.583,
+ "lines": [
+  {
+   "i": 0,
+   "id": "L1",
+   "who": "n",
+   "text": "Back at Lucky Duds. Dina's soup on the counter. Tess asleep in the booth. For once, it felt like a home.",
+   "start": 0.45,
+   "end": 6.006
+  },
+  {
+   "i": 1,
+   "id": "L2",
+   "who": "n",
+   "text": "The bell over the door rang. A man in a gray suit stood in the doorway.",
+   "start": 6.166,
+   "end": 10.176
+  },
+  {
+   "i": 2,
+   "id": "L3",
+   "who": "sloane",
+   "text": "Good evening. Washer Seven. Still running, I see.",
+   "start": 10.336,
+   "end": 13.886
+  },
+  {
+   "i": 3,
+   "id": "L4",
+   "who": "noah",
+   "text": "Who are you?",
+   "start": 14.046,
+   "end": 15.123
+  },
+  {
+   "i": 4,
+   "id": "L5",
+   "who": "sloane",
+   "text": "Someone who has been waiting for you to be ready.",
+   "start": 15.283,
+   "end": 18.469
+  },
+  {
+   "i": 5,
+   "id": "L6",
+   "who": "sloane",
+   "text": "You have six days, Mr. Calder.",
+   "start": 19.479,
+   "end": 22.071
+  },
+  {
+   "i": 6,
+   "id": "L7",
+   "who": "n",
+   "text": "I had never told him my name.",
+   "start": 22.231,
+   "end": 24.223
+  }
+ ],
+ "words": [
+  {
+   "w": "Back",
+   "start": 0.45,
+   "end": 0.629,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "start": 0.629,
+   "end": 0.808,
+   "line": 0
+  },
+  {
+   "w": "Lucky",
+   "start": 0.808,
+   "end": 1.167,
+   "line": 0
+  },
+  {
+   "w": "Duds.",
+   "start": 1.167,
+   "end": 1.561,
+   "line": 0
+  },
+  {
+   "w": "Dina's",
+   "start": 1.561,
+   "end": 1.92,
+   "line": 0
+  },
+  {
+   "w": "soup",
+   "start": 1.92,
+   "end": 2.099,
+   "line": 0
+  },
+  {
+   "w": "on",
+   "start": 2.099,
+   "end": 2.278,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.278,
+   "end": 2.457,
+   "line": 0
+  },
+  {
+   "w": "counter.",
+   "start": 2.457,
+   "end": 3.031,
+   "line": 0
+  },
+  {
+   "w": "Tess",
+   "start": 3.031,
+   "end": 3.21,
+   "line": 0
+  },
+  {
+   "w": "asleep",
+   "start": 3.21,
+   "end": 3.568,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 3.568,
+   "end": 3.748,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.748,
+   "end": 3.927,
+   "line": 0
+  },
+  {
+   "w": "booth.",
+   "start": 3.927,
+   "end": 4.321,
+   "line": 0
+  },
+  {
+   "w": "For",
+   "start": 4.321,
+   "end": 4.5,
+   "line": 0
+  },
+  {
+   "w": "once,",
+   "start": 4.5,
+   "end": 4.895,
+   "line": 0
+  },
+  {
+   "w": "it",
+   "start": 4.895,
+   "end": 5.074,
+   "line": 0
+  },
+  {
+   "w": "felt",
+   "start": 5.074,
+   "end": 5.253,
+   "line": 0
+  },
+  {
+   "w": "like",
+   "start": 5.253,
+   "end": 5.432,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 5.432,
+   "end": 5.612,
+   "line": 0
+  },
+  {
+   "w": "home.",
+   "start": 5.612,
+   "end": 6.006,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "start": 6.166,
+   "end": 6.362,
+   "line": 1
+  },
+  {
+   "w": "bell",
+   "start": 6.362,
+   "end": 6.559,
+   "line": 1
+  },
+  {
+   "w": "over",
+   "start": 6.559,
+   "end": 6.952,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 6.952,
+   "end": 7.149,
+   "line": 1
+  },
+  {
+   "w": "door",
+   "start": 7.149,
+   "end": 7.345,
+   "line": 1
+  },
+  {
+   "w": "rang.",
+   "start": 7.345,
+   "end": 7.778,
+   "line": 1
+  },
+  {
+   "w": "A",
+   "start": 7.778,
+   "end": 7.974,
+   "line": 1
+  },
+  {
+   "w": "man",
+   "start": 7.974,
+   "end": 8.171,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 8.171,
+   "end": 8.368,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 8.368,
+   "end": 8.564,
+   "line": 1
+  },
+  {
+   "w": "gray",
+   "start": 8.564,
+   "end": 8.761,
+   "line": 1
+  },
+  {
+   "w": "suit",
+   "start": 8.761,
+   "end": 8.957,
+   "line": 1
+  },
+  {
+   "w": "stood",
+   "start": 8.957,
+   "end": 9.154,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 9.154,
+   "end": 9.35,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 9.35,
+   "end": 9.547,
+   "line": 1
+  },
+  {
+   "w": "doorway.",
+   "start": 9.547,
+   "end": 10.176,
+   "line": 1
+  },
+  {
+   "w": "Good",
+   "start": 10.336,
+   "end": 10.536,
+   "line": 2
+  },
+  {
+   "w": "evening.",
+   "start": 10.536,
+   "end": 11.373,
+   "line": 2
+  },
+  {
+   "w": "Washer",
+   "start": 11.373,
+   "end": 11.772,
+   "line": 2
+  },
+  {
+   "w": "Seven.",
+   "start": 11.772,
+   "end": 12.41,
+   "line": 2
+  },
+  {
+   "w": "Still",
+   "start": 12.41,
+   "end": 12.61,
+   "line": 2
+  },
+  {
+   "w": "running,",
+   "start": 12.61,
+   "end": 13.248,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 13.248,
+   "end": 13.448,
+   "line": 2
+  },
+  {
+   "w": "see.",
+   "start": 13.448,
+   "end": 13.886,
+   "line": 2
+  },
+  {
+   "w": "Who",
+   "start": 14.046,
+   "end": 14.253,
+   "line": 3
+  },
+  {
+   "w": "are",
+   "start": 14.253,
+   "end": 14.667,
+   "line": 3
+  },
+  {
+   "w": "you?",
+   "start": 14.667,
+   "end": 15.123,
+   "line": 3
+  },
+  {
+   "w": "Someone",
+   "start": 15.283,
+   "end": 15.732,
+   "line": 4
+  },
+  {
+   "w": "who",
+   "start": 15.732,
+   "end": 15.956,
+   "line": 4
+  },
+  {
+   "w": "has",
+   "start": 15.956,
+   "end": 16.18,
+   "line": 4
+  },
+  {
+   "w": "been",
+   "start": 16.18,
+   "end": 16.405,
+   "line": 4
+  },
+  {
+   "w": "waiting",
+   "start": 16.405,
+   "end": 16.853,
+   "line": 4
+  },
+  {
+   "w": "for",
+   "start": 16.853,
+   "end": 17.078,
+   "line": 4
+  },
+  {
+   "w": "you",
+   "start": 17.078,
+   "end": 17.302,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 17.302,
+   "end": 17.527,
+   "line": 4
+  },
+  {
+   "w": "be",
+   "start": 17.527,
+   "end": 17.751,
+   "line": 4
+  },
+  {
+   "w": "ready.",
+   "start": 17.751,
+   "end": 18.469,
+   "line": 4
+  },
+  {
+   "w": "You",
+   "start": 19.479,
+   "end": 19.723,
+   "line": 5
+  },
+  {
+   "w": "have",
+   "start": 19.723,
+   "end": 19.968,
+   "line": 5
+  },
+  {
+   "w": "six",
+   "start": 19.968,
+   "end": 20.212,
+   "line": 5
+  },
+  {
+   "w": "days,",
+   "start": 20.212,
+   "end": 20.75,
+   "line": 5
+  },
+  {
+   "w": "Mr.",
+   "start": 20.75,
+   "end": 21.288,
+   "line": 5
+  },
+  {
+   "w": "Calder.",
+   "start": 21.288,
+   "end": 22.071,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 22.231,
+   "end": 22.447,
+   "line": 6
+  },
+  {
+   "w": "had",
+   "start": 22.447,
+   "end": 22.664,
+   "line": 6
+  },
+  {
+   "w": "never",
+   "start": 22.664,
+   "end": 23.097,
+   "line": 6
+  },
+  {
+   "w": "told",
+   "start": 23.097,
+   "end": 23.314,
+   "line": 6
+  },
+  {
+   "w": "him",
+   "start": 23.314,
+   "end": 23.53,
+   "line": 6
+  },
+  {
+   "w": "my",
+   "start": 23.53,
+   "end": 23.747,
+   "line": 6
+  },
+  {
+   "w": "name.",
+   "start": 23.747,
+   "end": 24.223,
+   "line": 6
+  }
+ ],
+ "title": "A Stranger Knew My Name. I'd Never Told Him."
+}
