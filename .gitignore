@@ -1,13 +1,14 @@
 # Build artifacts
 out/
-# *.mp4 - Now tracking with git-lfs for history shorts
+# Ignore video files except for history shorts
+rc/**/*.mp4
 *.wav
 *.log
-# Allow video_silent.mp4 for history shorts (tracked with git-lfs)
-# video_silent.mp4
-# final.mp4
 music.wav
 sfx.wav
+# Ignore Return Cycle timeline/metadata during builds
+rc/**/timeline.json
+rc/**/cuts.json
 
 # Environment
 .venv
