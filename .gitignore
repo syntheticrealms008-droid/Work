@@ -1,12 +1,11 @@
 # Build artifacts
 out/
-*.mp4
+# *.mp4 - Now tracking with git-lfs for history shorts
 *.wav
 *.log
-timeline.json
-narration.wav
-video_silent.mp4
-final.mp4
+# Allow video_silent.mp4 for history shorts (tracked with git-lfs)
+# video_silent.mp4
+# final.mp4
 music.wav
 sfx.wav
 
