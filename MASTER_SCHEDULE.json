@@ -1,0 +1,81 @@
+{
+  "project": "The Jabar Project",
+  "last_updated": "2026-12-11T13:30:00Z",
+  "current_production_status": {
+    "robbie_chapters": {
+      "total": 35,
+      "completed": 9,
+      "in_progress": 0,
+      "pending": 26
+    },
+    "return_cycle_shorts": {
+      "total": 71,
+      "completed": 41,
+      "in_progress": 0,
+      "pending": 30
+    },
+    "history_episodes": {
+      "total": 20,
+      "completed": 20,
+      "in_progress": 0,
+      "pending": 0
+    }
+  },
+  "content_patterns": {
+    "return_cycle": {
+      "description": "Mysterious objects returning from washing machine, psychological stakes, supernatural tension",
+      "hook_formula": "[Object/discovery] + [Unexpected connection] + [High stakes choice]",
+      "avg_duration_seconds": 60,
+      "key_themes": ["mystery", "paranormal", "psychological", "redemption", "supernatural"],
+      "pacing": "fast-cut narrative with tension builds"
+    },
+    "robbie": {
+      "description": "Coming-of-age magical moments, disability representation, found family dynamics",
+      "hook_formula": "[Relationship moment] + [Character growth] + [Magical element]",
+      "avg_duration_seconds": 60,
+      "key_themes": ["coming of age", "disability", "magic", "friendship", "emotional depth"],
+      "pacing": "character-driven with emotional beats"
+    },
+    "history": {
+      "description": "Funny true stories with unexpected consequences, educational + entertaining",
+      "hook_formula": "[Surprising fact] + [Historical context] + [Unexpected outcome]",
+      "avg_duration_seconds": 60,
+      "key_themes": ["history", "true story", "unbelievable facts", "did you know", "humor"],
+      "pacing": "fast-paced reveals with comedic timing"
+    }
+  },
+  "ideation_queue": {
+    "pending_approval": [],
+    "approved": [
+      {
+        "idea_id": "NARRATIVE_001",
+        "title": "The Librarian Who Weaponized Silence",
+        "format": "narrative_storytelling",
+        "duration_target": 65,
+        "hook": "She spent 20 years as a librarian until she learned that silence was louder than any alarm.",
+        "viral_score": 9,
+        "approved_date": "2026-12-11T13:45:00Z"
+      },
+      {
+        "idea_id": "NARRATIVE_002",
+        "title": "Why Ancient Monks Kept Angry Bees",
+        "format": "narrative_storytelling",
+        "duration_target": 65,
+        "hook": "Monks in 1200s Ireland didn't keep bees for honey. They kept them for something the Vikings never expected.",
+        "viral_score": 9,
+        "approved_date": "2026-12-11T13:45:00Z"
+      },
+      {
+        "idea_id": "NARRATIVE_003",
+        "title": "The Accountant Who Beat the Casino Using Math",
+        "format": "narrative_storytelling",
+        "duration_target": 65,
+        "hook": "He was fired for bringing a calculator to poker night. Five years later, he walked into Vegas and nobody saw him leave.",
+        "viral_score": 9,
+        "approved_date": "2026-12-11T13:45:00Z"
+      }
+    ],
+    "in_production": [],
+    "published": []
+  }
+}

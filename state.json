@@ -1,0 +1,38 @@
+{
+  "creative_ideation_engine": {
+    "status": "active",
+    "last_idea_generation": "2026-12-11T13:45:00Z",
+    "next_generation_scheduled": "2026-12-11T19:45:00Z",
+    "generation_cycle_hours": 6,
+    "total_ideas_generated": 3,
+    "ideas_approved": 3,
+    "ideas_in_production": 0
+  },
+  "pending_ideas": [],
+  "approved_ideas_queue": [
+    {
+      "idea_id": "NARRATIVE_001",
+      "title": "The Librarian Who Weaponized Silence",
+      "series": "New Format",
+      "viral_score": 9,
+      "status": "approved_awaiting_production",
+      "approved_at": "2026-12-11T13:45:00Z"
+    },
+    {
+      "idea_id": "NARRATIVE_002",
+      "title": "Why Ancient Monks Kept Angry Bees",
+      "series": "New Format",
+      "viral_score": 9,
+      "status": "approved_awaiting_production",
+      "approved_at": "2026-12-11T13:45:00Z"
+    },
+    {
+      "idea_id": "NARRATIVE_003",
+      "title": "The Accountant Who Beat the Casino Using Math",
+      "series": "New Format",
+      "viral_score": 9,
+      "status": "approved_awaiting_production",
+      "approved_at": "2026-12-11T13:45:00Z"
+    }
+  ]
+}
