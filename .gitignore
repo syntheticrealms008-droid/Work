@@ -1,0 +1,27 @@
+# Build artifacts
+out/
+*.mp4
+*.wav
+*.log
+timeline.json
+narration.wav
+video_silent.mp4
+final.mp4
+music.wav
+sfx.wav
+
+# Environment
+.venv
+node_modules
+models
+
+# Symlinks
+engine/three.iife.js
+
+# Render logs
+render.log
+render_full.log
+
+# Temporary
+__pycache__
+*.pyc
